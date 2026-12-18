@@ -68,8 +68,8 @@ Everything comes from GitHub's REST API. Nothing is estimated or scraped.
 
 | Number | Source | Definition |
 | --- | --- | --- |
-| Outside merge rate | `GET /repos/{o}/{r}/pulls?state=closed&per_page=100` | Merged ÷ closed, for PRs whose `author_association` is `NONE`, `FIRST_TIME_CONTRIBUTOR`, `FIRST_TIMER` or `CONTRIBUTOR`. |
-| Insider merge rate | same request | Same, for `OWNER`, `MEMBER` or `COLLABORATOR`. |
+| Outside merge rate | `GET /repos/{o}/{r}/pulls?state=closed&per_page=100` | Merged ÷ closed, for PRs whose `author_association` is `NONE`, `FIRST_TIME_CONTRIBUTOR`, `FIRST_TIMER` or `CONTRIBUTOR`, **minus** the team PRs described in [Who counts as the team](#who-counts-as-the-team). |
+| Insider merge rate | same request | Same, for `OWNER`, `MEMBER` or `COLLABORATOR`, plus those team PRs. |
 | Median time to merge | same request | Median of `merged_at − created_at` over merged outside PRs. |
 | Open PRs waiting | `GET …/pulls?state=open&per_page=1` | Total count, read from the `Link` header's last page. Includes drafts. |
 | Last merge | closed-PR sample | Newest `merged_at` in the sample (bot merges count as activity here). |
@@ -77,6 +77,23 @@ Everything comes from GitHub's REST API. Nothing is estimated or scraped.
 | Issue banner | `GET …/issues/{n}` and `GET …/issues/{n}/timeline` | `cross-referenced` timeline events whose source is a pull request in the same repo, de-duplicated. |
 
 Bot accounts (`type: "Bot"` or a login ending in `[bot]`) are left out of both merge rates, so Dependabot and Renovate don't make a repo look more welcoming than it is.
+
+### Who counts as the team
+
+GitHub's `author_association` can't be trusted on its own. People whose org membership is private show up as `CONTRIBUTOR` to anyone outside the org. In v0.1 that made microsoft/vscode look like it merged 91% of outside PRs, when nearly all of those "outside" PRs came from Microsoft employees. Since v0.2, a PR labelled as outside counts as **team** when either of these holds:
+
+1. **It was opened from a branch in the repo itself**, not from a fork (`head.repo == base.repo`). Pushing a branch there needs write access, so the author is on the team. This is the main signal for company repos.
+2. **Its author has 3 or more merged PRs in the sample.** Regulars merge at insider rates. The outside number is meant to answer "what are my odds as a newcomer?", and including regulars would inflate it.
+
+<p><img src="docs/screenshots/panel-vscode-light.png" width="300" alt="Merge Odds on microsoft/vscode: Not enough data, only 3 of the last 100 PRs came from outside the team"></p>
+
+Both signals come from the same single API request, so the fix costs no extra rate limit. The panel footer says how many PRs were moved to the team. On the recorded fixtures:
+
+| Repo | v0.1 outside | v0.2 outside | Moved to team |
+| --- | --- | --- | --- |
+| microsoft/vscode | 43 / 47 (91%) | 1 / 3, so **Not enough data**: "Only 3 of the last 100 PRs came from outside the team." | 44 from repo branches |
+| quinn-rs/quinn | 55 / 68 (81%) | 46 / 57 (81%) | 11 from regulars |
+| request/request | 12 / 99 (12%) | 6 / 93 (6%) | 6 from regulars |
 
 ### Verdict thresholds
 
@@ -95,12 +112,12 @@ If the median time to merge is over **30 days**, the summary line says reviews a
 
 ### Real examples
 
-These are the repos used for the test fixtures, recorded anonymously from the public API on 2026-12-18:
+These are the repos used for the test fixtures, recorded anonymously from the public API on 2026-12-18 (numbers use the v0.2 team rules):
 
 | Repo | Outside merged | Insider merged | Median wait | Open PRs | Last merge | AI policy | Verdict |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
-| [quinn-rs/quinn](https://github.com/quinn-rs/quinn) | 55 / 68 (81%) | 14 / 15 (93%) | 1.5 days | 99 | same day | Found: "Using AI (LLMs) as tools for coding is welcome…" | **Good bet** |
-| [request/request](https://github.com/request/request) (archived) | 12 / 99 (12%) | 1 / 1 | 0.3 days | 25 | 2020-02-11 | none | **Likely dormant** |
+| [quinn-rs/quinn](https://github.com/quinn-rs/quinn) | 46 / 57 (81%) | 23 / 26 (88%) | 1.5 days | 99 | same day | Found: "Using AI (LLMs) as tools for coding is welcome…" | **Good bet** |
+| [request/request](https://github.com/request/request) (archived) | 6 / 93 (6%) | 7 / 7 | 0.3 days | 25 | 2020-02-11 | none | **Likely dormant** |
 | [golang/go](https://github.com/golang/go) | 0 / 100 (0%) | 0 / 0 | n/a | 889 | none in sample | none | **Long shot** (GitHub PRs are imported into Gerrit and closed) |
 
 ### Limitations
@@ -110,7 +127,7 @@ Read these before trusting a number.
 - **Only the last 100 closed PRs are sampled** (the API's maximum page size, and one request). That is a few weeks of history for a busy repo and several years for a quiet one. The panel prints the date the window starts.
 - **Open PRs are not in the merge rate.** A repo that leaves outside PRs open for months instead of closing them looks better than it is. The open-PR count and median wait are there to help you spot that.
 - **`author_association` is GitHub's label, with GitHub's quirks.**
-  - Private org membership is invisible to outsiders. Anonymous requests, and tokens from people outside the org, see private members as `CONTRIBUTOR`, so company-run repos can show employees as "outside" and inflate the outside rate. The panel shows how many distinct outside authors the sample has; a high rate from a handful of authors is a hint.
+  - Private org membership is invisible to outsiders, so employees can look like `CONTRIBUTOR`. The [team rules](#who-counts-as-the-team) catch employees who push branches to the repo, which is the usual company workflow. Employees who work from personal forks and have fewer than 3 merges in the sample still count as outside.
   - The label appears to reflect the author's relationship to the repo *now*, not when the PR was opened, so a first-timer whose PR was merged later shows up as `CONTRIBUTOR`. That is why first-timers and returning contributors are grouped together as "outside" instead of being shown separately.
   - Someone given write access after a few PRs moves from "outside" to "insider" retroactively.
 - **Projects that merge outside GitHub** (Gerrit, mailing lists, maintainers re-committing patches) show near-zero merge rates even when contributions are welcome. The verdict says so when *nothing* is merged, but partial cases can't be detected.
