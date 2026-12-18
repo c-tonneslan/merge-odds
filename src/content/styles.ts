@@ -107,11 +107,13 @@ button { font: inherit; color: inherit; }
   border-radius: 2em; color: var(--mo-severe); background: var(--mo-bg-severe); vertical-align: 1px;
 }
 
-.policy { border-left: 2px solid var(--mo-done); padding: 2px 0 2px 8px; margin-top: 4px; font-size: 12px; color: var(--mo-fg-muted); overflow-wrap: anywhere; }
+.policy { border-left: 2px solid var(--mo-done); padding: 0 0 0 8px; margin-top: 4px; font-size: 12px; color: var(--mo-fg-muted); overflow-wrap: anywhere; }
+.policy strong { color: var(--mo-fg); font-weight: 600; }
 .policy q { quotes: '\\201C' '\\201D'; }
-.policy a { display: inline-block; margin-top: 2px; font-family: var(--mo-mono); font-size: 11px; }
 
-.foot { font-size: 12px; color: var(--mo-fg-muted); display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: baseline; }
+.head-end { display: inline-flex; align-items: center; gap: 4px; }
+.foot { font-size: 12px; color: var(--mo-fg-muted); display: flex; flex-direction: column; gap: 2px; }
+.foot > div { display: flex; flex-wrap: wrap; gap: 0 6px; align-items: baseline; }
 .foot .sep::before { content: '·'; }
 .linkish { background: none; border: 0; padding: 0; color: var(--mo-accent); cursor: pointer; font-size: inherit; }
 .linkish:hover { text-decoration: underline; }
@@ -126,8 +128,7 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
 
 /* sidebar placement: mirror GitHub's section spacing */
-:host([data-placement='sidebar']) .panel { padding: 16px 0; }
-:host([data-placement='sidebar'][data-separator]) .panel { border-top: 1px solid var(--mo-border-muted); }
+:host([data-placement='sidebar'][data-separator]) .panel { padding: 16px 0; border-top: 1px solid var(--mo-border-muted); }
 
 /* ---------- floating card ---------- */
 .float { position: fixed; right: 16px; bottom: 16px; z-index: 29; max-width: calc(100vw - 32px); }

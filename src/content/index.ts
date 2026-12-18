@@ -188,8 +188,10 @@ function mountRepo(route: Extract<Route, { kind: 'repo' | 'issue' }>): void {
   const actions = actionsFor(key, msg);
 
   if (placement === 'sidebar') {
+    // Borrow GitHub's own section class for identical spacing and borders;
+    // without one, draw our own separator.
     if (slot!.sectionClass) host.className = slot!.sectionClass;
-    if (slot!.separator) host.setAttribute('data-separator', '');
+    else if (slot!.separator) host.setAttribute('data-separator', '');
     host._render = () => {
       const state = (states.get(key) as LoadState<RepoReport>) ?? { status: 'loading' };
       if (state.status === 'error' && state.error.kind === 'not_found') return setContent(root, null);

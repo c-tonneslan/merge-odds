@@ -1,6 +1,7 @@
 import { formatAgo, formatClock, formatDate, formatDuration, formatPercent, formatSince, plural } from '../core/format';
 import type { SerializedError } from '../core/messages';
 import type { GroupStats, IssueReport, LinkedPull, RepoReport } from '../core/types';
+import { truncate } from '../core/ai-policy';
 import { THRESHOLDS } from '../core/verdict';
 import { h, icon, type Child } from './dom';
 
@@ -16,12 +17,12 @@ export interface Actions {
 
 const DOCS_URL = 'https://github.com/c-tonneslan/merge-odds#what-the-numbers-mean';
 
-function rateCard(title: string, g: GroupStats, primary: boolean): HTMLElement {
+function rateCard(title: string, g: GroupStats, primary: boolean, tooltip: string): HTMLElement {
   const pct = g.rate === null ? 0 : Math.round(g.rate * 100);
   return h(
     'div',
     { class: `rate${primary ? ' primary' : ''}` },
-    h('div', { class: 'rate-label', title }, title),
+    h('div', { class: 'rate-label', title: tooltip }, title),
     h('div', { class: 'rate-value' }, formatPercent(g.rate)),
     h(
       'div',
@@ -87,7 +88,7 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     return h(
       'section',
       { class: 'panel', 'aria-busy': 'true', 'aria-label': 'Merge odds' },
-      h('div', { class: 'head' }, title, h('span', { class: 'label neutral' }, 'Checking…'), headExtra),
+      h('div', { class: 'head' }, title, h('span', { class: 'head-end' }, h('span', { class: 'label neutral' }, 'Checking…'), headExtra)),
       h('div', { class: 'rates' }, h('div', { class: 'skeleton big' }), h('div', { class: 'skeleton big' })),
       h('div', { class: 'skeleton' }),
       h('div', { class: 'skeleton', style: 'width:70%' }),
@@ -97,7 +98,7 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     return h(
       'section',
       { class: 'panel', 'aria-label': 'Merge odds' },
-      h('div', { class: 'head' }, title, headExtra),
+      h('div', { class: 'head' }, title, h('span', { class: 'head-end' }, headExtra)),
       errorNotice(state.error, actions),
     );
   }
@@ -111,9 +112,15 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     { class: 'facts' },
     fact(
       'clock',
-      h('strong', {}, formatDuration(median)),
-      ' ',
-      h('span', { class: 'muted' }, median === null ? 'no outside PRs merged in sample' : 'median wait to merge (outside)'),
+      median === null
+        ? h('span', { class: 'muted' }, 'No outside PR merged in the sample')
+        : h(
+            'span',
+            { title: 'Median time from opening to merging, for merged outside PRs' },
+            h('strong', {}, formatDuration(median)),
+            ' ',
+            h('span', { class: 'muted' }, 'median time to merge'),
+          ),
     ),
     fact(
       'git-pull-request',
@@ -142,19 +149,24 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
   return h(
     'section',
     { class: 'panel', 'aria-label': 'Merge odds' },
-    h('div', { class: 'head' }, title, verdictLabel(r), headExtra),
+    h('div', { class: 'head' }, title, h('span', { class: 'head-end' }, verdictLabel(r), headExtra)),
     h('p', { class: 'summary' }, r.verdict.summary),
-    h('div', { class: 'rates' }, rateCard('Outside contributors', s.outside, true), rateCard('Maintainers & members', s.insider, false)),
+    h('div', { class: 'rates' }, rateCard('Outside PRs', s.outside, true, 'PRs from people outside the team: NONE, FIRST_TIME_CONTRIBUTOR, FIRST_TIMER or CONTRIBUTOR'),
+      rateCard('Insider PRs', s.insider, false, 'PRs from people with write access or org membership: OWNER, MEMBER or COLLABORATOR'),),
     facts,
     h(
       'div',
       { class: 'foot' },
-      sample,
-      h('span', { class: 'sep' }),
-      h('span', { title: new Date(state.storedAt).toLocaleString() }, `Updated ${formatSince(state.storedAt, now)}`),
-      h('button', { class: 'linkish', type: 'button', onclick: actions.refresh, title: 'Fetch fresh numbers from GitHub' }, 'Refresh'),
-      h('span', { class: 'sep' }),
-      h('a', { href: DOCS_URL, target: '_blank', rel: 'noopener noreferrer', title: 'How Merge Odds calculates this' }, 'How?'),
+      h('div', {}, sample),
+      h(
+        'div',
+        {},
+        h('span', { title: new Date(state.storedAt).toLocaleString() }, `Updated ${formatSince(state.storedAt, now)}`),
+        h('span', { class: 'sep' }),
+        h('button', { class: 'linkish', type: 'button', onclick: actions.refresh, title: 'Fetch fresh numbers from GitHub' }, 'Refresh'),
+        h('span', { class: 'sep' }),
+        h('a', { href: DOCS_URL, target: '_blank', rel: 'noopener noreferrer', title: 'How Merge Odds calculates this' }, 'How it works'),
+      ),
     ),
   );
 }
@@ -177,16 +189,17 @@ function aiPolicyFact(r: RepoReport): HTMLElement | null {
       );
     case 'found': {
       const m = p.match;
+      const showHeading = m.heading !== null && !/^ai[- ]?polic(y|ies)$/i.test(m.heading);
       return fact(
         'sparkle-fill',
         h('strong', {}, 'AI policy found'),
+        ' in ',
+        h('a', { href: m.url, title: `Open ${m.path} at line ${m.line}` }, m.path.split('/').pop()!),
         h(
           'div',
           { class: 'policy' },
-          m.heading ? h('div', {}, h('strong', {}, m.heading)) : null,
-          h('q', {}, m.excerpt),
-          h('br'),
-          h('a', { href: m.url, title: `Open ${m.path} at line ${m.line}` }, `${m.path}#L${m.line}`),
+          showHeading ? h('strong', {}, `${m.heading}: `) : null,
+          h('q', {}, truncate(m.excerpt, 150)),
         ),
       );
     }

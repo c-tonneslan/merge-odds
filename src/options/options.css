@@ -84,3 +84,5 @@ footer { font-size: 12px; text-align: center; margin-top: 24px; }
 @media (max-width: 520px) {
   .btn-link { margin-left: 0; }
 }
+.toggle input { flex: none; }
+.status:empty { min-height: 0; margin: 0; }
