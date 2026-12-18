@@ -29,7 +29,7 @@ export interface Fixture {
   responses: Record<string, RecordedResponse>;
 }
 
-const REPOS = ['quinn-rs/quinn', 'request/request', 'golang/go'];
+const REPOS = ['quinn-rs/quinn', 'request/request', 'golang/go', 'microsoft/vscode'];
 const ISSUES = ['quinn-rs/quinn#3006', 'quinn-rs/quinn#2957', 'astral-sh/ruff#28063'];
 
 function trimBody(path: string, body: unknown): unknown {

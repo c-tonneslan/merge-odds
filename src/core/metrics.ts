@@ -29,6 +29,34 @@ export function classifyAuthor(pr: PullSummary): AuthorGroup {
   return 'other';
 }
 
+/**
+ * An author with at least this many merged PRs in the sample is treated as part
+ * of the team, whatever their `author_association` says. Regulars merge at
+ * insider rates; a newcomer's odds are what the outside number should answer.
+ */
+export const CORE_MERGE_THRESHOLD = 3;
+
+/**
+ * True when the PR was opened from a branch in the repository itself rather
+ * than from a fork. Pushing a branch there needs write access, so the author is
+ * on the team even when GitHub labels them CONTRIBUTOR (private org members look
+ * like that to anyone outside the org). Unknown head/base means "assume fork".
+ */
+export function isSameRepoBranch(pr: PullSummary): boolean {
+  const head = pr.head?.repo?.full_name;
+  const base = pr.base?.repo?.full_name;
+  return !!head && !!base && head.toLowerCase() === base.toLowerCase();
+}
+
+function mergeCountsByAuthor(prs: readonly PullSummary[]): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const p of prs) {
+    if (!p.user || p.merged_at === null) continue;
+    counts.set(p.user.login, (counts.get(p.user.login) ?? 0) + 1);
+  }
+  return counts;
+}
+
 export function median(values: readonly number[]): number | null {
   if (values.length === 0) return null;
   const sorted = [...values].sort((a, b) => a - b);
@@ -91,11 +119,21 @@ export function computeMergeStats(pulls: readonly PullSummary[]): MergeStats {
   const outside: PullSummary[] = [];
   const insider: PullSummary[] = [];
   let bots = 0;
+  const reclassified = { sameRepoBranch: 0, frequentMerger: 0 };
+  const merges = mergeCountsByAuthor(closed.filter((p) => !isBot(p)));
 
   for (const pr of closed) {
     switch (classifyAuthor(pr)) {
       case 'outside':
-        outside.push(pr);
+        if (isSameRepoBranch(pr)) {
+          reclassified.sameRepoBranch++;
+          insider.push(pr);
+        } else if ((merges.get(pr.user?.login ?? '') ?? 0) >= CORE_MERGE_THRESHOLD) {
+          reclassified.frequentMerger++;
+          insider.push(pr);
+        } else {
+          outside.push(pr);
+        }
         break;
       case 'insider':
         insider.push(pr);
@@ -117,6 +155,7 @@ export function computeMergeStats(pulls: readonly PullSummary[]): MergeStats {
     sampleSize: outside.length + insider.length,
     fetched: pulls.length,
     botsExcluded: bots,
+    reclassified,
     outside: groupStats(outside),
     insider: groupStats(insider),
     medianDaysToMergeOutside: median(outsideMergeDays),

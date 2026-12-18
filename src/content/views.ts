@@ -17,6 +17,13 @@ export interface Actions {
 
 const DOCS_URL = 'https://github.com/c-tonneslan/merge-odds#what-the-numbers-mean';
 
+function teamNote(r: RepoReport['stats']['reclassified'] | undefined): string {
+  if (!r) return '';
+  const n = r.sameRepoBranch + r.frequentMerger;
+  if (n === 0) return '';
+  return ` · ${plural(n, 'PR')} counted as team (repo branches or regulars)`;
+}
+
 function rateCard(title: string, g: GroupStats, primary: boolean, tooltip: string): HTMLElement {
   const pct = g.rate === null ? 0 : Math.round(g.rate * 100);
   return h(
@@ -144,6 +151,7 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     `Last ${s.fetched} closed PRs${windowText}`,
     s.botsExcluded ? ` · ${s.botsExcluded} bot PRs skipped` : '',
     ` · ${plural(s.outside.authors, 'outside author')}`,
+    teamNote(s.reclassified),
   );
 
   return h(
@@ -151,8 +159,8 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     { class: 'panel', 'aria-label': 'Merge odds' },
     h('div', { class: 'head' }, title, h('span', { class: 'head-end' }, verdictLabel(r), headExtra)),
     h('p', { class: 'summary' }, r.verdict.summary),
-    h('div', { class: 'rates' }, rateCard('Outside PRs', s.outside, true, 'PRs from people outside the team: NONE, FIRST_TIME_CONTRIBUTOR, FIRST_TIMER or CONTRIBUTOR'),
-      rateCard('Insider PRs', s.insider, false, 'PRs from people with write access or org membership: OWNER, MEMBER or COLLABORATOR'),),
+    h('div', { class: 'rates' }, rateCard('Outside PRs', s.outside, true, 'PRs from forks by people GitHub labels NONE, FIRST_TIME_CONTRIBUTOR, FIRST_TIMER or CONTRIBUTOR, excluding regulars with 3+ merged PRs in the sample'),
+      rateCard('Insider PRs', s.insider, false, 'PRs from OWNER, MEMBER or COLLABORATOR, plus PRs opened from a branch in this repo (needs write access) and PRs by regulars with 3+ merged PRs in the sample'),),
     facts,
     h(
       'div',

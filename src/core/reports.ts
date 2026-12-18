@@ -21,6 +21,8 @@ export function trimPull(p: PullSummary): PullSummary {
     closed_at: p.closed_at,
     merged_at: p.merged_at,
     draft: p.draft,
+    head: p.head ? { repo: p.head.repo ? { full_name: p.head.repo.full_name } : null } : null,
+    base: p.base ? { repo: p.base.repo ? { full_name: p.base.repo.full_name } : null } : null,
   };
 }
 

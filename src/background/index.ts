@@ -10,7 +10,11 @@ import { FEATURES_KEY, normalizeFeatures, TOKEN_KEY } from '../core/settings';
 import type { IssueReport, RepoReport } from '../core/types';
 
 const area = chrome.storage.local as unknown as KeyValueArea;
-const cache = new TtlCache(area);
+// Bump the version in the prefix whenever cached report shapes or metric rules
+// change, so entries computed the old way are ignored. Older prefixes are
+// deleted on install/update by dropLegacyCache below.
+const CACHE_PREFIX = 'cache:v2:';
+const cache = new TtlCache(area, { prefix: CACHE_PREFIX });
 
 async function getToken(): Promise<string | undefined> {
   const got = await chrome.storage.local.get(TOKEN_KEY);
@@ -104,7 +108,15 @@ chrome.storage.onChanged.addListener((changes, areaName) => {
   if (areaName === 'local' && TOKEN_KEY in changes) client.resetRateLimit();
 });
 
+/** Drop entries written under an older cache prefix (e.g. v0.1's plain 'cache:'). */
+async function dropLegacyCache(): Promise<void> {
+  const all = await area.get(null);
+  const stale = Object.keys(all).filter((k) => k.startsWith('cache:') && !k.startsWith(CACHE_PREFIX));
+  if (stale.length) await area.remove(stale);
+}
+
 chrome.runtime.onInstalled.addListener(() => {
+  void dropLegacyCache();
   void cache.prune(REPO_TTL_MS);
 });
 chrome.runtime.onStartup.addListener(() => {

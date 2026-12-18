@@ -79,8 +79,8 @@ export function computeVerdict(stats: MergeStats, now: number): Verdict {
     return make(
       'insufficient',
       outside.closed === 0
-        ? 'No outside contributions in the sample, so there is nothing to compare.'
-        : `Only ${outside.closed} outside PR${outside.closed === 1 ? '' : 's'} in the sample.`,
+        ? `No outside contributions in the last ${stats.sampleSize} PRs, so there is nothing to compare. The team writes nearly everything.`
+        : `Only ${outside.closed} of the last ${stats.sampleSize} PRs came from outside the team.`,
     );
   }
 

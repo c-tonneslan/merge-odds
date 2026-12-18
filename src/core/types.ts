@@ -22,6 +22,9 @@ export interface PullSummary {
   closed_at: string | null;
   merged_at: string | null;
   draft?: boolean;
+  /** Source branch's repo; null when the fork was deleted. Used to spot same-repo branches. */
+  head?: { repo: { full_name: string } | null } | null;
+  base?: { repo: { full_name: string } | null } | null;
 }
 
 export interface GroupStats {
@@ -41,6 +44,12 @@ export interface MergeStats {
   /** Raw number of closed PRs the API returned. */
   fetched: number;
   botsExcluded: number;
+  /**
+   * PRs GitHub labelled as outside that Merge Odds counts as insider:
+   * opened from a branch in the repo itself, or by an author with
+   * CORE_MERGE_THRESHOLD+ merged PRs in the sample.
+   */
+  reclassified: { sameRepoBranch: number; frequentMerger: number };
   outside: GroupStats;
   insider: GroupStats;
   /** Median days from open to merge for merged outside PRs. */

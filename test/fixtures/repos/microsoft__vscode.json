@@ -1,0 +1,2660 @@
+{
+ "recordedAt": "2026-12-18T23:09:12.739Z",
+ "target": "microsoft/vscode",
+ "responses": {
+  "/repos/microsoft/vscode/contents/": {
+   "status": 200,
+   "body": [
+    {
+     "name": ".agents",
+     "path": ".agents",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.agents"
+    },
+    {
+     "name": ".config",
+     "path": ".config",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.config"
+    },
+    {
+     "name": ".devcontainer",
+     "path": ".devcontainer",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.devcontainer"
+    },
+    {
+     "name": ".editorconfig",
+     "path": ".editorconfig",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.editorconfig"
+    },
+    {
+     "name": ".eslint-allowed-bracket-notation-files",
+     "path": ".eslint-allowed-bracket-notation-files",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.eslint-allowed-bracket-notation-files"
+    },
+    {
+     "name": ".eslint-allowed-javascript-files",
+     "path": ".eslint-allowed-javascript-files",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.eslint-allowed-javascript-files"
+    },
+    {
+     "name": ".eslint-ignore",
+     "path": ".eslint-ignore",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.eslint-ignore"
+    },
+    {
+     "name": ".eslint-plugin-local",
+     "path": ".eslint-plugin-local",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.eslint-plugin-local"
+    },
+    {
+     "name": ".git-blame-ignore-revs",
+     "path": ".git-blame-ignore-revs",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.git-blame-ignore-revs"
+    },
+    {
+     "name": ".gitattributes",
+     "path": ".gitattributes",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.gitattributes"
+    },
+    {
+     "name": ".github",
+     "path": ".github",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github"
+    },
+    {
+     "name": ".gitignore",
+     "path": ".gitignore",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.gitignore"
+    },
+    {
+     "name": ".lsifrc.json",
+     "path": ".lsifrc.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.lsifrc.json"
+    },
+    {
+     "name": ".mailmap",
+     "path": ".mailmap",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.mailmap"
+    },
+    {
+     "name": ".mcp.json",
+     "path": ".mcp.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.mcp.json"
+    },
+    {
+     "name": ".mention-bot",
+     "path": ".mention-bot",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.mention-bot"
+    },
+    {
+     "name": ".nvmrc",
+     "path": ".nvmrc",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.nvmrc"
+    },
+    {
+     "name": ".pnpmfile.mjs",
+     "path": ".pnpmfile.mjs",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.pnpmfile.mjs"
+    },
+    {
+     "name": ".vscode-test.js",
+     "path": ".vscode-test.js",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.vscode-test.js"
+    },
+    {
+     "name": ".vscode",
+     "path": ".vscode",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.vscode"
+    },
+    {
+     "name": "AGENTS.md",
+     "path": "AGENTS.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/AGENTS.md"
+    },
+    {
+     "name": "CONTRIBUTING.md",
+     "path": "CONTRIBUTING.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/CONTRIBUTING.md"
+    },
+    {
+     "name": "LICENSE.txt",
+     "path": "LICENSE.txt",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/LICENSE.txt"
+    },
+    {
+     "name": "README.md",
+     "path": "README.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/README.md"
+    },
+    {
+     "name": "SECURITY.md",
+     "path": "SECURITY.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/SECURITY.md"
+    },
+    {
+     "name": "ThirdPartyNotices.txt",
+     "path": "ThirdPartyNotices.txt",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/ThirdPartyNotices.txt"
+    },
+    {
+     "name": "build",
+     "path": "build",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/build"
+    },
+    {
+     "name": "cglicenses.json",
+     "path": "cglicenses.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/cglicenses.json"
+    },
+    {
+     "name": "cgmanifest.json",
+     "path": "cgmanifest.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/cgmanifest.json"
+    },
+    {
+     "name": "cli",
+     "path": "cli",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/cli"
+    },
+    {
+     "name": "copilot_shim",
+     "path": "copilot_shim",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/copilot_shim"
+    },
+    {
+     "name": "eslint.config.js",
+     "path": "eslint.config.js",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/eslint.config.js"
+    },
+    {
+     "name": "extensions",
+     "path": "extensions",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/extensions"
+    },
+    {
+     "name": "gulpfile.mjs",
+     "path": "gulpfile.mjs",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/gulpfile.mjs"
+    },
+    {
+     "name": "oxlint.config.ts",
+     "path": "oxlint.config.ts",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/oxlint.config.ts"
+    },
+    {
+     "name": "package.json",
+     "path": "package.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/package.json"
+    },
+    {
+     "name": "pnpm-lock.yaml",
+     "path": "pnpm-lock.yaml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/pnpm-lock.yaml"
+    },
+    {
+     "name": "pnpm-workspace.yaml",
+     "path": "pnpm-workspace.yaml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/pnpm-workspace.yaml"
+    },
+    {
+     "name": "product.json",
+     "path": "product.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/product.json"
+    },
+    {
+     "name": "remote",
+     "path": "remote",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/remote"
+    },
+    {
+     "name": "resources",
+     "path": "resources",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/resources"
+    },
+    {
+     "name": "scripts",
+     "path": "scripts",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/scripts"
+    },
+    {
+     "name": "src",
+     "path": "src",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/src"
+    },
+    {
+     "name": "test",
+     "path": "test",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/test"
+    },
+    {
+     "name": "tsfmt.json",
+     "path": "tsfmt.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/tsfmt.json"
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/pulls?state=open&per_page=1": {
+   "status": 200,
+   "body": [
+    {
+     "number": 354308,
+     "user": {
+      "login": "jruales",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T22:47:00Z",
+     "closed_at": null,
+     "merged_at": null,
+     "draft": true,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    }
+   ],
+   "link": "<https://api.github.com/repositories/41881900/pulls?state=open&per_page=1&page=2>; rel=\"next\", <https://api.github.com/repositories/41881900/pulls?state=open&per_page=1&page=3494>; rel=\"last\""
+  },
+  "/repos/microsoft/vscode/contents/.github": {
+   "status": 200,
+   "body": [
+    {
+     "name": "CODENOTIFY",
+     "path": ".github/CODENOTIFY",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/CODENOTIFY"
+    },
+    {
+     "name": "CODEOWNERS",
+     "path": ".github/CODEOWNERS",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/CODEOWNERS"
+    },
+    {
+     "name": "ISSUE_TEMPLATE",
+     "path": ".github/ISSUE_TEMPLATE",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/ISSUE_TEMPLATE"
+    },
+    {
+     "name": "actions",
+     "path": ".github/actions",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/actions"
+    },
+    {
+     "name": "agents",
+     "path": ".github/agents",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/agents"
+    },
+    {
+     "name": "aw",
+     "path": ".github/aw",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/aw"
+    },
+    {
+     "name": "classifier.json",
+     "path": ".github/classifier.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/classifier.json"
+    },
+    {
+     "name": "codeql",
+     "path": ".github/codeql",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/codeql"
+    },
+    {
+     "name": "commands.json",
+     "path": ".github/commands.json",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/commands.json"
+    },
+    {
+     "name": "commands",
+     "path": ".github/commands",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/commands"
+    },
+    {
+     "name": "copilot-instructions.md",
+     "path": ".github/copilot-instructions.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/copilot-instructions.md"
+    },
+    {
+     "name": "dependabot.yml",
+     "path": ".github/dependabot.yml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/dependabot.yml"
+    },
+    {
+     "name": "endgame",
+     "path": ".github/endgame",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/endgame"
+    },
+    {
+     "name": "hooks",
+     "path": ".github/hooks",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/hooks"
+    },
+    {
+     "name": "insiders.yml",
+     "path": ".github/insiders.yml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/insiders.yml"
+    },
+    {
+     "name": "instructions",
+     "path": ".github/instructions",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/instructions"
+    },
+    {
+     "name": "learnings",
+     "path": ".github/learnings",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/learnings"
+    },
+    {
+     "name": "pull_request_template.md",
+     "path": ".github/pull_request_template.md",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/pull_request_template.md"
+    },
+    {
+     "name": "rulesets",
+     "path": ".github/rulesets",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/rulesets"
+    },
+    {
+     "name": "sandbox.yml",
+     "path": ".github/sandbox.yml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/sandbox.yml"
+    },
+    {
+     "name": "similarity.yml",
+     "path": ".github/similarity.yml",
+     "type": "file",
+     "html_url": "https://github.com/microsoft/vscode/blob/main/.github/similarity.yml"
+    },
+    {
+     "name": "skills",
+     "path": ".github/skills",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/skills"
+    },
+    {
+     "name": "workflows",
+     "path": ".github/workflows",
+     "type": "dir",
+     "html_url": "https://github.com/microsoft/vscode/tree/main/.github/workflows"
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/contents/CONTRIBUTING.md": {
+   "status": 200,
+   "body": "# Contributing to VS Code\n\nWelcome, and thank you for your interest in contributing to VS Code!\n\nThere are several ways in which you can contribute, beyond writing code. The goal of this document is to provide a high-level overview of how you can get involved.\n\n## Asking Questions\n\n\nHave a question? Instead of opening an issue, please ask on [Stack Overflow](https://stackoverflow.com/questions/tagged/visual-studio-code) using the tag `visual-studio-code`.\n\nThe active community will be eager to assist you. Your well-worded question will serve as a resource to others searching for help.\n\n## Providing Feedback\n\nYour comments and feedback are welcome, and the development team is available via a handful of different channels.\n\nSee the [Feedback Channels](https://github.com/microsoft/vscode/wiki/Feedback-Channels) wiki page for details on how to share your thoughts.\n\n## Reporting Issues\n\nHave you identified a reproducible problem in VS Code? Do you have a feature request? We want to hear about it! Here's how you can report your issue as effectively as possible.\n\n### Identify Where to Report\n\nThe VS Code project is distributed across multiple repositories. Try to file the issue against the correct repository. Check the list of [Related Projects](https://github.com/microsoft/vscode/wiki/Related-Projects) if you aren't sure which repo is correct.\n\nCan you recreate the issue even after [disabling all extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_disable-an-extension)? If you find the issue is caused by an extension you have installed, please file an issue on the extension's repo directly.\n\n### Look For an Existing Issue\n\nBefore you create a new issue, please do a search in [open issues](https://github.com/microsoft/vscode/issues) to see if the issue or feature request has already been filed.\n\nBe sure to scan through the [most popular](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) feature requests.\n\nIf you find your issue already exists, make relevant comments and add your [reaction](https://github.com/blog/2119-add-reactions-to-pull-requests-issues-and-comments). Use a reaction in place of a \"+1\" comment:\n\n* 👍 - upvote\n* 👎 - downvote\n\nIf you cannot find an existing issue that describes your bug or feature, create a new issue using the guidelines below.\n\n### Writing Good Bug Reports and Feature Requests\n\nFile a single issue per problem and feature request. Do not enumerate multiple bugs or feature requests in the same issue.\n\nDo not add your issue as a comment to an existing issue unless it's for the identical issue. Many issues look similar but have different causes.\n\nThe more information you can provide, the more likely someone will be successful at reproducing the issue and finding a fix.\n\nThe built-in tool for reporting an issue, which you can access by using `Report Issue` in VS Code's Help menu, can help streamline this process by automatically providing the version of VS Code, all your installed extensions, and your system info. Additionally, the tool will search among existing issues to see if a similar issue already exists.\n\nPlease include the following with each issue:\n\n* Version of VS Code\n* Your operating system\n* List of extensions that you have installed\n* Reproducible steps (1... 2... 3...) that cause the issue\n* What you expected to see, versus what you actually saw\n* Images, animations, or a link to a video showing the issue occurring\n* A code snippet that demonstrates the issue or a link to a code repository the developers can easily pull down to recreate the issue locally\n  * **Note:** Because the developers need to copy and paste the code snippet, including a code snippet as a media file (i.e. .gif) is not sufficient.\n* Errors from the Dev Tools Console (open from the menu: Help > Toggle Developer Tools)\n\n### Creating Pull Requests\n\n* Please refer to the article on [creating pull requests](https://github.com/microsoft/vscode/wiki/How-to-Contribute#pull-requests) and contributing to this project.\n\n### Final Checklist\n\nPlease remember to do the following:\n\n* [ ] Search the issue repository to ensure your report is a new issue\n* [ ] Recreate the issue after disabling all extensions\n* [ ] Simplify your code around the issue to better isolate the problem\n\nDon't feel bad if the developers can't reproduce the issue right away. They will simply ask for more information!\n\n### Follow Your Issue\n\nOnce submitted, your report will go into the [issue tracking](https://github.com/microsoft/vscode/wiki/Issue-Tracking) workflow. Be sure to understand what will happen next, so you know what to expect and how to continue to assist throughout the process.\n\n## Automated Issue Management\n\nWe use GitHub Actions to help us manage issues. These Actions and their descriptions can be [viewed here](https://github.com/microsoft/vscode-github-triage-actions). Some examples of what these Actions do are:\n\n* Automatically close any issue marked `info-needed` if there has been no response in the past 7 days.\n* Automatically lock issues 45 days after they are closed.\n* Automatically implement the VS Code [feature request pipeline](https://github.com/microsoft/vscode/wiki/Issues-Triaging#managing-feature-requests).\n\nIf you believe the bot got something wrong, please open a new issue and let us know.\n\n## Contributing Fixes\n\nIf you are interested in writing code to fix issues, please see [How to Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute) in the wiki.\n\nThis repository installs its dependencies with [pnpm](https://pnpm.io). Install pnpm 11 or newer (for example `npm install -g pnpm`), then run `pnpm install` at the repository root. pnpm commands in the repository run with the pnpm version that the `packageManager` field of [package.json](package.json) pins: pnpm downloads that version the first time and switches to it. Installing with npm or yarn is not supported.\n\n## Thank You\n\nYour contributions to open source, large or small, make great projects like this possible. Thank you for taking the time to contribute.\n"
+  },
+  "/repos/microsoft/vscode/pulls?state=closed&per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "number": 354306,
+     "user": {
+      "login": "bhavyaus",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T22:33:12Z",
+     "closed_at": "2026-12-18T23:02:21Z",
+     "merged_at": "2026-12-18T23:02:21Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354297,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T21:31:58Z",
+     "closed_at": "2026-12-18T21:36:50Z",
+     "merged_at": null,
+     "draft": true,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354292,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T20:10:21Z",
+     "closed_at": "2026-12-18T22:32:32Z",
+     "merged_at": "2026-12-18T22:32:32Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354289,
+     "user": {
+      "login": "bhavyaus",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T19:37:11Z",
+     "closed_at": "2026-12-18T20:03:35Z",
+     "merged_at": "2026-12-18T20:03:35Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354287,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T19:29:48Z",
+     "closed_at": "2026-12-18T20:56:37Z",
+     "merged_at": "2026-12-18T20:56:37Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354285,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T19:18:10Z",
+     "closed_at": "2026-12-18T21:59:19Z",
+     "merged_at": "2026-12-18T21:59:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354284,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T19:13:36Z",
+     "closed_at": "2026-12-18T19:49:11Z",
+     "merged_at": "2026-12-18T19:49:11Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354283,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T18:59:57Z",
+     "closed_at": "2026-12-18T19:53:49Z",
+     "merged_at": "2026-12-18T19:53:49Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354281,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T18:34:59Z",
+     "closed_at": "2026-12-18T19:49:11Z",
+     "merged_at": "2026-12-18T19:49:11Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354279,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T18:31:19Z",
+     "closed_at": "2026-12-18T19:56:57Z",
+     "merged_at": "2026-12-18T19:56:57Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354275,
+     "user": {
+      "login": "andrewliu96",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-12-18T17:51:04Z",
+     "closed_at": "2026-12-18T19:01:26Z",
+     "merged_at": null,
+     "draft": false,
+     "head": {
+      "repo": null
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354271,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T16:46:37Z",
+     "closed_at": "2026-12-18T17:30:10Z",
+     "merged_at": "2026-12-18T17:30:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354267,
+     "user": {
+      "login": "federicobrancasi",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T16:27:52Z",
+     "closed_at": "2026-12-18T17:30:10Z",
+     "merged_at": "2026-12-18T17:30:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354265,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T16:25:47Z",
+     "closed_at": "2026-12-18T17:43:39Z",
+     "merged_at": "2026-12-18T17:43:39Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354264,
+     "user": {
+      "login": "chrmarti",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T16:10:23Z",
+     "closed_at": "2026-12-18T17:30:10Z",
+     "merged_at": "2026-12-18T17:30:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354259,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T15:49:46Z",
+     "closed_at": "2026-12-18T17:30:10Z",
+     "merged_at": "2026-12-18T17:30:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354257,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T15:25:45Z",
+     "closed_at": "2026-12-18T16:06:03Z",
+     "merged_at": "2026-12-18T16:06:03Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354256,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T15:21:08Z",
+     "closed_at": "2026-12-18T15:43:38Z",
+     "merged_at": "2026-12-18T15:43:38Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354255,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T15:15:23Z",
+     "closed_at": "2026-12-18T16:00:56Z",
+     "merged_at": "2026-12-18T16:00:56Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354253,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T14:36:32Z",
+     "closed_at": "2026-12-18T22:32:32Z",
+     "merged_at": "2026-12-18T22:32:32Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354251,
+     "user": {
+      "login": "lramos15",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T14:34:00Z",
+     "closed_at": "2026-12-18T15:49:50Z",
+     "merged_at": "2026-12-18T15:49:50Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354249,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T14:27:25Z",
+     "closed_at": "2026-12-18T14:49:44Z",
+     "merged_at": "2026-12-18T14:49:44Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354248,
+     "user": {
+      "login": "lramos15",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T14:09:06Z",
+     "closed_at": "2026-12-18T15:52:20Z",
+     "merged_at": "2026-12-18T15:52:20Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354244,
+     "user": {
+      "login": "alexr00",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T13:39:10Z",
+     "closed_at": "2026-12-18T14:02:17Z",
+     "merged_at": "2026-12-18T14:02:17Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354243,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T13:38:18Z",
+     "closed_at": "2026-12-18T14:19:42Z",
+     "merged_at": "2026-12-18T14:19:41Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354242,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T13:38:13Z",
+     "closed_at": "2026-12-18T14:49:44Z",
+     "merged_at": "2026-12-18T14:49:44Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354241,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T13:37:01Z",
+     "closed_at": "2026-12-18T14:49:44Z",
+     "merged_at": "2026-12-18T14:49:44Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354240,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T12:59:16Z",
+     "closed_at": "2026-12-18T13:28:36Z",
+     "merged_at": "2026-12-18T13:28:36Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354239,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T12:44:39Z",
+     "closed_at": "2026-12-18T13:28:19Z",
+     "merged_at": "2026-12-18T13:28:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354238,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T12:26:17Z",
+     "closed_at": "2026-12-18T13:28:19Z",
+     "merged_at": "2026-12-18T13:28:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354235,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T11:54:33Z",
+     "closed_at": "2026-12-18T12:29:22Z",
+     "merged_at": "2026-12-18T12:29:22Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354234,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T11:41:24Z",
+     "closed_at": "2026-12-18T12:16:24Z",
+     "merged_at": "2026-12-18T12:16:24Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354233,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T11:34:02Z",
+     "closed_at": "2026-12-18T18:15:14Z",
+     "merged_at": "2026-12-18T18:15:14Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354230,
+     "user": {
+      "login": "alexr00",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T11:22:52Z",
+     "closed_at": "2026-12-18T12:29:22Z",
+     "merged_at": "2026-12-18T12:29:22Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354229,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T11:16:48Z",
+     "closed_at": "2026-12-18T11:46:19Z",
+     "merged_at": "2026-12-18T11:46:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354228,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T11:09:58Z",
+     "closed_at": "2026-12-18T15:30:02Z",
+     "merged_at": "2026-12-18T15:30:02Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354227,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T11:08:45Z",
+     "closed_at": "2026-12-18T11:36:17Z",
+     "merged_at": "2026-12-18T11:36:17Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354226,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T11:08:08Z",
+     "closed_at": "2026-12-18T11:36:17Z",
+     "merged_at": "2026-12-18T11:36:17Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354222,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T10:28:59Z",
+     "closed_at": "2026-12-18T11:47:04Z",
+     "merged_at": "2026-12-18T11:47:03Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354221,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T10:24:08Z",
+     "closed_at": "2026-12-18T10:51:30Z",
+     "merged_at": "2026-12-18T10:51:30Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354220,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T10:16:40Z",
+     "closed_at": "2026-12-18T10:39:27Z",
+     "merged_at": "2026-12-18T10:39:27Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354219,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T10:04:36Z",
+     "closed_at": "2026-12-18T10:26:45Z",
+     "merged_at": "2026-12-18T10:26:45Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354214,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T09:47:23Z",
+     "closed_at": "2026-12-18T11:46:19Z",
+     "merged_at": "2026-12-18T11:46:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354212,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T09:39:01Z",
+     "closed_at": "2026-12-18T10:01:13Z",
+     "merged_at": "2026-12-18T10:01:13Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354211,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T09:32:35Z",
+     "closed_at": "2026-12-18T10:51:13Z",
+     "merged_at": "2026-12-18T10:51:13Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354207,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T09:15:48Z",
+     "closed_at": "2026-12-18T09:43:15Z",
+     "merged_at": "2026-12-18T09:43:14Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354204,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T08:45:02Z",
+     "closed_at": "2026-12-18T11:36:17Z",
+     "merged_at": "2026-12-18T11:36:17Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354203,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T08:40:03Z",
+     "closed_at": "2026-12-18T09:01:49Z",
+     "merged_at": "2026-12-18T09:01:49Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354202,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T08:38:04Z",
+     "closed_at": "2026-12-18T09:01:01Z",
+     "merged_at": "2026-12-18T09:01:01Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354201,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T08:27:27Z",
+     "closed_at": "2026-12-18T09:01:01Z",
+     "merged_at": "2026-12-18T09:01:01Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354197,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T08:15:54Z",
+     "closed_at": "2026-12-18T11:01:11Z",
+     "merged_at": "2026-12-18T11:01:11Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354190,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T07:45:27Z",
+     "closed_at": "2026-12-18T08:52:36Z",
+     "merged_at": "2026-12-18T08:52:36Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354188,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T07:26:14Z",
+     "closed_at": "2026-12-18T08:51:26Z",
+     "merged_at": "2026-12-18T08:51:26Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354184,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T07:09:38Z",
+     "closed_at": "2026-12-18T08:26:59Z",
+     "merged_at": "2026-12-18T08:26:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354183,
+     "user": {
+      "login": "lszomoru",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T06:49:35Z",
+     "closed_at": "2026-12-18T08:02:49Z",
+     "merged_at": "2026-12-18T08:02:49Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354180,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T06:33:34Z",
+     "closed_at": "2026-12-18T06:44:16Z",
+     "merged_at": null,
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354179,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T06:32:18Z",
+     "closed_at": "2026-12-18T06:43:56Z",
+     "merged_at": null,
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354178,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T06:16:59Z",
+     "closed_at": "2026-12-18T07:30:58Z",
+     "merged_at": "2026-12-18T07:30:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354177,
+     "user": {
+      "login": "ulugbekna",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T06:16:41Z",
+     "closed_at": "2026-12-18T07:30:58Z",
+     "merged_at": "2026-12-18T07:30:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354172,
+     "user": {
+      "login": "chryw",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T05:08:56Z",
+     "closed_at": "2026-12-18T07:34:03Z",
+     "merged_at": "2026-12-18T07:34:03Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354166,
+     "user": {
+      "login": "chryw",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T04:55:39Z",
+     "closed_at": "2026-12-18T07:34:03Z",
+     "merged_at": "2026-12-18T07:34:03Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354158,
+     "user": {
+      "login": "deepak1556",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T02:56:03Z",
+     "closed_at": "2026-12-18T03:29:27Z",
+     "merged_at": "2026-12-18T03:29:27Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354148,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-18T01:24:47Z",
+     "closed_at": "2026-12-18T07:29:48Z",
+     "merged_at": "2026-12-18T07:29:47Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354146,
+     "user": {
+      "login": "sbatten",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T01:11:43Z",
+     "closed_at": "2026-12-18T07:54:14Z",
+     "merged_at": "2026-12-18T07:54:14Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354145,
+     "user": {
+      "login": "sbatten",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-18T01:11:05Z",
+     "closed_at": "2026-12-18T07:54:31Z",
+     "merged_at": "2026-12-18T07:54:31Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354134,
+     "user": {
+      "login": "osortega",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T00:07:05Z",
+     "closed_at": "2026-12-18T15:31:44Z",
+     "merged_at": "2026-12-18T15:31:44Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354131,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-17T23:57:17Z",
+     "closed_at": "2026-12-18T03:28:22Z",
+     "merged_at": "2026-12-18T03:28:22Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354127,
+     "user": {
+      "login": "kycutler",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T23:23:37Z",
+     "closed_at": "2026-12-18T19:20:17Z",
+     "merged_at": "2026-12-18T19:20:17Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354126,
+     "user": {
+      "login": "chrmarti",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T23:22:01Z",
+     "closed_at": "2026-12-18T15:36:30Z",
+     "merged_at": "2026-12-18T15:36:30Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354124,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T23:10:41Z",
+     "closed_at": "2026-12-18T18:15:14Z",
+     "merged_at": "2026-12-18T18:15:14Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354122,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T22:48:44Z",
+     "closed_at": "2026-12-18T01:42:35Z",
+     "merged_at": "2026-12-18T01:42:35Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354117,
+     "user": {
+      "login": "bhavyaus",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-17T22:19:00Z",
+     "closed_at": "2026-12-17T23:42:34Z",
+     "merged_at": "2026-12-17T23:42:34Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354116,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T22:14:52Z",
+     "closed_at": "2026-12-17T23:27:35Z",
+     "merged_at": "2026-12-17T23:27:35Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354115,
+     "user": {
+      "login": "juliagongms",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T22:14:17Z",
+     "closed_at": "2026-12-18T06:33:07Z",
+     "merged_at": "2026-12-18T06:33:07Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "juliagongms/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354114,
+     "user": {
+      "login": "bhavyaus",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-17T22:12:42Z",
+     "closed_at": "2026-12-17T23:27:35Z",
+     "merged_at": "2026-12-17T23:27:35Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354110,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T21:07:30Z",
+     "closed_at": "2026-12-17T21:56:27Z",
+     "merged_at": "2026-12-17T21:56:27Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354109,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T21:02:12Z",
+     "closed_at": "2026-12-17T21:54:10Z",
+     "merged_at": "2026-12-17T21:54:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354108,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T21:00:17Z",
+     "closed_at": "2026-12-17T22:46:16Z",
+     "merged_at": "2026-12-17T22:46:16Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354103,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T20:47:12Z",
+     "closed_at": "2026-12-17T23:27:35Z",
+     "merged_at": "2026-12-17T23:27:35Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354099,
+     "user": {
+      "login": "connor4312",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T20:45:37Z",
+     "closed_at": "2026-12-17T23:17:07Z",
+     "merged_at": "2026-12-17T23:17:07Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354098,
+     "user": {
+      "login": "justschen",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T20:45:19Z",
+     "closed_at": "2026-12-18T07:26:20Z",
+     "merged_at": "2026-12-18T07:26:20Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354092,
+     "user": {
+      "login": "justschen",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T20:42:57Z",
+     "closed_at": "2026-12-18T07:26:20Z",
+     "merged_at": "2026-12-18T07:26:19Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354086,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-17T19:38:46Z",
+     "closed_at": "2026-12-18T06:33:07Z",
+     "merged_at": "2026-12-18T06:33:07Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354084,
+     "user": {
+      "login": "bryanchen-d",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T19:36:22Z",
+     "closed_at": "2026-12-18T18:41:56Z",
+     "merged_at": "2026-12-18T18:41:56Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354083,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T19:35:51Z",
+     "closed_at": "2026-12-17T21:03:13Z",
+     "merged_at": "2026-12-17T21:03:13Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354082,
+     "user": {
+      "login": "dmitrivMS",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-17T19:27:18Z",
+     "closed_at": "2026-12-17T20:08:55Z",
+     "merged_at": "2026-12-17T20:08:55Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354071,
+     "user": {
+      "login": "sbatten",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T19:17:50Z",
+     "closed_at": "2026-12-18T07:54:49Z",
+     "merged_at": "2026-12-18T07:54:48Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354070,
+     "user": {
+      "login": "sbatten",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T19:16:56Z",
+     "closed_at": "2026-12-18T07:54:49Z",
+     "merged_at": "2026-12-18T07:54:48Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354068,
+     "user": {
+      "login": "roblourens",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T18:57:01Z",
+     "closed_at": "2026-12-17T22:42:43Z",
+     "merged_at": "2026-12-17T22:42:43Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354065,
+     "user": {
+      "login": "roblourens",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T17:56:15Z",
+     "closed_at": "2026-12-17T18:50:34Z",
+     "merged_at": "2026-12-17T18:50:34Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354064,
+     "user": {
+      "login": "chrmarti",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T17:44:45Z",
+     "closed_at": "2026-12-17T23:37:33Z",
+     "merged_at": "2026-12-17T23:37:33Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354060,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T17:34:37Z",
+     "closed_at": "2026-12-18T09:13:40Z",
+     "merged_at": "2026-12-18T09:13:40Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354059,
+     "user": {
+      "login": "chrmarti",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T17:29:19Z",
+     "closed_at": "2026-12-17T23:28:48Z",
+     "merged_at": "2026-12-17T23:28:48Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354058,
+     "user": {
+      "login": "roblourens",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T17:26:59Z",
+     "closed_at": "2026-12-17T21:54:10Z",
+     "merged_at": "2026-12-17T21:54:10Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354056,
+     "user": {
+      "login": "roblourens",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T17:20:21Z",
+     "closed_at": "2026-12-17T18:10:59Z",
+     "merged_at": "2026-12-17T18:10:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354055,
+     "user": {
+      "login": "benibenj",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T16:50:49Z",
+     "closed_at": "2026-12-17T17:38:51Z",
+     "merged_at": "2026-12-17T17:38:51Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354054,
+     "user": {
+      "login": "amunger",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T16:50:02Z",
+     "closed_at": "2026-12-17T18:52:14Z",
+     "merged_at": "2026-12-17T18:52:14Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354053,
+     "user": {
+      "login": "juliagongms",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T16:46:02Z",
+     "closed_at": "2026-12-17T17:03:31Z",
+     "merged_at": null,
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "juliagongms/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354050,
+     "user": {
+      "login": "chrmarti",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T16:26:49Z",
+     "closed_at": "2026-12-17T17:05:58Z",
+     "merged_at": "2026-12-17T17:05:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    },
+    {
+     "number": 354049,
+     "user": {
+      "login": "lramos15",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-17T16:23:39Z",
+     "closed_at": "2026-12-17T18:10:58Z",
+     "merged_at": "2026-12-17T18:10:58Z",
+     "draft": false,
+     "head": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     },
+     "base": {
+      "repo": {
+       "full_name": "microsoft/vscode"
+      }
+     }
+    }
+   ],
+   "link": "<https://api.github.com/repositories/41881900/pulls?state=closed&per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/41881900/pulls?state=closed&per_page=100&page=725>; rel=\"last\""
+  }
+ }
+}

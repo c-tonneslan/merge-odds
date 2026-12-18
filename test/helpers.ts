@@ -47,5 +47,7 @@ export function pr(partial: Partial<PullSummary> & { assoc?: string; login?: str
     created_at: created,
     closed_at: partial.closed_at ?? partial.merged_at ?? '2026-01-03T00:00:00Z',
     merged_at: partial.merged_at ?? null,
+    head: partial.head,
+    base: partial.base,
   };
 }

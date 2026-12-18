@@ -14,6 +14,7 @@ function stats(over: Partial<MergeStats> & { outsideClosed?: number; outsideMerg
     sampleSize: closed + 10,
     fetched: 100,
     botsExcluded: 0,
+    reclassified: { sameRepoBranch: 0, frequentMerger: 0 },
     outside: { closed, merged, rate: closed ? merged / closed : null, authors: closed },
     insider: { closed: 10, merged: 10, rate: 1, authors: 3 },
     medianDaysToMergeOutside: 3,
@@ -29,6 +30,13 @@ describe('computeVerdict on recorded repos', () => {
     const fx = loadFixture('repos', name);
     return computeVerdict(computeMergeStats(closedPulls(fx)), Date.parse(fx.recordedAt));
   };
+
+  it('microsoft/vscode has too few real outside PRs to judge', () => {
+    expect(at('microsoft__vscode')).toMatchObject({
+      kind: 'insufficient',
+      summary: 'Only 3 of the last 100 PRs came from outside the team.',
+    });
+  });
 
   it('quinn-rs/quinn is a good bet', () => {
     expect(at('quinn-rs__quinn')).toMatchObject({ kind: 'good', label: 'Good bet', summary: '81% of outside PRs get merged.' });
@@ -71,7 +79,7 @@ describe('computeVerdict thresholds', () => {
   it('needs at least 5 outside PRs', () => {
     expect(computeVerdict(stats({ outsideClosed: 4, outsideMerged: 4 }), NOW)).toMatchObject({
       kind: 'insufficient',
-      summary: 'Only 4 outside PRs in the sample.',
+      summary: 'Only 4 of the last 14 PRs came from outside the team.',
     });
     expect(computeVerdict(stats({ outsideClosed: 5, outsideMerged: 5 }), NOW).kind).toBe('good');
     expect(computeVerdict(stats({ outsideClosed: 0, outsideMerged: 0 }), NOW).summary).toMatch(/No outside contributions/);
