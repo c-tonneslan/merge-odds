@@ -1,0 +1,44 @@
+{
+ "recordedAt": "2026-12-18T22:53:22.927Z",
+ "target": "quinn-rs/quinn#2957",
+ "responses": {
+  "/repos/quinn-rs/quinn/issues/2957": {
+   "status": 200,
+   "body": {
+    "number": 2957,
+    "state": "open",
+    "assignees": []
+   }
+  },
+  "/repos/quinn-rs/quinn/issues/2957/timeline?per_page=100&page=1": {
+   "status": 200,
+   "body": [
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-10-26T08:24:05Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2958,
+       "title": "udp: retry rejected Windows IPv4 source hints",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2958",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "acking-you"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2958"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "recordedAt": "2026-12-18T22:53:22.519Z",
+ "target": "quinn-rs/quinn#3006",
+ "responses": {
+  "/repos/quinn-rs/quinn/issues/3006": {
+   "status": 200,
+   "body": {
+    "number": 3006,
+    "state": "open",
+    "assignees": []
+   }
+  },
+  "/repos/quinn-rs/quinn/issues/3006/timeline?per_page=100&page=1": {
+   "status": 200,
+   "body": [
+    {
+     "event": "unsubscribed",
+     "created_at": "2026-11-15T00:15:18Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-11-27T08:13:54Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 911,
+       "title": "Bytes returned by reads keep the whole receive batch buffer alive (up to 2 MiB on Linux)",
+       "html_url": "https://github.com/n0-computer/noq/issues/911",
+       "state": "open",
+       "user": {
+        "login": "rklaehn"
+       },
+       "repository": {
+        "full_name": "n0-computer/noq"
+       },
+       "repository_url": "https://api.github.com/repos/n0-computer/noq",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-12-06T15:23:47Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2976,
+       "title": "proto: bound assembler gaps by the data buffered",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2976",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "nfilament"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2976"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-12-07T07:36:39Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-12-07T12:41:31Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 3082,
+       "title": "Fix recv buffer pinning",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/3082",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "0xdeafbeef"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/3082"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-12-07T21:04:49Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 3090,
+       "title": "[0.11.x] proto: don't let retained data hold receive buffers",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/3090",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "turone"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/3090"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-12-13T04:50:32Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 221,
+       "title": "Give quinn one datagram per buffer, and bound what an unauthenticated connection receives",
+       "html_url": "https://github.com/vcarus/volto/pull/221",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "vcarus"
+       },
+       "repository": {
+        "full_name": "vcarus/volto"
+       },
+       "repository_url": "https://api.github.com/repos/vcarus/volto",
+       "pull_request": {
+        "merged_at": "2026-12-13T04:55:58Z",
+        "html_url": "https://github.com/vcarus/volto/pull/221"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1411 @@
+{
+ "recordedAt": "2026-12-18T22:53:20.408Z",
+ "target": "quinn-rs/quinn",
+ "responses": {
+  "/repos/quinn-rs/quinn/contents/": {
+   "status": 200,
+   "body": [
+    {
+     "name": ".cargo",
+     "path": ".cargo",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/.cargo"
+    },
+    {
+     "name": ".codecov.yml",
+     "path": ".codecov.yml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.codecov.yml"
+    },
+    {
+     "name": ".github",
+     "path": ".github",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/.github"
+    },
+    {
+     "name": ".gitignore",
+     "path": ".gitignore",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.gitignore"
+    },
+    {
+     "name": "CONTRIBUTING.md",
+     "path": "CONTRIBUTING.md",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/CONTRIBUTING.md"
+    },
+    {
+     "name": "Cargo.lock",
+     "path": "Cargo.lock",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/Cargo.lock"
+    },
+    {
+     "name": "Cargo.toml",
+     "path": "Cargo.toml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/Cargo.toml"
+    },
+    {
+     "name": "LICENSE-APACHE",
+     "path": "LICENSE-APACHE",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/LICENSE-APACHE"
+    },
+    {
+     "name": "LICENSE-MIT",
+     "path": "LICENSE-MIT",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/LICENSE-MIT"
+    },
+    {
+     "name": "README.md",
+     "path": "README.md",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/README.md"
+    },
+    {
+     "name": "bench",
+     "path": "bench",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/bench"
+    },
+    {
+     "name": "codecov.yml",
+     "path": "codecov.yml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/codecov.yml"
+    },
+    {
+     "name": "deny.toml",
+     "path": "deny.toml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/deny.toml"
+    },
+    {
+     "name": "docs",
+     "path": "docs",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/docs"
+    },
+    {
+     "name": "fuzz",
+     "path": "fuzz",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/fuzz"
+    },
+    {
+     "name": "perf",
+     "path": "perf",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/perf"
+    },
+    {
+     "name": "quinn-proto",
+     "path": "quinn-proto",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/quinn-proto"
+    },
+    {
+     "name": "quinn-udp",
+     "path": "quinn-udp",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/quinn-udp"
+    },
+    {
+     "name": "quinn",
+     "path": "quinn",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/quinn"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/pulls?state=open&per_page=1": {
+   "status": 200,
+   "body": [
+    {
+     "number": 3135,
+     "user": {
+      "login": "rafixbo",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-18T12:53:53Z",
+     "closed_at": null,
+     "merged_at": null,
+     "draft": false
+    }
+   ],
+   "link": "<https://api.github.com/repositories/127870944/pulls?state=open&per_page=1&page=2>; rel=\"next\", <https://api.github.com/repositories/127870944/pulls?state=open&per_page=1&page=99>; rel=\"last\""
+  },
+  "/repos/quinn-rs/quinn/contents/.github": {
+   "status": 200,
+   "body": [
+    {
+     "name": "CODEOWNERS",
+     "path": ".github/CODEOWNERS",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.github/CODEOWNERS"
+    },
+    {
+     "name": "FUNDING.yml",
+     "path": ".github/FUNDING.yml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.github/FUNDING.yml"
+    },
+    {
+     "name": "dependabot.yml",
+     "path": ".github/dependabot.yml",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.github/dependabot.yml"
+    },
+    {
+     "name": "pull_request_template.md",
+     "path": ".github/pull_request_template.md",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/.github/pull_request_template.md"
+    },
+    {
+     "name": "workflows",
+     "path": ".github/workflows",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/.github/workflows"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/contents/docs": {
+   "status": 200,
+   "body": [
+    {
+     "name": "book",
+     "path": "docs/book",
+     "type": "dir",
+     "html_url": "https://github.com/quinn-rs/quinn/tree/main/docs/book"
+    },
+    {
+     "name": "quin-logo.psd",
+     "path": "docs/quin-logo.psd",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/docs/quin-logo.psd"
+    },
+    {
+     "name": "thumbnail.svg",
+     "path": "docs/thumbnail.svg",
+     "type": "file",
+     "html_url": "https://github.com/quinn-rs/quinn/blob/main/docs/thumbnail.svg"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/contents/CONTRIBUTING.md": {
+   "status": 200,
+   "body": "# Contributing\n\nThanks for considering helping this project. There are many ways you can help: using the library\nand reporting bugs, reporting usability issues, making additions and improvements to the library,\ndocumentation and finding security bugs.\n\n## Reporting bugs\n\nPlease file a GitHub issue. Include as much information as possible. Suspected protocol bugs are\neasier debugged with a pcap or reproduction steps.\n\nFeel free to file GitHub issues to get help, or ask a question.\n\nIf you believe you've found a security bug please\n[open a draft security advisory](https://github.com/quinn-rs/quinn/security/advisories/new)\nin GitHub, and not as a regular repository issue.\n\n## AI policy\n\nUsing AI (LLMs) as tools for coding is welcome. A high bar is held for all contributions to this\nproject. Moreover, the project maintainers remain responsible for any code that is published as\npart of a release. Contributors are expected to be responsible for any code they publish.\n\nAI should not be used to generate comments when communicating with maintainers. Comments are\nexpected to be written by humans. Comments that are believed to be written by AI may be hidden\nwithout notice.\n\nIf you are opening an issue, you should be able to describe the problem in your own words.\n\nIf you are opening a pull request, you are expected to be able to explain the proposed changes in\nyour own words. This includes the pull request body and responses to questions. Make sure you have\nreviewed the PR yourself before submitting it for review to the maintainers. Do not copy responses\nfrom the AI when replying to questions from maintainers.\n\nIf you wish to include context from an interaction with AI in your comments, it must be in a\nquote block (using `>`) and disclosed as such. It must be accompanied by human commentary\nexplaining the relevance and implications of the context. Do not share long snippets.\n\nAI is useful when communicating as a non-native English speaker. If you are using AI to edit your\ncomments for this purpose, please take the time to ensure it reflects your own voice and ideas.\nWhen using AI for translation, we recommend writing in your native language and including the AI\ntranslation in a quote block.\n\n## Code changes\n\nSome ideas and guidelines for contributions:\n\n- For large features, file an issue prior to starting work.\n  This means everyone can see what is in progress prior to a PR.\n- Feel free to submit a PR even if the work is not totally finished, for early feedback.\n- Prefer not to reference GitHub issue or PR numbers in commit messages.\n- Try to keep code formatting commits separate from functional commits.\n\n## Commit history\n\nWe prefer to keep the commit history clean and easy to follow. As such, we prefer small commits\nthat do one thing. In particular:\n\n* Avoid mixing refactoring and functional changes in the same commit if possible\n* Make mechanical changes (like renaming or moving code around) in a separate commit\n* Isolate updates to `Cargo.lock` in their own commits\n\nOur default workflow is to rebase clean commit history from a PR to `main`. As a result,\nwe ask that review feedback is addressed in the originating commit rather than in new commits,\nby amending existing commits or squashing later commits back into the original commit(s).\n\n## Testing\n\nPRs which cause test failures or a significant coverage decrease are unlikely to be accepted.\n\n## Style guide\n\n### Ordering\n\n#### Top-down ordering within modules\n\nWithin a module, we prefer to order items top-down. This means that items within\na module will depend on items defined below them, but not (usually) above them.\nThe idea here is that the public API, with more internal dependencies, will be\nread (and changed) more often, and putting it closer to the top of the module\nmakes it more accessible.\n\nUsually `const` values will thus go on the bottom of the module (least complex,\nusually no dependencies of their own), although in larger modules it can make\nsense to place a `const` directly below the user (especially if there is a\nsingle user, or just a few co-located users).\n\nThe `#[cfg(test)] mod tests {}` module goes on the very bottom, if present.\nOther module definitions (like `mod foo { .. }`) can be ordered among other\nitems as it makes sense in the context of the items imported from them.\nModule declarations (like `mod foo;`) should be ordered before other items\nbut after imports. Imports from local modules (both declared and defined)\nshould be kept close to the module declaration/definition.\n\nFiles that have substantial amounts of code inside inline modules should\nprobably avoid also having much code outside of these modules.\n\n#### Ordering for a given type\n\nFor a given type, we prefer to order items as follows:\n\n1. The type definition (`struct` or `enum`)\n2. The inherent `impl` block (that is, not a trait implementation)\n3. `impl` blocks for traits, from most specific to least specific.\n   The least specific would be something like a `Debug` or `Clone` impl.\n\n#### Ordering associated functions within an inherent `impl` block\n\nHere's a guide to how we like to order associated functions:\n\n0. Associated functions (that is, `fn foo() {}` instead of `fn foo(&self) {}`)\n1. Constructors, starting with the constructor that takes the least arguments\n2. Public API that takes a `&mut self`\n3. Public API that takes a `&self`\n4. Private API that takes a `&mut self`\n5. Private API that takes a `&self`\n6. `const` values\n\nNote that we usually also practice top-down ordering here; where these are in\nconflict, make a choice that you think makes sense. For getters and setters, the\norder should typically mirror the order of the fields in the type definition.\n\n#### Attribute ordering\n\nOrder attributes so that documentation appears first, and the attributes with the\nmost effect on the meaning and function of the type appear last.  For example:\n\n```rust\n/// Doc comment always first\n#[cfg(feature-gates)]\n#[allow(lint-configuration)]\n#[non_exhaustive]\n#[derive(Clone, Debug)]\npub struct Foo;\n```\n\nPrefer to write `derive`d traits in alphabetical order.\n\n### Functions\n\n#### Consider avoiding short single-use functions\n\nWhile single-use functions can make sense if the algorithm is sufficiently complex\nthat it warrants an explicit name and interface, using many short single-use\nfunctions can make the code harder to follow, due to having to jump around in order\nto gain an understanding of what's going on. When writing a single-use function,\nconsider whether it needs the dedicated interface, or if it could be inlined into\nits caller instead.\n\n#### Consider avoiding free-standing functions\n\nIf a function's semantics or implementation are strongly dependent on one of its\narguments, and the argument is defined in a type within the current crate,\nprefer using a method on the type. Similarly, if a function is taking multiple\narguments that originate from the same common type in all call-sites it is\na strong candidate for becoming a method on the type.\n\n#### Order arguments from most specific to least specific\n\nWhen writing a function, we prefer to order arguments from most specific to\nleast specific. This means that an `image_id` might go before the `domain`,\nwhich will go before the `app` context. More specific arguments are more\ndifferentiating between a given function and other functions, so putting them\nfirst makes it easier to infer the context/meaning of the function (compared to\nstarting with a number of generic context-like types).\n\n#### Use `impl` where possible\n\nWe prefer to use `impl ...` for arguments and return types when there's a single\nuse of the type. Generic type argument bounds add a level of indirection that's\nharder to read in one pass.\n\n#### Avoid type elision for fully qualified function calls\n\nWe prefer to write [fully qualified function calls] with types included, rather\nthan elided. For example:\n\n```rust\n// Incorrect:\n<_>::default()\n\n// Correct:\nCertificateChain::default()\n```\n\n[fully qualified function calls]: https://doc.rust-lang.org/beta/reference/expressions/call-expr.html#disambiguating-function-calls\n\n#### Validation\n\nWhere possible, avoid writing `validate` or `check` type functions that try to\ncheck for error conditions based on the state of a populated object. Prefer\n[\"parse, don't validate\"](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)\nstyle and try to use the type system to make it impossible for invalid states to\nbe represented.\n\n#### Error handling\n\nWe use `Result` types pervasively throughout the code to signal error cases.\nOutside of unit/integration tests we prefer to avoid `unwrap()` and `expect()`\ncalls unless there is a clear invariant which can be locally validated by the\nstructure of the code. If there is such an invariant, we usually add a comment\nexplaining how the invariant is upheld. In other cases (especially for error\ncases which can arise from network traffic, which could represent an attacker),\nwe always prefer to handle errors and ultimately return an error to the network\npeer or close the connection.\n\n### Expressions\n\n#### Avoid single-use bindings\n\nWe generally make full use of the expression-oriented nature of Rust. For\nexample, when using iterators we prefer to use `map` and other combinators\ninstead of `for`-loops when possible, and will often avoid variable bindings if\na variable is only used once. Naming variables takes cognitive efforts, and so\ndoes tracking references to bindings in your mind. One metric we like to\nminimize is the number of mutable bindings in a given scope.\n\nRemember that the overall goal is to make the code easy to understand.\nCombinators can help with this by eliding boilerplate (like replacing a\n`None => None` arm with a `map()` call), but they can also make it harder to\nunderstand the code. One example is that a combinator chain like\n`.map().map_err()` might be harder to understand than a `match` statement\n(since, in this case, both of the arms have a significant transformation).\n\n#### Use early `return` and `continue` to reduce nesting\n\nThe typed nature of Rust can cause some code to end up at deeply indented\nlevels, which we call \"rightward drift\". This makes lines shorter, making the\ncode harder to read. To avoid this, try to `return` early for error cases, or\n`continue` early in a loop to skip an iteration.\n\n#### Hoist common expression returns\n\nWhen writing a `match` or `if` expression that has arms that each share a return\ntype (e.g. `Ok(...)`), hoist the commonality outside the `match`. This helps\nseparate out the important differences and reduces code duplication.\n\n```rust\n// Incorrect:\nmatch foo {\n    1..10 => Ok(do_one_thing()),\n    _ => Ok(do_another()),\n}\n\n// Correct:\nOk(match foo {\n    1..10 => do_one_thing(),\n    _ => do_another(),\n})\n```\n\n#### Avoid `ref` in match patterns\n\nWhen writing match expressions, try to avoid using `ref` in patterns. Prefer\ntaking a reference on the\n[scrutinee](https://doc.rust-lang.org/reference/expressions/match-expr.html)\nof the `match`.\n\nSince the addition of [binding\nmodes](https://rust-lang.github.io/rfcs/2005-match-ergonomics.html) for improved\nmatch ergonomics the `ref` keyword is unidiomatic and can be unfamiliar to\nreaders.\n\n### Naming\n\n#### Use concise names\n\nWe prefer concise names, especially for local variables, but prefer to\nexpand acronyms/abbreviations that are not very well known (e.g. prefer\n`key_usage` instead of `ku`, `anonymous` instead of `anon`). Extremely common\nshort-forms like `url` are acceptable.\n\nAvoid adding a suffix for a variable that describes its type (provided that its\ntype is hard to confuse with other types -- for example, we do still use `_id`\nsuffixes because we usually use numeric IDs for database entities). The\nprecision/conciseness trade-off for variable names also depends on the scope of\nthe binding.\n\n#### Avoid `get_` prefixes\n\nPer the\n[API guidelines](https://rust-lang.github.io/api-guidelines/naming.html#getter-names-follow-rust-convention-c-getter),\n`get_()` prefixes are discouraged.\n\n#### Enum variants\n\nWhen implementing or modifying an `enum` type, list its variants in alphabetical\norder. It's acceptable to ignore this advice when matching the order imposed by\nan external source, e.g. a standards document.\n\nPrefer active verbs for variant names. E.g. `Allow` instead of `Allowed`,\n`Forbid` instead of `Forbidden`. Avoid faux-bools like `Yes` and `No`, instead\npreferring variant names that are descriptive of the different states.\n\n#### Don't elide generic lifetimes\n\nWe prefer not to elide lifetimes when naming types that are generic over\nlifetimes. Always include a lifetime placeholder (e.g. `<'_>`) to avoid\nconfusion.\n\n### Imports\n\nWe use 3 blocks of imports in our Rust files:\n\n1. `std` imports\n2. Imports from external crates\n3. Crate-internal imports\n\nWe believe that this makes it easier to see where a particular import comes from.\n\nWithin the import blocks we prefer to separate imports that don't share a parent\nmodule. For example,\n\n```rust\n// Incorrect\nuse alloc::{format, vec::Vec};\n\n// Correct\nuse alloc::format;\nuse alloc::vec::Vec;\n```\n\nWe prefer to reference items by an imported symbol name instead of\nusing qualified references. Qualification paths generally add noise and are\nunnecessary. The one exception to this is when the symbol name is overly\ngeneric, or easily confused between different crates. In this case we prefer to\nimport the symbol name under an alias, or if the parent module name is short,\nusing a one-level qualified path. E.g. for a crate with a local `Error` type,\nprefer to `use std::error::Error as StdError`.\n\n### Comments\n\nCrate items should have descriptive documentation comments on them. These are required for\nany publicly exposed items.\n\nAll comments (documentation comments or not) should be wrapped to 100 columns.\n\nIn addition to the conventions above, all documentation comments should conform to\n[Appendix A of Rust RFC 1574][1574-A].\n\n[1574-A]: https://rust-lang.github.io/rfcs/1574-more-api-documentation-conventions.html#appendix-a-full-conventions-text\n\n### Misc\n\n#### Numeric literals\n\nPrefer a numeric base that fits with the domain of the value being used. E.g.\nuse hexadecimal for protocol message literals, and octal for UNIX privileges.\nUse digit grouping to make larger numeric constants easy to read, e.g. use\n`100_000_000` instead of `100000000`.\n\n#### Avoid type aliases\n\nWe prefer to avoid type aliases as they obfuscate the underlying type and\ndon't provide additional type safety. Using the\n[newtype idiom](https://doc.rust-lang.org/rust-by-example/generics/new_types.html)\nis one alternative when an abstraction boundary is worth the added complexity.\n\n## Design and Architecture\n\nSome general concepts about how the library should fit together:\n\n- Small mandatory API\n- Safe and sensible defaults\n- Separation of mechanism and policy\n\n### Small mandatory API\n\nWe should try to keep the API for achieving the most common goals\nas simple as possible.  Good models for this are `simpleclient` and\n`simpleserver`.  The purpose of this is to allow people interacting\nwith the library for the first time to make progress.\n\n### Safe and sensible defaults\n\nWe should be confident to make decisions on behalf of our users and\nexpress that in the [library's defaults][defaults].  It is good to\nencode our experience of TLS in this way, and we should not require that\nusers are experts in TLS to end up with a result that is working,\nsecure, stable, and performant.\n\n[defaults]: https://docs.rs/rustls/latest/rustls/manual/_05_defaults/index.html\n\n### Separation of mechanism and policy\n\nA configuration knob with a good default is preferable to a fixed\nbehavior, even if the end result is the same for 99% of users.\n\nWith that said, we should take care to avoid overloading users with\nchoices, and direct them (with examples, documentation, and simplified\ntop-level APIs) away from that complexity.\n\nThere is quite a lot of nuance here: configuration should avoid allowing\nbad outcomes (in the cryptographic, memory safety, and \"good netizen\" senses).\nWhere that is not possible we typically include `danger` in API naming to\nassist code reviewers of end-user code.\n"
+  },
+  "/repos/quinn-rs/quinn/pulls?state=closed&per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "number": 3129,
+     "user": {
+      "login": "rafixbo",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T10:50:17Z",
+     "closed_at": "2026-12-18T12:58:26Z",
+     "merged_at": "2026-12-18T12:58:26Z",
+     "draft": false
+    },
+    {
+     "number": 3127,
+     "user": {
+      "login": "Mukunth1004",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-17T05:15:54Z",
+     "closed_at": "2026-12-17T22:44:55Z",
+     "merged_at": "2026-12-17T22:44:55Z",
+     "draft": false
+    },
+    {
+     "number": 3125,
+     "user": {
+      "login": "park285",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-16T16:51:03Z",
+     "closed_at": "2026-12-18T02:00:40Z",
+     "merged_at": "2026-12-18T02:00:40Z",
+     "draft": false
+    },
+    {
+     "number": 3119,
+     "user": {
+      "login": "vcarus",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-15T06:48:27Z",
+     "closed_at": "2026-12-18T01:32:52Z",
+     "merged_at": "2026-12-18T01:32:52Z",
+     "draft": false
+    },
+    {
+     "number": 3116,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-14T13:02:10Z",
+     "closed_at": "2026-12-14T13:07:26Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3115,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-14T13:02:05Z",
+     "closed_at": "2026-12-14T13:49:35Z",
+     "merged_at": "2026-12-14T13:49:35Z",
+     "draft": false
+    },
+    {
+     "number": 3114,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-14T13:01:55Z",
+     "closed_at": "2026-12-18T15:43:51Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3106,
+     "user": {
+      "login": "Yashbhu",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-12T14:41:52Z",
+     "closed_at": "2026-12-15T16:53:47Z",
+     "merged_at": "2026-12-15T16:53:47Z",
+     "draft": false
+    },
+    {
+     "number": 3105,
+     "user": {
+      "login": "GustavoWidman",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-12-11T10:49:33Z",
+     "closed_at": "2026-12-11T11:02:31Z",
+     "merged_at": "2026-12-11T11:02:31Z",
+     "draft": false
+    },
+    {
+     "number": 3104,
+     "user": {
+      "login": "banou26",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-12-10T15:42:52Z",
+     "closed_at": "2026-12-15T02:38:36Z",
+     "merged_at": "2026-12-15T02:38:36Z",
+     "draft": false
+    },
+    {
+     "number": 3103,
+     "user": {
+      "login": "gretchenfrage",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-10T01:39:48Z",
+     "closed_at": "2026-12-10T04:47:26Z",
+     "merged_at": "2026-12-10T04:47:26Z",
+     "draft": false
+    },
+    {
+     "number": 3098,
+     "user": {
+      "login": "ibigbug",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-08T11:23:22Z",
+     "closed_at": "2026-12-10T22:04:39Z",
+     "merged_at": "2026-12-10T22:04:39Z",
+     "draft": false
+    },
+    {
+     "number": 3097,
+     "user": {
+      "login": "ibigbug",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-08T10:30:34Z",
+     "closed_at": "2026-12-08T11:25:16Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3096,
+     "user": {
+      "login": "ibigbug",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-08T10:29:50Z",
+     "closed_at": "2026-12-10T22:53:46Z",
+     "merged_at": "2026-12-10T22:53:46Z",
+     "draft": false
+    },
+    {
+     "number": 3095,
+     "user": {
+      "login": "gretchenfrage",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-08T01:56:47Z",
+     "closed_at": "2026-12-10T01:47:17Z",
+     "merged_at": "2026-12-10T01:47:17Z",
+     "draft": false
+    },
+    {
+     "number": 3088,
+     "user": {
+      "login": "gretchenfrage",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-07T16:59:00Z",
+     "closed_at": "2026-12-08T00:50:54Z",
+     "merged_at": "2026-12-08T00:50:54Z",
+     "draft": false
+    },
+    {
+     "number": 3086,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-07T14:48:32Z",
+     "closed_at": "2026-12-07T19:11:35Z",
+     "merged_at": "2026-12-07T19:11:35Z",
+     "draft": false
+    },
+    {
+     "number": 3085,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-12-07T14:44:49Z",
+     "closed_at": "2026-12-07T19:17:14Z",
+     "merged_at": "2026-12-07T19:17:14Z",
+     "draft": false
+    },
+    {
+     "number": 3084,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-07T13:02:26Z",
+     "closed_at": "2026-12-07T15:07:06Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3083,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-07T13:02:15Z",
+     "closed_at": "2026-12-07T15:07:19Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3079,
+     "user": {
+      "login": "gretchenfrage",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-12-07T04:26:30Z",
+     "closed_at": "2026-12-10T01:29:32Z",
+     "merged_at": "2026-12-10T01:29:31Z",
+     "draft": false
+    },
+    {
+     "number": 3078,
+     "user": {
+      "login": "Suzukaa-a",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-06T15:24:27Z",
+     "closed_at": "2026-12-06T20:04:27Z",
+     "merged_at": "2026-12-06T20:04:27Z",
+     "draft": false
+    },
+    {
+     "number": 3077,
+     "user": {
+      "login": "Suzukaa-a",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-06T15:24:23Z",
+     "closed_at": "2026-12-06T20:00:03Z",
+     "merged_at": "2026-12-06T20:00:03Z",
+     "draft": false
+    },
+    {
+     "number": 3070,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-04T20:57:32Z",
+     "closed_at": "2026-12-09T10:29:52Z",
+     "merged_at": "2026-12-09T10:29:52Z",
+     "draft": false
+    },
+    {
+     "number": 3067,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-04T17:01:03Z",
+     "closed_at": "2026-12-09T03:27:25Z",
+     "merged_at": "2026-12-09T03:27:25Z",
+     "draft": false
+    },
+    {
+     "number": 3065,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-04T04:27:58Z",
+     "closed_at": "2026-12-04T17:03:26Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3064,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-04T04:09:37Z",
+     "closed_at": "2026-12-07T11:57:10Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3063,
+     "user": {
+      "login": "vcarus",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-04T02:36:26Z",
+     "closed_at": "2026-12-07T20:27:19Z",
+     "merged_at": "2026-12-07T20:27:19Z",
+     "draft": false
+    },
+    {
+     "number": 3059,
+     "user": {
+      "login": "xtqqczze",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-02T13:09:12Z",
+     "closed_at": "2026-12-02T13:38:24Z",
+     "merged_at": "2026-12-02T13:38:24Z",
+     "draft": false
+    },
+    {
+     "number": 3057,
+     "user": {
+      "login": "snoopuppy582",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-02T05:52:25Z",
+     "closed_at": "2026-12-17T09:28:58Z",
+     "merged_at": "2026-12-17T09:28:57Z",
+     "draft": false
+    },
+    {
+     "number": 3052,
+     "user": {
+      "login": "xtqqczze",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-12-02T00:44:39Z",
+     "closed_at": "2026-12-03T09:14:46Z",
+     "merged_at": "2026-12-03T09:14:46Z",
+     "draft": false
+    },
+    {
+     "number": 3051,
+     "user": {
+      "login": "edaniels",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T16:02:25Z",
+     "closed_at": "2026-12-01T11:41:37Z",
+     "merged_at": "2026-12-01T11:41:37Z",
+     "draft": false
+    },
+    {
+     "number": 3049,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T13:03:05Z",
+     "closed_at": "2026-11-30T13:13:37Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3048,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T13:02:55Z",
+     "closed_at": "2026-11-30T13:23:39Z",
+     "merged_at": "2026-11-30T13:23:39Z",
+     "draft": false
+    },
+    {
+     "number": 3047,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T13:02:43Z",
+     "closed_at": "2026-11-30T13:15:52Z",
+     "merged_at": "2026-11-30T13:15:52Z",
+     "draft": false
+    },
+    {
+     "number": 3046,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T10:59:05Z",
+     "closed_at": "2026-12-14T13:11:32Z",
+     "merged_at": "2026-12-14T13:11:31Z",
+     "draft": false
+    },
+    {
+     "number": 3044,
+     "user": {
+      "login": "CodeDoctorDE",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T10:31:37Z",
+     "closed_at": "2026-12-02T09:11:24Z",
+     "merged_at": "2026-12-02T09:11:24Z",
+     "draft": false
+    },
+    {
+     "number": 3043,
+     "user": {
+      "login": "OyeyipoEmmanuel",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T10:31:32Z",
+     "closed_at": "2026-11-30T11:07:57Z",
+     "merged_at": "2026-11-30T11:07:57Z",
+     "draft": false
+    },
+    {
+     "number": 3041,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-30T00:24:45Z",
+     "closed_at": "2026-11-30T09:02:22Z",
+     "merged_at": "2026-11-30T09:02:22Z",
+     "draft": false
+    },
+    {
+     "number": 3040,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-29T22:07:36Z",
+     "closed_at": "2026-11-29T22:19:55Z",
+     "merged_at": "2026-11-29T22:19:55Z",
+     "draft": false
+    },
+    {
+     "number": 3038,
+     "user": {
+      "login": "archidoge0",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-29T04:55:00Z",
+     "closed_at": "2026-11-29T19:06:23Z",
+     "merged_at": "2026-11-29T19:06:23Z",
+     "draft": false
+    },
+    {
+     "number": 3034,
+     "user": {
+      "login": "turone",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-27T20:25:51Z",
+     "closed_at": "2026-11-27T20:48:56Z",
+     "merged_at": "2026-11-27T20:48:55Z",
+     "draft": false
+    },
+    {
+     "number": 3032,
+     "user": {
+      "login": "subamanis",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-27T18:00:10Z",
+     "closed_at": "2026-11-29T21:37:48Z",
+     "merged_at": "2026-11-29T21:37:48Z",
+     "draft": false
+    },
+    {
+     "number": 3031,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-11-27T11:20:01Z",
+     "closed_at": "2026-11-27T19:39:49Z",
+     "merged_at": "2026-11-27T19:39:49Z",
+     "draft": false
+    },
+    {
+     "number": 3030,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-11-27T10:14:10Z",
+     "closed_at": "2026-11-27T15:56:33Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3028,
+     "user": {
+      "login": "janeblower",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-26T16:34:45Z",
+     "closed_at": "2026-11-27T06:15:16Z",
+     "merged_at": "2026-11-27T06:15:16Z",
+     "draft": false
+    },
+    {
+     "number": 3026,
+     "user": {
+      "login": "nate-trojian",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-25T19:42:14Z",
+     "closed_at": "2026-11-26T14:19:25Z",
+     "merged_at": "2026-11-26T14:19:24Z",
+     "draft": false
+    },
+    {
+     "number": 3023,
+     "user": {
+      "login": "nate-trojian",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-24T05:13:26Z",
+     "closed_at": "2026-11-25T18:20:53Z",
+     "merged_at": "2026-11-25T18:20:53Z",
+     "draft": false
+    },
+    {
+     "number": 3022,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-23T13:03:15Z",
+     "closed_at": "2026-11-23T15:53:59Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3021,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-23T13:03:07Z",
+     "closed_at": "2026-11-24T09:57:19Z",
+     "merged_at": "2026-11-24T09:57:19Z",
+     "draft": false
+    },
+    {
+     "number": 3020,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-23T13:03:00Z",
+     "closed_at": "2026-11-24T10:01:51Z",
+     "merged_at": "2026-11-24T10:01:51Z",
+     "draft": false
+    },
+    {
+     "number": 3019,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-23T13:02:48Z",
+     "closed_at": "2026-11-24T10:07:05Z",
+     "merged_at": "2026-11-24T10:07:05Z",
+     "draft": false
+    },
+    {
+     "number": 3018,
+     "user": {
+      "login": "mahdi-mysten",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-23T12:43:54Z",
+     "closed_at": "2026-11-23T20:52:25Z",
+     "merged_at": null,
+     "draft": true
+    },
+    {
+     "number": 3016,
+     "user": {
+      "login": "Mohammed-Bakir",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-21T22:07:46Z",
+     "closed_at": "2026-11-22T09:52:40Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3015,
+     "user": {
+      "login": "Mohammed-Bakir",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-21T13:17:05Z",
+     "closed_at": "2026-11-22T09:53:26Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3014,
+     "user": {
+      "login": "simonlapin",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-20T15:02:15Z",
+     "closed_at": "2026-11-20T15:49:20Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3012,
+     "user": {
+      "login": "turone",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-17T16:24:00Z",
+     "closed_at": "2026-11-27T20:47:24Z",
+     "merged_at": "2026-11-27T20:47:24Z",
+     "draft": false
+    },
+    {
+     "number": 3010,
+     "user": {
+      "login": "janeblower",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-17T12:53:14Z",
+     "closed_at": "2026-11-26T15:10:27Z",
+     "merged_at": "2026-11-26T15:10:27Z",
+     "draft": false
+    },
+    {
+     "number": 3009,
+     "user": {
+      "login": "janeblower",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-17T12:40:27Z",
+     "closed_at": "2026-11-25T18:30:22Z",
+     "merged_at": "2026-11-25T18:30:22Z",
+     "draft": false
+    },
+    {
+     "number": 3008,
+     "user": {
+      "login": "mahdi-mysten",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-17T11:02:17Z",
+     "closed_at": "2026-11-25T18:37:03Z",
+     "merged_at": "2026-11-25T18:37:03Z",
+     "draft": false
+    },
+    {
+     "number": 3007,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-16T13:03:07Z",
+     "closed_at": "2026-11-17T10:00:41Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 3005,
+     "user": {
+      "login": "WynaZ",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-13T17:27:34Z",
+     "closed_at": "2026-11-20T15:09:44Z",
+     "merged_at": "2026-11-20T15:09:44Z",
+     "draft": false
+    },
+    {
+     "number": 3002,
+     "user": {
+      "login": "birneee",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-10T18:25:36Z",
+     "closed_at": "2026-11-12T08:00:43Z",
+     "merged_at": "2026-11-12T08:00:42Z",
+     "draft": false
+    },
+    {
+     "number": 3000,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-11-10T14:11:24Z",
+     "closed_at": "2026-11-12T07:58:46Z",
+     "merged_at": "2026-11-12T07:58:46Z",
+     "draft": false
+    },
+    {
+     "number": 2997,
+     "user": {
+      "login": "bayanasar",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-09T22:58:36Z",
+     "closed_at": "2026-11-11T09:07:53Z",
+     "merged_at": "2026-11-11T09:07:53Z",
+     "draft": false
+    },
+    {
+     "number": 2996,
+     "user": {
+      "login": "nattergabriel",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-09T16:05:50Z",
+     "closed_at": "2026-11-09T20:28:14Z",
+     "merged_at": "2026-11-09T20:28:14Z",
+     "draft": false
+    },
+    {
+     "number": 2995,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-11-09T15:03:33Z",
+     "closed_at": "2026-11-09T20:36:17Z",
+     "merged_at": "2026-11-09T20:36:17Z",
+     "draft": false
+    },
+    {
+     "number": 2994,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-11-09T13:25:16Z",
+     "closed_at": "2026-11-27T11:15:07Z",
+     "merged_at": "2026-11-27T11:15:07Z",
+     "draft": false
+    },
+    {
+     "number": 2993,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-09T13:02:59Z",
+     "closed_at": "2026-11-09T13:34:22Z",
+     "merged_at": "2026-11-09T13:34:22Z",
+     "draft": false
+    },
+    {
+     "number": 2992,
+     "user": {
+      "login": "WyattAu",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-07T15:23:34Z",
+     "closed_at": "2026-11-07T18:22:25Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2990,
+     "user": {
+      "login": "rom1v",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-06T15:28:55Z",
+     "closed_at": "2026-11-09T13:28:44Z",
+     "merged_at": "2026-11-09T13:28:44Z",
+     "draft": false
+    },
+    {
+     "number": 2989,
+     "user": {
+      "login": "rom1v",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-06T15:09:13Z",
+     "closed_at": "2026-11-09T13:11:24Z",
+     "merged_at": "2026-11-09T13:11:24Z",
+     "draft": false
+    },
+    {
+     "number": 2987,
+     "user": {
+      "login": "rleungx",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-06T03:42:49Z",
+     "closed_at": "2026-11-06T18:15:05Z",
+     "merged_at": "2026-11-06T18:15:05Z",
+     "draft": false
+    },
+    {
+     "number": 2986,
+     "user": {
+      "login": "rleungx",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-04T03:49:39Z",
+     "closed_at": "2026-11-06T18:08:23Z",
+     "merged_at": "2026-11-06T18:08:23Z",
+     "draft": false
+    },
+    {
+     "number": 2984,
+     "user": {
+      "login": "TBK",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-03T08:56:14Z",
+     "closed_at": "2026-11-03T09:32:55Z",
+     "merged_at": "2026-11-03T09:32:55Z",
+     "draft": false
+    },
+    {
+     "number": 2981,
+     "user": {
+      "login": "TBK",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-11-02T22:24:21Z",
+     "closed_at": "2026-11-03T08:31:42Z",
+     "merged_at": "2026-11-03T08:31:42Z",
+     "draft": false
+    },
+    {
+     "number": 2980,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-02T13:03:21Z",
+     "closed_at": "2026-11-02T13:29:33Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2979,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-02T13:03:12Z",
+     "closed_at": "2026-11-02T13:30:28Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2978,
+     "user": {
+      "login": "dependabot[bot]",
+      "type": "Bot"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-02T13:03:03Z",
+     "closed_at": "2026-11-02T13:28:43Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2974,
+     "user": {
+      "login": "nfilament",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-11-01T12:31:04Z",
+     "closed_at": "2026-11-04T12:43:13Z",
+     "merged_at": "2026-11-04T12:43:13Z",
+     "draft": false
+    },
+    {
+     "number": 2973,
+     "user": {
+      "login": "loadingalias",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-30T16:22:42Z",
+     "closed_at": "2026-11-05T21:00:13Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2972,
+     "user": {
+      "login": "loadingalias",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-30T16:22:39Z",
+     "closed_at": "2026-11-05T21:00:28Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2970,
+     "user": {
+      "login": "loadingalias",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-29T03:00:21Z",
+     "closed_at": "2026-11-05T21:19:42Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2967,
+     "user": {
+      "login": "spotdemo4",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-28T09:57:26Z",
+     "closed_at": "2026-10-28T11:10:38Z",
+     "merged_at": "2026-10-28T11:10:38Z",
+     "draft": false
+    },
+    {
+     "number": 2966,
+     "user": {
+      "login": "thomaseizinger",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-10-28T03:55:37Z",
+     "closed_at": "2026-10-30T12:41:36Z",
+     "merged_at": "2026-10-30T12:41:36Z",
+     "draft": false
+    },
+    {
+     "number": 2964,
+     "user": {
+      "login": "stablebits",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-27T12:52:37Z",
+     "closed_at": "2026-12-14T10:49:32Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2963,
+     "user": {
+      "login": "spotdemo4",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-27T10:26:59Z",
+     "closed_at": "2026-10-28T08:57:07Z",
+     "merged_at": "2026-10-28T08:57:07Z",
+     "draft": false
+    },
+    {
+     "number": 2962,
+     "user": {
+      "login": "paddor",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-26T19:47:07Z",
+     "closed_at": "2026-10-26T20:02:39Z",
+     "merged_at": "2026-10-26T20:02:39Z",
+     "draft": false
+    },
+    {
+     "number": 2961,
+     "user": {
+      "login": "adamcavendish",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-26T16:39:35Z",
+     "closed_at": "2026-11-10T13:49:38Z",
+     "merged_at": "2026-11-10T13:49:38Z",
+     "draft": false
+    },
+    {
+     "number": 2959,
+     "user": {
+      "login": "adamcavendish",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-26T10:08:33Z",
+     "closed_at": "2026-11-11T08:59:53Z",
+     "merged_at": "2026-11-11T08:59:53Z",
+     "draft": false
+    },
+    {
+     "number": 2958,
+     "user": {
+      "login": "acking-you",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-10-26T08:24:04Z",
+     "closed_at": "2026-10-28T13:30:18Z",
+     "merged_at": null,
+     "draft": false
+    },
+    {
+     "number": 2956,
+     "user": {
+      "login": "jaeminbird",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-26T05:46:06Z",
+     "closed_at": "2026-10-27T15:08:47Z",
+     "merged_at": "2026-10-27T15:08:47Z",
+     "draft": false
+    },
+    {
+     "number": 2953,
+     "user": {
+      "login": "paddor",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-25T17:08:38Z",
+     "closed_at": "2026-10-26T20:32:59Z",
+     "merged_at": "2026-10-26T20:32:59Z",
+     "draft": false
+    },
+    {
+     "number": 2952,
+     "user": {
+      "login": "Ralith",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-10-23T17:11:13Z",
+     "closed_at": "2026-10-23T18:00:04Z",
+     "merged_at": "2026-10-23T18:00:04Z",
+     "draft": false
+    },
+    {
+     "number": 2951,
+     "user": {
+      "login": "Ralith",
+      "type": "User"
+     },
+     "author_association": "COLLABORATOR",
+     "created_at": "2026-10-23T02:30:54Z",
+     "closed_at": "2026-10-23T05:41:22Z",
+     "merged_at": "2026-10-23T05:41:22Z",
+     "draft": false
+    },
+    {
+     "number": 2950,
+     "user": {
+      "login": "colintheshots",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-10-22T20:58:18Z",
+     "closed_at": "2026-10-23T17:18:37Z",
+     "merged_at": "2026-10-23T17:18:37Z",
+     "draft": false
+    },
+    {
+     "number": 2949,
+     "user": {
+      "login": "kixelated",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-22T16:29:43Z",
+     "closed_at": "2026-10-31T06:57:03Z",
+     "merged_at": "2026-10-31T06:57:03Z",
+     "draft": false
+    },
+    {
+     "number": 2948,
+     "user": {
+      "login": "nattergabriel",
+      "type": "User"
+     },
+     "author_association": "CONTRIBUTOR",
+     "created_at": "2026-10-22T08:38:17Z",
+     "closed_at": "2026-11-09T20:22:51Z",
+     "merged_at": "2026-11-09T20:22:51Z",
+     "draft": false
+    },
+    {
+     "number": 2946,
+     "user": {
+      "login": "robertkiel",
+      "type": "User"
+     },
+     "author_association": "NONE",
+     "created_at": "2026-10-18T10:50:50Z",
+     "closed_at": "2026-11-27T20:09:34Z",
+     "merged_at": "2026-11-27T20:09:34Z",
+     "draft": false
+    },
+    {
+     "number": 2945,
+     "user": {
+      "login": "djc",
+      "type": "User"
+     },
+     "author_association": "MEMBER",
+     "created_at": "2026-10-15T20:12:08Z",
+     "closed_at": "2026-10-16T17:03:39Z",
+     "merged_at": "2026-10-16T17:03:39Z",
+     "draft": false
+    }
+   ],
+   "link": "<https://api.github.com/repositories/127870944/pulls?state=closed&per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/127870944/pulls?state=closed&per_page=100&page=22>; rel=\"last\""
+  }
+ }
+}
