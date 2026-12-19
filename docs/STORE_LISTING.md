@@ -47,13 +47,21 @@ Private by design:
 Open source under the MIT license: https://github.com/c-tonneslan/merge-odds
 ```
 
-**Screenshots** (1280×800 or 640×400). Crop from `docs/screenshots/` or capture fresh with `npm run e2e`:
+### Images
 
-1. `repo-light.png`: the panel in the repository sidebar, including "Open for newcomers".
-2. `panel-dark.png` next to `panel-light.png`: dark mode.
-3. `issue-light.png`: the issue banner.
-4. `floating-light.png`: the floating card on pages without a sidebar.
-5. `options.png`: the options page.
+All in [`docs/store/`](store/), at the exact sizes the store asks for, as 24-bit PNG with no alpha channel. The screenshots are real captures of the unpacked extension in Chrome for Testing on live github.com (signed out), with a caption band added on top; the promo tiles are built from crops of the same real panel. Regenerate them with `MERGE_ODDS_TOKEN=$(gh auth token) npm run store-images` (`e2e/store.mjs`). The token goes into a throwaway profile only; the options page screenshot comes from a second, fresh profile with no token saved.
+
+| Store slot | File | Size | Shows |
+| --- | --- | --- | --- |
+| Screenshot 1 | `store/1-repo-panel.png` | 1280×800 | quinn-rs/quinn: the panel in the repo sidebar, "Good bet", outside vs insider merge rates, AI policy quote |
+| Screenshot 2 | `store/2-not-enough-data.png` | 1280×800 | microsoft/vscode: "Not enough data: only N of the last 100 PRs came from outside the team" |
+| Screenshot 3 | `store/3-issue-banner.png` | 1280×800 | quinn-rs/quinn#3006: the banner listing open PRs that already reference the issue |
+| Screenshot 4 | `store/4-newcomers.png` | 1280×800 | quinn-rs/quinn: "Open for newcomers" with checked and unchecked issues |
+| Screenshot 5 | `store/5-options.png` | 1280×800 | The options page, no token saved |
+| Small promo tile | `store/promo-small-440x280.png` | 440×280 | Icon, name, and the real verdict and rate cards |
+| Marquee promo tile | `store/promo-marquee-1400x560.png` | 1400×560 | Icon, name, tagline, and the real panel and newcomer list |
+
+Upload the screenshots in that order. The numbers in them are whatever GitHub returned on the day they were captured (2026-12-19).
 
 **Icon**: `public/icons/icon-128.png`
 

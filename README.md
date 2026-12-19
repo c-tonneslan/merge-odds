@@ -257,6 +257,7 @@ flowchart LR
 | `npm test` | Vitest unit tests (fixtures, no network) |
 | `npm run lint` / `npm run typecheck` | ESLint, `tsc --noEmit` |
 | `npm run e2e` | Build, launch Chrome for Testing in new headless mode with the extension loaded, visit real GitHub pages, assert on rendered numbers, test soft navigation, and write the screenshots in `docs/screenshots/` |
+| `npm run store-images` | Build, then capture the Chrome Web Store screenshots and promo tiles into `docs/store/` from live github.com (see [docs/STORE_LISTING.md](docs/STORE_LISTING.md#images)) |
 | `npm run record-fixtures` | Re-record `test/fixtures/` from the live API, anonymously (about 45 requests; `npm run record-fixtures -- --newcomers` records only the 22 newcomer ones) |
 | `npm run zip` | Package `dist/` as `merge-odds-v<version>.zip` |
 
