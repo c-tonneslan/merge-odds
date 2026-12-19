@@ -57,8 +57,10 @@ describe('settings', () => {
       issueBanner: true,
       aiPolicy: true,
       floatingCard: true,
+      newcomers: true,
     });
     expect(normalizeFeatures(undefined).repoPanel).toBe(true);
+    expect(normalizeFeatures({ newcomers: false }).newcomers).toBe(false);
   });
   it('sanity-checks token shapes', () => {
     expect(looksLikeToken('ghp_' + 'a'.repeat(36))).toBe(true);

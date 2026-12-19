@@ -1,8 +1,24 @@
 import { findAiPolicy, pickPolicyFiles, SEARCH_DIRS, type DirEntry } from './ai-policy';
 import { GitHubError, type GitHubClient } from './github';
 import { computeMergeStats, countFromPerPageOne } from './metrics';
+import {
+  collectCandidates,
+  DEFAULT_PROBES,
+  hasNextPage,
+  hasOpenPull,
+  issueSearchUrl,
+  labelPriority,
+  NEWCOMER_LIMITS,
+  normalizeLabel,
+  pickNewcomerLabels,
+  pickShown,
+  trimLabel,
+  type ApiIssue,
+  type ApiLabel,
+  type CheckOutcome,
+} from './newcomers';
 import { buildIssueReport, type IssueSummary, type TimelineEvent } from './timeline';
-import type { AiPolicyResult, IssueReport, PullSummary, RepoReport } from './types';
+import type { AiPolicyResult, IssueReport, NewcomerReport, NewcomerResult, PullSummary, RepoReport } from './types';
 import { computeVerdict, isDormant } from './verdict';
 
 const enc = encodeURIComponent;
@@ -102,8 +118,132 @@ export async function findRepoAiPolicy(client: GitHubClient, owner: string, repo
   return { status: 'none', checked };
 }
 
+export interface NewcomerOptions {
+  /** Override NEWCOMER_LIMITS.timelineMinRemaining (the fixture recorder passes 0). */
+  timelineMinRemaining?: number;
+}
+
+function remainingFrom(headers: Headers): number | null {
+  const v = headers.get('x-ratelimit-remaining');
+  return v !== null && /^\d+$/.test(v) ? Number(v) : null;
+}
+
+/**
+ * Find open, unassigned issues labelled for newcomers, and check the newest
+ * few for an open PR that references them. Costs one request per page of
+ * labels (at most 2), one per label queried (at most 4), and, only when at
+ * least NEWCOMER_LIMITS.timelineMinRemaining requests are left, one timeline
+ * request per checked issue (at most 5).
+ */
+export async function findNewcomerIssues(
+  client: GitHubClient,
+  owner: string,
+  repo: string,
+  opts: NewcomerOptions = {},
+): Promise<NewcomerReport> {
+  const base = repoPath(owner, repo);
+  const L = NEWCOMER_LIMITS;
+
+  // 1. Discover which labels this repo actually uses.
+  const repoLabels: ApiLabel[] = [];
+  let labelsComplete = true;
+  for (let page = 1; ; page++) {
+    const res = await client.request<ApiLabel[]>(`${base}/labels?per_page=100${page > 1 ? `&page=${page}` : ''}`);
+    repoLabels.push(...res.data.map(trimLabel));
+    if (!hasNextPage(res.headers.get('link'))) break;
+    if (page >= L.labelPages) {
+      labelsComplete = false;
+      break;
+    }
+  }
+  const matched = pickNewcomerLabels(repoLabels);
+  const queries = [...matched];
+  if (!labelsComplete) {
+    // Too many labels to list them all; ask for GitHub's defaults by name (the filter ignores case).
+    for (const probe of DEFAULT_PROBES) {
+      if (!queries.some((q) => normalizeLabel(q) === normalizeLabel(probe))) queries.push(probe);
+    }
+  }
+  const toQuery = queries
+    .filter((q) => !q.includes(',')) // the labels parameter is comma-separated
+    .sort((a, b) => labelPriority(a) - labelPriority(b))
+    .slice(0, L.labelQueries);
+
+  // 2. One query per label: the API ANDs multiple labels, so they can't be combined.
+  const responses = await Promise.all(
+    toQuery.map((name) =>
+      client.request<ApiIssue[]>(
+        `${base}/issues?labels=${enc(name)}&state=open&assignee=none&sort=created&direction=desc&per_page=${L.issuesPerLabel}`,
+      ),
+    ),
+  );
+  let remaining: number | null = null;
+  for (const r of responses) {
+    const v = remainingFrom(r.headers);
+    if (v !== null) remaining = remaining === null ? v : Math.min(remaining, v);
+  }
+
+  // Labels as spelled in the repo. A probe only counts as found if it returned issues.
+  const found = new Map<string, string>(matched.map((m) => [normalizeLabel(m), m]));
+  responses.forEach((r, i) => {
+    const key = normalizeLabel(toQuery[i]!);
+    if (found.has(key)) return;
+    for (const issue of r.data) {
+      const hit = issue.labels.map((l) => (typeof l === 'string' ? l : l.name)).find((n) => normalizeLabel(n) === key);
+      if (hit) {
+        found.set(key, hit);
+        break;
+      }
+    }
+  });
+  const labels = [...found.values()].sort((a, b) => labelPriority(a) - labelPriority(b));
+
+  const candidates = collectCandidates(responses.map((r) => r.data));
+  const candidatesCapped = responses.some((r) => r.data.length >= L.issuesPerLabel);
+
+  // 3. Read the timelines of the first few candidates, if the budget allows.
+  const minRemaining = opts.timelineMinRemaining ?? L.timelineMinRemaining;
+  const toCheck = candidates.slice(0, L.timelineChecks);
+  const outcomes = new Map<number, CheckOutcome>();
+  let skipped: 'rate_limit' | null = null;
+  let failed = 0;
+  if (toCheck.length > 0) {
+    if (minRemaining > 0 && (remaining === null || remaining < minRemaining)) {
+      skipped = 'rate_limit';
+    } else {
+      await Promise.all(
+        toCheck.map(async (c) => {
+          try {
+            const { data } = await client.request<TimelineEvent[]>(`${base}/issues/${c.number}/timeline?per_page=100`);
+            outcomes.set(c.number, hasOpenPull(data, owner, repo) ? 'open-pr' : 'clear');
+          } catch {
+            failed++;
+            outcomes.set(c.number, 'unchecked');
+          }
+        }),
+      );
+    }
+  }
+  const checked = [...outcomes.values()].filter((o) => o !== 'unchecked').length;
+  const withOpenPr = [...outcomes.values()].filter((o) => o === 'open-pr').length;
+
+  return {
+    status: 'ok',
+    labels,
+    labelsComplete,
+    candidates: candidates.length,
+    candidatesCapped,
+    issues: pickShown(candidates, outcomes),
+    timeline: { checked, withOpenPr, failed, skipped, remaining },
+    searchUrl: issueSearchUrl(owner, repo, labels),
+  };
+}
+
 export interface RepoReportOptions {
   aiPolicy: boolean;
+  /** "Open for newcomers" section; off unless asked for. */
+  newcomers?: boolean;
+  newcomerOptions?: NewcomerOptions;
   now?: number;
 }
 
@@ -123,10 +263,16 @@ export async function buildRepoReport(
         reason: err instanceof Error ? err.message : String(err),
       }))
     : Promise.resolve({ status: 'disabled' as const });
+  const newcomersReq: Promise<NewcomerResult> = opts.newcomers
+    ? findNewcomerIssues(client, owner, repo, opts.newcomerOptions).catch((err: unknown) => ({
+        status: 'unavailable' as const,
+        reason: err instanceof Error ? err.message : String(err),
+      }))
+    : Promise.resolve({ status: 'disabled' as const });
 
   // The closed-PR list is the one request we cannot do without; let its error propagate.
   const closed = await closedReq;
-  const [open, aiPolicy] = await Promise.all([openReq, policyReq]);
+  const [open, aiPolicy, newcomers] = await Promise.all([openReq, policyReq, newcomersReq]);
 
   const now = opts.now ?? Date.now();
   const stats = computeMergeStats(closed.data.map(trimPull));
@@ -138,6 +284,7 @@ export async function buildRepoReport(
     dormant: isDormant(stats, now),
     verdict: computeVerdict(stats, now),
     aiPolicy,
+    newcomers,
   };
 }
 

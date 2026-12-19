@@ -26,7 +26,7 @@ export function formatAgo(iso: string | null, now: number): string {
   if (days === 1) return 'yesterday';
   if (days < 45) return `${days} days ago`;
   const months = Math.round(days / 30.44);
-  if (months < 18) return `${months} months ago`;
+  if (months < 18) return `${months} month${months === 1 ? '' : 's'} ago`;
   const years = Math.round((days / 365.25) * 10) / 10;
   return `${years} years ago`;
 }

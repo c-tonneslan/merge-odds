@@ -100,7 +100,66 @@ export interface RepoReport {
   dormant: boolean;
   verdict: Verdict;
   aiPolicy: AiPolicyResult;
+  /** "Open for newcomers" section. */
+  newcomers: NewcomerResult;
 }
+
+export interface IssueLabel {
+  name: string;
+  /** Hex color without '#', as the API returns it. */
+  color: string;
+}
+
+/**
+ * Whether an issue's timeline was read to look for an open pull request that
+ * references it. Issues with such a PR are dropped, so a shown issue is
+ * either `clear` (checked, none found) or `unchecked`.
+ */
+export type LinkedPrCheck = 'clear' | 'unchecked';
+
+export interface NewcomerIssue {
+  number: number;
+  title: string;
+  url: string;
+  createdAt: string;
+  comments: number;
+  /** Newcomer labels first, then the rest, as spelled in the repo. */
+  labels: IssueLabel[];
+  linkedPr: LinkedPrCheck;
+}
+
+export interface NewcomerReport {
+  status: 'ok';
+  /** Repo labels Merge Odds treated as newcomer labels, highest priority first. */
+  labels: string[];
+  /**
+   * false when the repo has more labels than Merge Odds lists; then only the
+   * GitHub default names ("good first issue", "help wanted") were probed.
+   */
+  labelsComplete: boolean;
+  /** Open, unassigned issues (not PRs) carrying one of `labels`, de-duplicated. */
+  candidates: number;
+  /** A label query returned a full page, so there may be more candidates. */
+  candidatesCapped: boolean;
+  /** Up to 5 issues to show, best first. */
+  issues: NewcomerIssue[];
+  timeline: {
+    /** Issues whose timeline was read. */
+    checked: number;
+    /** Of those, how many had an open PR referencing them (hidden). */
+    withOpenPr: number;
+    /** Timeline requests that failed; those issues stay `unchecked`. */
+    failed: number;
+    /** Why no timelines were read, if none were. */
+    skipped: 'rate_limit' | null;
+    /** x-ratelimit-remaining seen before the check, if known. */
+    remaining: number | null;
+  };
+  /** github.com issue search for the same labels, or null when no labels matched. */
+  searchUrl: string | null;
+}
+
+export type NewcomerResult = NewcomerReport | { status: 'disabled' } | { status: 'unavailable'; reason: string };
 
 export type LinkedPullState = 'open' | 'closed' | 'merged';
 

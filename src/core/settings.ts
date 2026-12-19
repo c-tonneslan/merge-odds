@@ -12,6 +12,8 @@ export interface Features {
   aiPolicy: boolean;
   /** Floating card on repo subpages that have no sidebar. */
   floatingCard: boolean;
+  /** "Open for newcomers" issue list in the repo panel (costs 1-11 extra API calls per repo). */
+  newcomers: boolean;
 }
 
 export const DEFAULT_FEATURES: Features = {
@@ -19,6 +21,7 @@ export const DEFAULT_FEATURES: Features = {
   issueBanner: true,
   aiPolicy: true,
   floatingCard: true,
+  newcomers: true,
 };
 
 export const FEATURES_KEY = 'features';

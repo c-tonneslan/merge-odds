@@ -13,7 +13,8 @@ const area = chrome.storage.local as unknown as KeyValueArea;
 // Bump the version in the prefix whenever cached report shapes or metric rules
 // change, so entries computed the old way are ignored. Older prefixes are
 // deleted on install/update by dropLegacyCache below.
-const CACHE_PREFIX = 'cache:v2:';
+// v3 (0.3.0): repo reports gained the `newcomers` section.
+const CACHE_PREFIX = 'cache:v3:';
 const cache = new TtlCache(area, { prefix: CACHE_PREFIX });
 
 async function getToken(): Promise<string | undefined> {
@@ -59,9 +60,10 @@ async function handle(msg: Request): Promise<unknown> {
   switch (msg.type) {
     case 'repo-report': {
       const f = await features();
-      const key = `repo:${msg.owner}/${msg.repo}`.toLowerCase() + (f.aiPolicy ? '' : ':noai');
+      const key =
+        `repo:${msg.owner}/${msg.repo}`.toLowerCase() + (f.aiPolicy ? '' : ':noai') + (f.newcomers ? '' : ':nonew');
       return cached<RepoReport>(key, REPO_TTL_MS, !!msg.force, () =>
-        buildRepoReport(client, msg.owner, msg.repo, { aiPolicy: f.aiPolicy }),
+        buildRepoReport(client, msg.owner, msg.repo, { aiPolicy: f.aiPolicy, newcomers: f.newcomers }),
       );
     }
     case 'issue-report': {
