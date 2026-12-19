@@ -20,7 +20,7 @@
         <h2 id="token-h">GitHub token <span class="badge">optional</span></h2>
         <p>
           Without a token, GitHub allows 60 API requests an hour from your IP address. A repo page costs
-          about 3 to 8 of them, so heavy browsing can hit the limit. A token raises it to 5,000.
+          about 3 to 19 of them, so heavy browsing can hit the limit. A token raises it to 5,000.
         </p>
         <ul class="facts">
           <li><strong>Stored only on this device</strong> in <code>chrome.storage.local</code>. It is not synced.</li>
@@ -57,6 +57,10 @@
           <label class="toggle">
             <input type="checkbox" data-feature="aiPolicy" />
             <span><strong>AI policy detection</strong><br /><span class="muted">Reads CONTRIBUTING and AI policy files. Costs 2 to 6 extra requests per repo.</span></span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" data-feature="newcomers" />
+            <span><strong>Open for newcomers</strong><br /><span class="muted">Up to 5 unassigned issues labelled "good first issue", "help wanted" and similar, checked for open PRs when the rate limit allows. Costs 1 to 11 extra requests per repo.</span></span>
           </label>
           <label class="toggle">
             <input type="checkbox" data-feature="issueBanner" />

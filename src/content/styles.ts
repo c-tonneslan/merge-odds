@@ -111,6 +111,40 @@ button { font: inherit; color: inherit; }
 .policy strong { color: var(--mo-fg); font-weight: 600; }
 .policy q { quotes: '\\201C' '\\201D'; }
 
+/* ---------- open for newcomers ---------- */
+.nc { display: flex; flex-direction: column; gap: 6px; padding-top: 12px; border-top: 1px solid var(--mo-border-muted); }
+.nc-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.nc-title { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.5; color: var(--mo-fg); display: inline-flex; align-items: center; gap: 6px; }
+.counter {
+  display: inline-block; min-width: 20px; padding: 0 6px; font-size: 12px; font-weight: 500; line-height: 18px; text-align: center;
+  border-radius: 2em; background: var(--mo-bg-neutral); color: var(--mo-fg); font-variant-numeric: tabular-nums;
+}
+.nc-all { font-size: 12px; white-space: nowrap; }
+.nc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.nc-row { display: flex; gap: 8px; align-items: flex-start; min-width: 0; }
+.nc-row > .octicon { margin-top: 2px; }
+.octicon.open { color: var(--mo-success); }
+.nc-body { min-width: 0; flex: 1; }
+.nc-link { display: block; font-weight: 600; color: var(--mo-fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nc-link:hover { color: var(--mo-accent); }
+.nc-meta { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 12px; color: var(--mo-fg-muted); line-height: 18px; white-space: nowrap; }
+.nc-meta > * { flex: none; }
+.nc-meta > .nc-label { flex: 0 1 auto; min-width: 0; }
+.nc-more { margin-left: -4px; }
+.nc-comments { display: inline-flex; align-items: center; gap: 3px; font-variant-numeric: tabular-nums; }
+.nc-comments .octicon { width: 12px; height: 12px; vertical-align: middle; }
+.nc-label {
+  display: inline-flex; align-items: center; gap: 4px; padding: 0 7px;
+  font-size: 11px; font-weight: 500; line-height: 16px; color: var(--mo-fg-muted);
+  border: 1px solid var(--mo-border); border-radius: 2em; overflow: hidden;
+}
+.nc-label-text { overflow: hidden; text-overflow: ellipsis; }
+.nc-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; box-shadow: inset 0 0 0 1px rgba(127, 127, 127, 0.35); }
+.nc-divider { margin-top: 2px; padding-top: 6px; border-top: 1px dashed var(--mo-border-muted); font-size: 12px; font-weight: 500; color: var(--mo-attention); }
+.nc-note { margin: 2px 0 0; display: flex; gap: 6px; align-items: flex-start; font-size: 12px; color: var(--mo-fg-muted); }
+.nc-note > .octicon { width: 12px; height: 12px; margin-top: 3px; }
+.nc-note > .octicon.ok { color: var(--mo-success); }
+
 .head-end { display: inline-flex; align-items: center; gap: 4px; }
 .foot { font-size: 12px; color: var(--mo-fg-muted); display: flex; flex-direction: column; gap: 2px; }
 .foot > div { display: flex; flex-wrap: wrap; gap: 0 6px; align-items: baseline; }

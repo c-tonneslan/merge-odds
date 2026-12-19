@@ -1,7 +1,8 @@
 import { formatAgo, formatClock, formatDate, formatDuration, formatPercent, formatSince, plural } from '../core/format';
 import type { SerializedError } from '../core/messages';
-import type { GroupStats, IssueReport, LinkedPull, RepoReport } from '../core/types';
+import type { GroupStats, IssueReport, LinkedPull, NewcomerIssue, NewcomerReport, RepoReport } from '../core/types';
 import { truncate } from '../core/ai-policy';
+import { NEWCOMER_LABELS, NEWCOMER_LIMITS } from '../core/newcomers';
 import { THRESHOLDS } from '../core/verdict';
 import { h, icon, type Child } from './dom';
 
@@ -142,6 +143,7 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
       r.dormant ? h('span', { class: 'tag', title: `No merge in over ${THRESHOLDS.dormantDays} days` }, 'dormant') : null,
     ),
     aiPolicyFact(r),
+    newcomerFact(r),
   );
 
   const windowText = s.windowStart ? ` since ${formatDate(s.windowStart)}` : '';
@@ -162,6 +164,7 @@ export function repoPanelBody(state: LoadState<RepoReport>, actions: Actions, no
     h('div', { class: 'rates' }, rateCard('Outside PRs', s.outside, true, 'PRs from forks by people GitHub labels NONE, FIRST_TIME_CONTRIBUTOR, FIRST_TIMER or CONTRIBUTOR, excluding regulars with 3+ merged PRs in the sample'),
       rateCard('Insider PRs', s.insider, false, 'PRs from OWNER, MEMBER or COLLABORATOR, plus PRs opened from a branch in this repo (needs write access) and PRs by regulars with 3+ merged PRs in the sample'),),
     facts,
+    newcomerSection(r, now),
     h(
       'div',
       { class: 'foot' },
@@ -212,6 +215,157 @@ function aiPolicyFact(r: RepoReport): HTMLElement | null {
       );
     }
   }
+}
+
+const NEWCOMER_DOCS_URL = 'https://github.com/c-tonneslan/merge-odds#open-for-newcomers';
+
+function quoteList(names: readonly string[], max = 2): string {
+  const q = names.slice(0, max).map((n) => `“${n}”`);
+  const rest = names.length - q.length;
+  return q.join(names.length === 2 ? ' or ' : ', ') + (rest > 0 ? ` +${rest}` : '');
+}
+
+/** One-line summary when there is nothing to list; the list itself is a separate section. */
+function newcomerFact(r: RepoReport): HTMLElement | null {
+  const n = r.newcomers;
+  if (!n || n.status === 'disabled') return null;
+  if (n.status === 'unavailable') {
+    return fact('issue-opened', h('span', { class: 'muted', title: n.reason }, 'Newcomer issues skipped (API error)'));
+  }
+  if (n.issues.length > 0) return null;
+  let text: string;
+  let tip: string;
+  if (n.labels.length === 0) {
+    if (n.labelsComplete) {
+      text = 'No newcomer labels in this repo';
+      tip = `Looked for labels named ${NEWCOMER_LABELS.join(', ')} (any case, with or without a prefix like "status:")`;
+    } else {
+      text = 'No open “good first issue” or “help wanted” issues';
+      tip = 'This repo has more labels than Merge Odds lists, so only GitHub’s two default newcomer labels were checked by name';
+    }
+  } else if (n.candidates === 0) {
+    text = `No unassigned open issues labelled ${quoteList(n.labels)}`;
+    tip = `Labels found: ${n.labels.join(', ')}`;
+  } else {
+    text = `${plural(n.timeline.withOpenPr, 'newcomer issue')} found, all with an open PR already`;
+    tip = 'Each issue’s timeline was checked for open pull requests that reference it';
+  }
+  return fact(
+    'issue-opened',
+    h('span', { class: 'muted', title: tip }, text),
+    n.searchUrl && n.candidates > 0 ? h('span', {}, ' ', h('a', { href: n.searchUrl }, 'View')) : null,
+  );
+}
+
+function newcomerRow(i: NewcomerIssue, now: number): HTMLElement {
+  // One label keeps each row to two lines in the 296px sidebar; the rest are in the tooltip.
+  const MAX_LABELS = 1;
+  const labels = i.labels.slice(0, MAX_LABELS);
+  const extra = i.labels.length - labels.length;
+  return h(
+    'li',
+    { class: 'nc-row' },
+    icon('issue-opened', 'open'),
+    h(
+      'div',
+      { class: 'nc-body' },
+      h('a', { class: 'nc-link', href: i.url, title: `#${i.number} ${i.title}` }, i.title),
+      h(
+        'div',
+        { class: 'nc-meta' },
+        h('span', { title: `#${i.number}, opened ${formatDate(i.createdAt)}` }, formatAgo(i.createdAt, now)),
+        h('span', { class: 'nc-comments', title: plural(i.comments, 'comment') }, icon('comment'), String(i.comments)),
+        ...labels.map((l) =>
+          h(
+            'span',
+            { class: 'nc-label', title: l.name },
+            /^[0-9a-f]{6}$/i.test(l.color) ? h('span', { class: 'nc-dot', style: `background:#${l.color}` }) : null,
+            h('span', { class: 'nc-label-text' }, l.name),
+          ),
+        ),
+        extra > 0 ? h('span', { class: 'nc-more', title: i.labels.slice(MAX_LABELS).map((l) => l.name).join(', ') }, `+${extra}`) : null,
+      ),
+    ),
+  );
+}
+
+export function newcomerNoteText(n: NewcomerReport): string {
+  const shown = n.issues;
+  const clear = shown.filter((i) => i.linkedPr === 'clear').length;
+  const unchecked = shown.length - clear;
+  const t = n.timeline;
+  const parts: string[] = [];
+  if (t.skipped === 'rate_limit') {
+    const left = t.remaining === null ? 'too few' : `only ${t.remaining}`;
+    parts.push(`Unassigned, but not checked for open PRs: ${left} API requests left this hour.`);
+  } else if (unchecked === 0) {
+    parts.push(`Unassigned, and no open PR references ${shown.length === 1 ? 'it' : 'them'} (timeline checked).`);
+  } else if (clear > 0) {
+    parts.push(`Unassigned. ${clear} of ${shown.length} checked for open PRs.`);
+  } else {
+    parts.push('Unassigned, but not checked for open PRs.');
+  }
+  if (t.withOpenPr > 0) {
+    parts.push(
+      clear === 0 && t.withOpenPr === t.checked
+        ? `The ${plural(t.checked, 'issue')} checked all had one and ${t.checked === 1 ? 'is' : 'are'} hidden.`
+        : `Hid ${plural(t.withOpenPr, 'issue')} with an open PR.`,
+    );
+  }
+  if (t.failed > 0) parts.push(`${plural(t.failed, 'check')} failed.`);
+  parts.push(unchecked > 0 ? 'Check the comments before starting.' : 'Comments weren’t read, so skim the thread first.');
+  return parts.join(' ');
+}
+
+function newcomerNote(n: NewcomerReport): HTMLElement {
+  const allClear = n.issues.every((i) => i.linkedPr === 'clear');
+  return h(
+    'p',
+    { class: 'nc-note' },
+    icon(allClear ? 'check' : 'info', allClear ? 'ok' : ''),
+    h('span', {}, newcomerNoteText(n), ' ', h('a', { href: NEWCOMER_DOCS_URL, target: '_blank', rel: 'noopener noreferrer' }, 'What’s checked')),
+  );
+}
+
+/** "Open for newcomers" list, shown when there is at least one issue to list. */
+function newcomerSection(r: RepoReport, now: number): HTMLElement | null {
+  const n = r.newcomers;
+  if (!n || n.status !== 'ok' || n.issues.length === 0) return null;
+  const known = n.candidates - n.timeline.withOpenPr;
+  const count = `${known}${n.candidatesCapped ? '+' : ''}`;
+  // Checked rows first; when both kinds are shown, a divider says which rows weren't checked.
+  const shown = n.issues.slice(0, NEWCOMER_LIMITS.shown);
+  const clear = shown.filter((i) => i.linkedPr === 'clear');
+  const unchecked = shown.filter((i) => i.linkedPr === 'unchecked');
+  return h(
+    'div',
+    { class: 'nc', role: 'group', 'aria-label': 'Open for newcomers' },
+    h(
+      'div',
+      { class: 'nc-head' },
+      h(
+        'h3',
+        { class: 'nc-title' },
+        'Open for newcomers',
+        h(
+          'span',
+          { class: 'counter', title: `${count} open, unassigned issues labelled ${n.labels.join(', ')}${n.timeline.withOpenPr ? `, not counting ${n.timeline.withOpenPr} with an open PR` : ''}` },
+          count,
+        ),
+      ),
+      n.searchUrl ? h('a', { class: 'nc-all', href: n.searchUrl, title: 'All open, unassigned issues with these labels on GitHub' }, 'View all') : null,
+    ),
+    h(
+      'ul',
+      { class: 'nc-list' },
+      ...clear.map((i) => newcomerRow(i, now)),
+      clear.length && unchecked.length
+        ? h('li', { class: 'nc-divider', title: 'These issues’ timelines were not read, so an open PR may exist' }, 'Not checked for open PRs')
+        : null,
+      ...unchecked.map((i) => newcomerRow(i, now)),
+    ),
+    newcomerNote(n),
+  );
 }
 
 function pullRow(p: LinkedPull, showRepo: boolean): HTMLElement {
