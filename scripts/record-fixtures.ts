@@ -6,13 +6,15 @@
  *
  *   npm run record-fixtures              # record everything below
  *   npm run record-fixtures quinn-rs/quinn
+ *   npm run record-fixtures -- --newcomers   # only the newcomer fixtures
  *
  * Bodies are trimmed to the fields Merge Odds reads (see trim* in
  * src/core/reports.ts); otherwise one closed-PR page is ~2 MB.
  */
 import { mkdir, writeFile } from 'node:fs/promises';
 import { GitHubClient } from '../src/core/github';
-import { buildIssueReportFromApi, buildRepoReport, trimEntry, trimPull, trimTimelineEvent } from '../src/core/reports';
+import { buildIssueReportFromApi, buildRepoReport, findNewcomerIssues, trimEntry, trimPull, trimTimelineEvent } from '../src/core/reports';
+import { trimIssue, trimLabel, type ApiIssue, type ApiLabel } from '../src/core/newcomers';
 import type { DirEntry } from '../src/core/ai-policy';
 import type { IssueSummary, TimelineEvent } from '../src/core/timeline';
 import type { PullSummary } from '../src/core/types';
@@ -31,12 +33,16 @@ export interface Fixture {
 
 const REPOS = ['quinn-rs/quinn', 'request/request', 'golang/go', 'microsoft/vscode'];
 const ISSUES = ['quinn-rs/quinn#3006', 'quinn-rs/quinn#2957', 'astral-sh/ruff#28063'];
+/** "Open for newcomers" fixtures: a small label set, a busy repo, and one with 700+ labels. */
+const NEWCOMER_REPOS = ['quinn-rs/quinn', 'astral-sh/ruff', 'microsoft/vscode'];
 
 function trimBody(path: string, body: unknown): unknown {
   if (typeof body === 'string') return body;
   if (/\/pulls\?/.test(path) && Array.isArray(body)) return (body as PullSummary[]).map(trimPull);
   if (/\/timeline\?/.test(path) && Array.isArray(body)) return (body as TimelineEvent[]).map(trimTimelineEvent);
   if (/\/contents\//.test(path) && Array.isArray(body)) return (body as DirEntry[]).map(trimEntry);
+  if (/\/labels\?/.test(path) && Array.isArray(body)) return (body as ApiLabel[]).map(trimLabel);
+  if (/\/issues\?/.test(path) && Array.isArray(body)) return (body as ApiIssue[]).map(trimIssue);
   if (/\/issues\/\d+$/.test(path) && body && typeof body === 'object') {
     const i = body as IssueSummary & { assignees?: Array<{ login: string }> };
     return {
@@ -92,9 +98,11 @@ async function save(dir: string, fixture: Fixture): Promise<void> {
 
 async function main() {
   const only = process.argv.slice(2);
+  const newcomersOnly = only[0] === '--newcomers';
+  if (newcomersOnly) only.shift();
   const pick = (list: string[]) => (only.length ? list.filter((t) => only.includes(t)) : list);
 
-  for (const target of pick(REPOS)) {
+  for (const target of newcomersOnly ? [] : pick(REPOS)) {
     const [owner, repo] = target.split('/') as [string, string];
     const responses: Record<string, RecordedResponse> = {};
     const client = new GitHubClient({ fetch: recordingFetch(responses) });
@@ -110,7 +118,7 @@ async function main() {
     );
   }
 
-  for (const target of pick(ISSUES)) {
+  for (const target of newcomersOnly ? [] : pick(ISSUES)) {
     const m = /^([^/]+)\/([^#]+)#(\d+)$/.exec(target)!;
     const responses: Record<string, RecordedResponse> = {};
     const client = new GitHubClient({ fetch: recordingFetch(responses) });
@@ -121,6 +129,21 @@ async function main() {
     console.log(
       `  -> open PRs ${report.openPulls.map((p) => p.number).join(',') || 'none'}, closed ${report.closedPulls.length}, ` +
         `elsewhere ${report.elsewhere.length}, assignees ${report.assignees.join(',') || 'none'}`,
+    );
+  }
+  for (const target of pick(NEWCOMER_REPOS)) {
+    const [owner, repo] = target.split('/') as [string, string];
+    const responses: Record<string, RecordedResponse> = {};
+    const client = new GitHubClient({ fetch: recordingFetch(responses) });
+    console.log(`newcomers ${target}`);
+    const recordedAt = new Date().toISOString();
+    // Always read the timelines so the fixture has them, whatever quota is left.
+    const report = await findNewcomerIssues(client, owner, repo, { timelineMinRemaining: 0 });
+    await save('test/fixtures/newcomers', { recordedAt, target, responses });
+    console.log(
+      `  -> labels ${report.labels.join(', ') || 'none'}${report.labelsComplete ? '' : ' (probed)'}, ` +
+        `candidates ${report.candidates}${report.candidatesCapped ? '+' : ''}, checked ${report.timeline.checked}, ` +
+        `open PR ${report.timeline.withOpenPr}, shown ${report.issues.map((i) => `#${i.number}:${i.linkedPr}`).join(' ')}`,
     );
   }
   console.log(`Anonymous requests left this hour: ${remaining}`);

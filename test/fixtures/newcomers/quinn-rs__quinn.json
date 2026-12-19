@@ -1,0 +1,1013 @@
+{
+ "recordedAt": "2026-12-19T11:04:15.103Z",
+ "target": "quinn-rs/quinn",
+ "responses": {
+  "/repos/quinn-rs/quinn/labels?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "name": "breaking",
+     "color": "B60205"
+    },
+    {
+     "name": "bug",
+     "color": "d73a4a"
+    },
+    {
+     "name": "dependencies",
+     "color": "0025ff"
+    },
+    {
+     "name": "discussion",
+     "color": "f9cdb8"
+    },
+    {
+     "name": "duplicate",
+     "color": "cfd3d7"
+    },
+    {
+     "name": "enhancement",
+     "color": "a2eeef"
+    },
+    {
+     "name": "github_actions",
+     "color": "000000"
+    },
+    {
+     "name": "good first issue",
+     "color": "7057ff"
+    },
+    {
+     "name": "h3",
+     "color": "2f58d6"
+    },
+    {
+     "name": "Hacktoberfest",
+     "color": "66ddcd"
+    },
+    {
+     "name": "help wanted",
+     "color": "008672"
+    },
+    {
+     "name": "interop",
+     "color": "83bee2"
+    },
+    {
+     "name": "invalid",
+     "color": "e4e669"
+    },
+    {
+     "name": "question",
+     "color": "d876e3"
+    },
+    {
+     "name": "rust",
+     "color": "000000"
+    },
+    {
+     "name": "wontfix",
+     "color": "ffffff"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues?labels=good%20first%20issue&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": [
+    {
+     "number": 2650,
+     "title": "Raise a transport error on out-of-bounds STOP_SENDING and MAX_STREAM_DATA",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/2650",
+     "state": "open",
+     "created_at": "2026-05-20T03:23:48Z",
+     "comments": 0,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 2422,
+     "title": "proto: Leverage `BTreeMap::extract_if` in `RangeSet` for better performance",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/2422",
+     "state": "open",
+     "created_at": "2025-10-23T18:02:08Z",
+     "comments": 8,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1778,
+     "title": "Add CI for mobile platforms (iOS & Android)",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1778",
+     "state": "open",
+     "created_at": "2024-03-11T04:28:53Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1744,
+     "title": "quinn_udp build fails on DragonFlyBSD",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1744",
+     "state": "open",
+     "created_at": "2024-01-19T12:33:54Z",
+     "comments": 2,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1554,
+     "title": "GSO on macOS",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1554",
+     "state": "open",
+     "created_at": "2023-05-03T20:54:18Z",
+     "comments": 4,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1525,
+     "title": "Use windows-bindgen crate to limit downloads/version bumps",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1525",
+     "state": "open",
+     "created_at": "2023-04-03T14:32:20Z",
+     "comments": 2,
+     "labels": [
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      },
+      {
+       "name": "Hacktoberfest",
+       "color": "66ddcd"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1489,
+     "title": "[Bug] CI test failure for quinn-proto on i386",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1489",
+     "state": "open",
+     "created_at": "2023-02-03T12:58:33Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1487,
+     "title": "Add `SendStream::is_fully_acked`",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1487",
+     "state": "open",
+     "created_at": "2023-01-29T15:44:47Z",
+     "comments": 4,
+     "labels": [
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      },
+      {
+       "name": "Hacktoberfest",
+       "color": "66ddcd"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1452,
+     "title": "quinn_proto example with io_uring",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1452",
+     "state": "open",
+     "created_at": "2022-11-23T11:27:01Z",
+     "comments": 5,
+     "labels": [
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      },
+      {
+       "name": "Hacktoberfest",
+       "color": "66ddcd"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 753,
+     "title": "Prevent starvation by tokio's operation budget",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/753",
+     "state": "open",
+     "created_at": "2020-05-07T20:42:03Z",
+     "comments": 10,
+     "labels": [
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 660,
+     "title": "StreamIds are allocated in the order in which they are polled, rather than the order of `open_uni`/`open_bi`",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/660",
+     "state": "open",
+     "created_at": "2020-03-06T11:39:41Z",
+     "comments": 7,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues?labels=help%20wanted&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": [
+    {
+     "number": 2024,
+     "title": "Access Client Hello before accepting connection",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/2024",
+     "state": "open",
+     "created_at": "2024-10-29T20:47:52Z",
+     "comments": 36,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1778,
+     "title": "Add CI for mobile platforms (iOS & Android)",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1778",
+     "state": "open",
+     "created_at": "2024-03-11T04:28:53Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1744,
+     "title": "quinn_udp build fails on DragonFlyBSD",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1744",
+     "state": "open",
+     "created_at": "2024-01-19T12:33:54Z",
+     "comments": 2,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1604,
+     "title": "Out-of-order writes",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1604",
+     "state": "open",
+     "created_at": "2023-07-18T20:34:04Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1498,
+     "title": "Consider Prague (L4S-compliant) congestion control support",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1498",
+     "state": "open",
+     "created_at": "2023-02-25T02:18:18Z",
+     "comments": 6,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1489,
+     "title": "[Bug] CI test failure for quinn-proto on i386",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1489",
+     "state": "open",
+     "created_at": "2023-02-03T12:58:33Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      },
+      {
+       "name": "good first issue",
+       "color": "7057ff"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1356,
+     "title": "C API",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1356",
+     "state": "open",
+     "created_at": "2022-05-11T15:15:23Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 1254,
+     "title": "Update BBR implementation",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/1254",
+     "state": "open",
+     "created_at": "2021-12-01T19:14:47Z",
+     "comments": 13,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 930,
+     "title": "compilation fails on NetBSD 9.1",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/930",
+     "state": "open",
+     "created_at": "2020-12-02T15:12:04Z",
+     "comments": 2,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "d73a4a"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 636,
+     "title": "quinn-proto: allow users to dispatch incoming packets themselves",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/636",
+     "state": "open",
+     "created_at": "2020-02-19T17:17:46Z",
+     "comments": 18,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 579,
+     "title": "no_std support",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/579",
+     "state": "open",
+     "created_at": "2019-12-31T17:18:46Z",
+     "comments": 23,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 224,
+     "title": "Implement support for multipath ",
+     "html_url": "https://github.com/quinn-rs/quinn/issues/224",
+     "state": "open",
+     "created_at": "2019-02-05T12:47:26Z",
+     "comments": 6,
+     "labels": [
+      {
+       "name": "enhancement",
+       "color": "a2eeef"
+      },
+      {
+       "name": "help wanted",
+       "color": "008672"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues/1744/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "commented",
+     "created_at": "2024-01-19T12:39:23Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-19T12:57:35Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-04-04T23:33:57Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-04-04T23:33:57Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-04-04T23:33:57Z"
+    },
+    {
+     "event": "renamed",
+     "created_at": "2024-04-04T23:51:56Z"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues/2650/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2026-05-20T03:23:50Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2026-05-20T03:23:50Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2026-05-20T03:23:50Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-05-20T03:23:50Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-20T03:23:58Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2601,
+       "title": "Lazy initialize remote streams",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2601",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "kixelated"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": "2026-09-30T19:31:00Z",
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2601"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-20T04:09:46Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2651,
+       "title": "proto: reject stream flow-control frames above limits",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2651",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "GHX5T-SOL"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2651"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-20T09:59:46Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2652,
+       "title": "streams: reject STOP_SENDING and MAX_STREAM_DATA beyond the stream limit",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2652",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "c-tonneslan"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2652"
+       }
+      }
+     }
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2026-05-20T17:42:40Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-25T03:09:09Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2654,
+       "title": "fix(proto): raise STREAM_LIMIT_ERROR for out-of-bounds STOP_SENDING and MAX_STREAM_DATA",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2654",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "SAY-5"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2654"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-06-11T03:51:23Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2680,
+       "title": "proto: reject stream flow-control frames above limits",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2680",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "raphaelroshan"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2680"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-06-11T10:40:27Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-08T20:38:37Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2777,
+       "title": "Raise error for out-of-bounds STOP_SENDING and MAX_STREAM_DATA",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2777",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "samuel-baron"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2777"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues/2422/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2025-10-23T18:02:17Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2025-10-23T18:02:17Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-10-23T23:41:22Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-10-25T22:36:04Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-10-26T18:45:05Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-11-03T02:54:22Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-11-12T21:39:43Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-11-14T02:37:05Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-11-14T02:37:43Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2445,
+       "title": "refactor(quinn-proto): Use `ArrayRangeSet` in favor of `RangeSet`",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2445",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "matheus23"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2445"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-11-14T13:13:01Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2446,
+       "title": "Bump MSRV to 1.80, remove `once_cell` and `lazy_static` deps",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2446",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "CathalMullan"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": "2025-11-14T18:35:44Z",
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2446"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-12-12T22:45:02Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2474,
+       "title": "perf(proto): use `extract_if` in `RangeSet` for better performance",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/2474",
+       "state": "open",
+       "draft": true,
+       "user": {
+        "login": "DSharifi"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/quinn-rs/quinn/pull/2474"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-12-12T22:51:33Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2025-12-12T22:51:34Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-12-12T22:51:34Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-12-13T09:10:35Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-12-18T14:44:29Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-12-19T14:30:43Z"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues/1778/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2024-03-11T04:54:29Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-03-11T04:54:29Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-03-11T04:54:29Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-03-15T17:44:24Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2024-08-01T10:52:40Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 1950,
+       "title": "ci: add Android job",
+       "html_url": "https://github.com/quinn-rs/quinn/pull/1950",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "mxinden"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": {
+        "merged_at": "2024-08-19T11:49:18Z",
+        "html_url": "https://github.com/quinn-rs/quinn/pull/1950"
+       }
+      }
+     }
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-07-28T19:18:52Z"
+    }
+   ]
+  },
+  "/repos/quinn-rs/quinn/issues/1554/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2023-05-03T20:54:18Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-05-03T20:54:18Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-05-05T23:10:21Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-05-08T05:42:28Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-05-08T06:41:36Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2024-05-28T19:38:43Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 1749,
+       "title": "Suggestions for quinn-udp",
+       "html_url": "https://github.com/quinn-rs/quinn/issues/1749",
+       "state": "closed",
+       "user": {
+        "login": "larseggert"
+       },
+       "repository": {
+        "full_name": "quinn-rs/quinn"
+       },
+       "repository_url": "https://api.github.com/repos/quinn-rs/quinn",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-10-08T12:42:35Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-07-03T10:03:39Z"
+    }
+   ]
+  }
+ }
+}

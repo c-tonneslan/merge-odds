@@ -1,0 +1,1127 @@
+{
+ "recordedAt": "2026-12-19T11:04:16.242Z",
+ "target": "astral-sh/ruff",
+ "responses": {
+  "/repos/astral-sh/ruff/labels?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "name": "accepted",
+     "color": "54C60C"
+    },
+    {
+     "name": "analyze",
+     "color": "d4c5f9"
+    },
+    {
+     "name": "bot:ai-policy-close",
+     "color": "fbca04"
+    },
+    {
+     "name": "bot:ai-policy-comment",
+     "color": "fbca04"
+    },
+    {
+     "name": "breaking",
+     "color": "fc392b"
+    },
+    {
+     "name": "bug",
+     "color": "d73a4a"
+    },
+    {
+     "name": "cache",
+     "color": "98F7EB"
+    },
+    {
+     "name": "ci",
+     "color": "905251"
+    },
+    {
+     "name": "cli",
+     "color": "EF2BB2"
+    },
+    {
+     "name": "configuration",
+     "color": "D4C5F9"
+    },
+    {
+     "name": "core",
+     "color": "3D4C64"
+    },
+    {
+     "name": "dependencies",
+     "color": "0366d6"
+    },
+    {
+     "name": "diagnostics",
+     "color": "ffa500"
+    },
+    {
+     "name": "do-not-merge",
+     "color": "B60205"
+    },
+    {
+     "name": "docstring",
+     "color": "C1D5A3"
+    },
+    {
+     "name": "documentation",
+     "color": "0075ca"
+    },
+    {
+     "name": "duplicate",
+     "color": "cfd3d7"
+    },
+    {
+     "name": "ecosystem-analyzer",
+     "color": "6340AC"
+    },
+    {
+     "name": "fixes",
+     "color": "0E8A16"
+    },
+    {
+     "name": "formatter",
+     "color": "8BF3F0"
+    },
+    {
+     "name": "fuzzer",
+     "color": "89C8E4"
+    },
+    {
+     "name": "good first issue",
+     "color": "7057ff"
+    },
+    {
+     "name": "great writeup",
+     "color": "c2e0c6"
+    },
+    {
+     "name": "help wanted",
+     "color": "64215A"
+    },
+    {
+     "name": "incompatibility",
+     "color": "F9D0C4"
+    },
+    {
+     "name": "internal",
+     "color": "153FC0"
+    },
+    {
+     "name": "isort",
+     "color": "060D03"
+    },
+    {
+     "name": "linter",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "memory",
+     "color": "B87952"
+    },
+    {
+     "name": "mypy_primer",
+     "color": "391170"
+    },
+    {
+     "name": "needs-decision",
+     "color": "D810FB"
+    },
+    {
+     "name": "needs-design",
+     "color": "F9D0C4"
+    },
+    {
+     "name": "needs-info",
+     "color": "FBCA04"
+    },
+    {
+     "name": "needs-mre",
+     "color": "463BEF"
+    },
+    {
+     "name": "needs-triage",
+     "color": "FBCA04"
+    },
+    {
+     "name": "no-build",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "no-test",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "notebook",
+     "color": "bfd4f2"
+    },
+    {
+     "name": "packaging",
+     "color": "D4C5F9"
+    },
+    {
+     "name": "parser",
+     "color": "B6DFA6"
+    },
+    {
+     "name": "performance",
+     "color": "43D159"
+    },
+    {
+     "name": "playground",
+     "color": "1C71A4"
+    },
+    {
+     "name": "plugin",
+     "color": "93EFB2"
+    },
+    {
+     "name": "preview",
+     "color": "52c4e8"
+    },
+    {
+     "name": "priority:medium",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "python:uv",
+     "color": "2b67c6"
+    },
+    {
+     "name": "python312",
+     "color": "87E09B"
+    },
+    {
+     "name": "python313",
+     "color": "87E09B"
+    },
+    {
+     "name": "python314",
+     "color": "87E09B"
+    },
+    {
+     "name": "python315",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "python316",
+     "color": "A1ECF0"
+    },
+    {
+     "name": "question",
+     "color": "BFD4F2"
+    },
+    {
+     "name": "release",
+     "color": "c5def5"
+    },
+    {
+     "name": "rule",
+     "color": "127F40"
+    },
+    {
+     "name": "rule-selection",
+     "color": "c2e0c6"
+    },
+    {
+     "name": "security",
+     "color": "DA3468"
+    },
+    {
+     "name": "server",
+     "color": "21218F"
+    },
+    {
+     "name": "style",
+     "color": "C2E0C6"
+    },
+    {
+     "name": "suppression",
+     "color": "705393"
+    },
+    {
+     "name": "testing",
+     "color": "BFD4F2"
+    },
+    {
+     "name": "tracking",
+     "color": "99F6BA"
+    },
+    {
+     "name": "ty",
+     "color": "46EBE1"
+    },
+    {
+     "name": "type-inference",
+     "color": "fef2c0"
+    },
+    {
+     "name": "typing",
+     "color": "d4c5f9"
+    },
+    {
+     "name": "upstream",
+     "color": "F9D0C4"
+    },
+    {
+     "name": "uv",
+     "color": "0e8a16"
+    },
+    {
+     "name": "windows",
+     "color": "0078d4"
+    },
+    {
+     "name": "wish",
+     "color": "CDFC48"
+    },
+    {
+     "name": "wontfix",
+     "color": "ffffff"
+    }
+   ]
+  },
+  "/repos/astral-sh/ruff/issues?labels=good%20first%20issue&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": []
+  },
+  "/repos/astral-sh/ruff/issues?labels=help%20wanted&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": [
+    {
+     "number": 7436,
+     "title": "Split UP035 (deprecated-import) for aliases",
+     "html_url": "https://github.com/astral-sh/ruff/issues/7436",
+     "state": "open",
+     "created_at": "2023-09-16T13:10:08Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "rule",
+       "color": "127F40"
+      },
+      {
+       "name": "help wanted",
+       "color": "64215A"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 2331,
+     "title": "autofix for flake8-use-pathlib (PTH) rules",
+     "html_url": "https://github.com/astral-sh/ruff/issues/2331",
+     "state": "open",
+     "created_at": "2023-01-29T23:44:48Z",
+     "comments": 20,
+     "labels": [
+      {
+       "name": "fixes",
+       "color": "0E8A16"
+      },
+      {
+       "name": "help wanted",
+       "color": "64215A"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    }
+   ]
+  },
+  "/repos/astral-sh/ruff/issues/7436/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2023-09-19T03:38:19Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-09-19T03:38:19Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-09-19T03:40:00Z"
+    },
+    {
+     "event": "unlabeled",
+     "created_at": "2023-09-19T03:40:02Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2023-10-03T17:37:16Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 7769,
+       "title": "Update CLI to respect fix applicability",
+       "html_url": "https://github.com/astral-sh/ruff/pull/7769",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "zanieb"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2023-10-06T03:41:43Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/7769"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2023-10-06T03:41:46Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-06T15:29:59Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-10-06T15:30:03Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2023-10-11T11:20:13Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-11-17T14:41:41Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2023-11-26T12:53:58Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 8840,
+       "title": "Mark some `deprecated-import` fixes as unsafe",
+       "html_url": "https://github.com/astral-sh/ruff/pull/8840",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "tjkuson"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/8840"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-01T08:04:32Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-09-08T15:02:41Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 28394,
+       "title": "[pyupgrade] Mark runtime-sensitive UP035 fixes as unsafe",
+       "html_url": "https://github.com/astral-sh/ruff/pull/28394",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "joshuavetos"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/28394"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "/repos/astral-sh/ruff/issues/2331/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "labeled",
+     "created_at": "2023-01-30T00:09:40Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2023-01-30T00:49:34Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2023-01-30T10:07:05Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2023-01-30T11:22:44Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-01-30T11:38:47Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2023-01-30T11:52:37Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 2348,
+       "title": "[`flake8-use-pathlib`] autofix and new rules",
+       "html_url": "https://github.com/astral-sh/ruff/pull/2348",
+       "state": "closed",
+       "draft": true,
+       "user": {
+        "login": "sbrugman"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/2348"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-05-21T08:07:12Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-05-21T11:48:39Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-05-21T12:37:33Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-05-21T12:57:37Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-05-21T13:54:54Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-04-10T05:44:58Z"
+    },
+    {
+     "event": "marked_as_duplicate",
+     "created_at": "2025-06-18T13:52:21Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-06-18T17:50:41Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 18763,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH202`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/18763",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-06-24T17:58:31Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/18763"
+       }
+      }
+     }
+    },
+    {
+     "event": "closed",
+     "created_at": "2025-06-24T17:58:32Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-06-24T17:58:33Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-06-24T19:40:25Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 18922,
+       "title": "[`flake8-use-pathlib`] Add autofixes for `PTH203`, `PTH204`, `PTH205`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/18922",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-07-07T20:56:21Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/18922"
+       }
+      }
+     }
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2025-06-24T21:03:15Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-06-26T17:48:05Z"
+    },
+    {
+     "event": "reopened",
+     "created_at": "2025-06-26T17:48:05Z"
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2025-06-26T20:37:04Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-01T14:10:50Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-01T14:14:37Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2025-07-01T14:14:38Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-07-01T14:14:38Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-01T14:15:52Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-01T14:18:33Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-02T11:38:21Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-02T14:11:50Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-04T12:50:12Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-07T17:28:39Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-07-07T20:56:22Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-07-08T17:49:13Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 19213,
+       "title": "[`flake8-use-pathlib`] Add autofixes for `PTH100`, `PTH106`, `PTH107`, `PTH108`, `PTH110`, `PTH111`, `PTH112`, `PTH113`, `PTH114`, `PTH115`, `PTH117`, `PTH119`, `PTH120`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/19213",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-07-09T18:54:33Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/19213"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-07-09T17:19:52Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-07-09T18:54:35Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-07-09T19:42:05Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 19245,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH109`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/19245",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-07-17T14:11:44Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/19245"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-07-12T06:59:09Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 19298,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH101`, `PTH104`, `PTH105`, `PTH121`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/19298",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/19298"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-07-17T14:11:45Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-07-17T16:15:54Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 19404,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH101`, `PTH104`, `PTH105`, `PTH121`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/19404",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-07-23T16:13:43Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/19404"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-07-23T16:13:44Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-07-23T17:37:17Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 19514,
+       "title": "[`flake8-use-pathlib`] Add fixes for `PTH102` and `PTH103`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/19514",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-08-20T18:36:08Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/19514"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-07-25T16:50:24Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-08-20T18:36:09Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-08-20T19:29:35Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 20009,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH211`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/20009",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-08-22T17:38:38Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/20009"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-08-22T17:38:39Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-09-03T12:58:54Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 20169,
+       "title": "[`flake8-use-pathlib`] Add fix for `PTH123`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/20169",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "chirizxc"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2025-09-17T19:47:29Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/20169"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-09-09T16:45:08Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2025-09-17T19:47:30Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2026-01-29T17:29:36Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-01-29T17:32:04Z"
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2026-01-29T17:42:44Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-01T08:08:54Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-01T08:09:07Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-01T08:09:08Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-01T08:09:23Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-06-29T20:27:32Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 26460,
+       "title": "[`flake8-use-pathlib`] Add autofixes for `PTH116`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/26460",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "WhiteFox0-0"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2026-08-14T18:30:19Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/26460"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-08-14T18:30:21Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-08-16T11:55:05Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2026-08-16T11:55:07Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-08-16T11:55:07Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-08-16T12:52:50Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-08-16T19:45:10Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-08-17T14:04:36Z"
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2026-08-18T21:10:10Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-25T05:58:13Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 28027,
+       "title": "[`flake8-use-pathlib`] Add display-only fix for `os.listdir` (`PTH208`)",
+       "html_url": "https://github.com/astral-sh/ruff/pull/28027",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "fly1d"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": "2026-08-28T17:58:48Z",
+        "html_url": "https://github.com/astral-sh/ruff/pull/28027"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-26T09:24:21Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 28059,
+       "title": "[flake8-use-pathlib] Add a display-only suggestion for `os-listdir` (PTH208)",
+       "html_url": "https://github.com/astral-sh/ruff/pull/28059",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "fly1d"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/28059"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-27T21:21:06Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 28118,
+       "title": "[`flake8-use-pathlib`] Add autofix for `PTH118`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/28118",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "WhiteFox0-0"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/28118"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-08-28T17:58:50Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-10-18T01:40:53Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 29453,
+       "title": "[flake8-use-pathlib] Add an autofix for extension access (PTH122)",
+       "html_url": "https://github.com/astral-sh/ruff/pull/29453",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "jinchuntan"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/29453"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-10-18T01:58:46Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 29454,
+       "title": "[flake8-use-pathlib] Add an autofix for the last path component (PTH206)",
+       "html_url": "https://github.com/astral-sh/ruff/pull/29454",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "jinchuntan"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/29454"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-10-28T05:38:32Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 29782,
+       "title": "[`flake8-use-pathlib`] Add display-only glob suggestions (`PTH207`)",
+       "html_url": "https://github.com/astral-sh/ruff/pull/29782",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "theman6660"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/29782"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-11-03T02:21:10Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 29934,
+       "title": "[`flake8-use-pathlib`] Add autofixes for `PTH118` and `PTH207`",
+       "html_url": "https://github.com/astral-sh/ruff/pull/29934",
+       "state": "closed",
+       "draft": false,
+       "user": {
+        "login": "Mohsintl"
+       },
+       "repository": {
+        "full_name": "astral-sh/ruff"
+       },
+       "repository_url": "https://api.github.com/repos/astral-sh/ruff",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/astral-sh/ruff/pull/29934"
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

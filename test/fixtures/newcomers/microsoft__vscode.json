@@ -1,0 +1,1946 @@
+{
+ "recordedAt": "2026-12-19T11:04:17.232Z",
+ "target": "microsoft/vscode",
+ "responses": {
+  "/repos/microsoft/vscode/labels?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "name": "*as-designed",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*build-fix-driving",
+     "color": "a56ba4"
+    },
+    {
+     "name": "*caused-by-extension",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*dev-question",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*duplicate",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*edu",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*english-please",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*error-fix-driving",
+     "color": "ededed"
+    },
+    {
+     "name": "*extension-candidate",
+     "color": "d4c5f9"
+    },
+    {
+     "name": "*fix",
+     "color": "a56ba4"
+    },
+    {
+     "name": "*investigate",
+     "color": "5864df"
+    },
+    {
+     "name": "*not-reproducible",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*off-topic",
+     "color": "e3e3e3"
+    },
+    {
+     "name": "*out-of-scope",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "*question",
+     "color": "dcdcdc"
+    },
+    {
+     "name": "*trigger-cache-update",
+     "color": "6ee5c9"
+    },
+    {
+     "name": "*workspace-trust-docs",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "/tests",
+     "color": "5a6391"
+    },
+    {
+     "name": "~accessibility-sla",
+     "color": "e11d21"
+    },
+    {
+     "name": "~agent-behavior",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~capi",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "~chat-authentication",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-billing",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-infinite-response-loop",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-lm-unavailable",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-no-response-returned",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-public-code-blocking",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-rai-content-filters",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-rate-limiting",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~chat-request-failed",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~confirmation-needed",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~copilot-video-please",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~info-needed",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~release-cherry-pick",
+     "color": "fbca04"
+    },
+    {
+     "name": "~requires-eval-assessment",
+     "color": "e72e40"
+    },
+    {
+     "name": "~requires-ui-validation",
+     "color": "b88970"
+    },
+    {
+     "name": "~spam",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "~verification-steps-needed",
+     "color": "fbca04"
+    },
+    {
+     "name": "~version-info-needed",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "2026-themes",
+     "color": "d1fc46"
+    },
+    {
+     "name": "a11y-partner",
+     "color": "ededed"
+    },
+    {
+     "name": "a11ymas",
+     "color": "ededed"
+    },
+    {
+     "name": "accessibility",
+     "color": "d93f0b"
+    },
+    {
+     "name": "accessibility-signal",
+     "color": "c5def5"
+    },
+    {
+     "name": "accessibility-sla",
+     "color": "e11d21"
+    },
+    {
+     "name": "agent-bakeoff",
+     "color": "8d2750"
+    },
+    {
+     "name": "agent-behavior",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "agent-debug-panel",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-host",
+     "color": "11c9ce"
+    },
+    {
+     "name": "agent-host-codex",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-host-mitigated",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "agent-host-protocol",
+     "color": "11c9ce"
+    },
+    {
+     "name": "agent-merge",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-observability",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-plugins",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-sandbox",
+     "color": "c5def5"
+    },
+    {
+     "name": "agent-skills",
+     "color": "c5def5"
+    },
+    {
+     "name": "agentic-workflows",
+     "color": "ededed"
+    },
+    {
+     "name": "agents",
+     "color": "ededed"
+    },
+    {
+     "name": "agents-bar",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-changes",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-feedback",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-mobile",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-new-session",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-window",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-window-git",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-window-layout",
+     "color": "c5def5"
+    },
+    {
+     "name": "agents-window-parity",
+     "color": "c5def5"
+    },
+    {
+     "name": "ai-analyzed",
+     "color": "56b35d"
+    },
+    {
+     "name": "ai-customizations",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "ai-generated",
+     "color": "97e1ba"
+    },
+    {
+     "name": "ai-translated",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "ai-triaged",
+     "color": "ededed"
+    },
+    {
+     "name": "analytics",
+     "color": "ededed"
+    },
+    {
+     "name": "android",
+     "color": "006b75"
+    },
+    {
+     "name": "api",
+     "color": "c5def5"
+    },
+    {
+     "name": "api-finalization",
+     "color": "c5def5"
+    },
+    {
+     "name": "api-proposal",
+     "color": "c5def5"
+    },
+    {
+     "name": "appcenter",
+     "color": "8621A7"
+    },
+    {
+     "name": "approved",
+     "color": "9fea16"
+    },
+    {
+     "name": "authentication",
+     "color": "c5def5"
+    },
+    {
+     "name": "authentication-github",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "authentication-microsoft",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "author-verification-requested",
+     "color": "d4c5f9"
+    },
+    {
+     "name": "auto-model",
+     "color": "c5def5"
+    },
+    {
+     "name": "automated",
+     "color": "ededed"
+    },
+    {
+     "name": "automations",
+     "color": "c5def5"
+    },
+    {
+     "name": "bisect-ext",
+     "color": "c5def5"
+    },
+    {
+     "name": "blocked",
+     "color": "D93F0B"
+    },
+    {
+     "name": "bot-proposal",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "bracket-pair-colorization",
+     "color": "c5def5"
+    },
+    {
+     "name": "bracket-pair-guides",
+     "color": "c5def5"
+    },
+    {
+     "name": "breadcrumbs",
+     "color": "c5def5"
+    },
+    {
+     "name": "browser-integration",
+     "color": "c5def5"
+    },
+    {
+     "name": "bug",
+     "color": "8D6673"
+    },
+    {
+     "name": "build-fix",
+     "color": "0e8a16"
+    },
+    {
+     "name": "build-fix-learnings-recorded",
+     "color": "0e8a16"
+    },
+    {
+     "name": "build-fix-need-intervention",
+     "color": "d73a4a"
+    },
+    {
+     "name": "c",
+     "color": "c5def5"
+    },
+    {
+     "name": "c#",
+     "color": "c5def5"
+    }
+   ],
+   "link": "<https://api.github.com/repositories/41881900/labels?per_page=100&page=2>; rel=\"next\", <https://api.github.com/repositories/41881900/labels?per_page=100&page=8>; rel=\"last\""
+  },
+  "/repos/microsoft/vscode/labels?per_page=100&page=2": {
+   "status": 200,
+   "body": [
+    {
+     "name": "c++",
+     "color": "c5def5"
+    },
+    {
+     "name": "callhierarchy",
+     "color": "c5def5"
+    },
+    {
+     "name": "candidate",
+     "color": "fbca04"
+    },
+    {
+     "name": "canvases",
+     "color": "c5def5"
+    },
+    {
+     "name": "capi",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "changes-requested",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "chat",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-agent-editing",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-agents-view",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-ask",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-authentication",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "chat-background",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-billing",
+     "color": "E2A1C2"
+    },
+    {
+     "name": "chat-claude-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-cli-integration",
+     "color": "ededed"
+    },
+    {
+     "name": "chat-cloud-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-codebase",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-custom-modes",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-customizations",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-edit-tools",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-editor",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-ext-issue",
+     "color": "4e273c"
+    },
+    {
+     "name": "chat-external-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-files-summary",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-fix",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-hooks",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-infinite-response-loop",
+     "color": "0052CC"
+    },
+    {
+     "name": "chat-input",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-language-context",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-lm-management",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-lm-unavailable",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "chat-mcp",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-mcp-management",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-mermaid",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-new-workspace",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-notebook",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-notifications",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-participants",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-perf-regression",
+     "color": "ededed"
+    },
+    {
+     "name": "chat-plan-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-pr-title",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-public-code-blocking",
+     "color": "1d76db"
+    },
+    {
+     "name": "chat-rai-content-filters",
+     "color": "5319E7"
+    },
+    {
+     "name": "chat-rate-limiting",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "chat-request-failed",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "chat-response",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-review",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-semantic-search",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "chat-setup",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-showcase",
+     "color": "e40595"
+    },
+    {
+     "name": "chat-subagents",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-summarization",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-terminal",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-terminal-output-monitor",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-tips",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-todos",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-tools",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-toolsets",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-undo",
+     "color": "c5def5"
+    },
+    {
+     "name": "chat-vision",
+     "color": "c5def5"
+    },
+    {
+     "name": "cherry-pick-artifact",
+     "color": "bfd4f2"
+    },
+    {
+     "name": "chrome-devtools",
+     "color": "c5def5"
+    },
+    {
+     "name": "chromium",
+     "color": "006b75"
+    },
+    {
+     "name": "chronicle",
+     "color": "ededed"
+    },
+    {
+     "name": "claude",
+     "color": "006b75"
+    },
+    {
+     "name": "claude-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "cloud-changes",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "cloud-sandbox",
+     "color": "c5def5"
+    },
+    {
+     "name": "code-cli",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "code-lens",
+     "color": "c5def5"
+    },
+    {
+     "name": "code-server-web",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "codex-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "codex-sdk-auto-upgrade",
+     "color": "1D76DB"
+    },
+    {
+     "name": "command-center",
+     "color": "c5def5"
+    },
+    {
+     "name": "comments",
+     "color": "c5def5"
+    },
+    {
+     "name": "config",
+     "color": "c5def5"
+    },
+    {
+     "name": "confirm-with-newer-runtime",
+     "color": "7FDDCA"
+    },
+    {
+     "name": "confirmation-pending",
+     "color": "ededed"
+    },
+    {
+     "name": "confirmed",
+     "color": "009800"
+    },
+    {
+     "name": "containers",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "content-exclusions",
+     "color": "aaaaaa"
+    },
+    {
+     "name": "context-keys",
+     "color": "c5def5"
+    },
+    {
+     "name": "context-widget",
+     "color": "c5def5"
+    },
+    {
+     "name": "continue-working-on",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "copilot",
+     "color": "ededed"
+    },
+    {
+     "name": "copilot-cli-agent",
+     "color": "c5def5"
+    },
+    {
+     "name": "copilot-connectors",
+     "color": "49505a"
+    },
+    {
+     "name": "copilot-no-auth",
+     "color": "c5def5"
+    },
+    {
+     "name": "copilot-sdk-auto-upgrade",
+     "color": "1D76DB"
+    },
+    {
+     "name": "copilot-sdk-historical-replay",
+     "color": "c5def5"
+    },
+    {
+     "name": "copilot-sdk-main-evaluation",
+     "color": "8957e5"
+    },
+    {
+     "name": "cross-file-editing",
+     "color": "c5def5"
+    },
+    {
+     "name": "css-less-scss",
+     "color": "C5DEF5"
+    },
+    {
+     "name": "custom-editors",
+     "color": "c5def5"
+    },
+    {
+     "name": "customizations-marketplace",
+     "color": "c5def5"
+    },
+    {
+     "name": "deb",
+     "color": "006B75"
+    },
+    {
+     "name": "debt",
+     "color": "dcdcdc"
+    },
+    {
+     "name": "debug",
+     "color": "c5def5"
+    },
+    {
+     "name": "debug-console",
+     "color": "c5def5"
+    }
+   ],
+   "link": "<https://api.github.com/repositories/41881900/labels?per_page=100&page=1>; rel=\"prev\", <https://api.github.com/repositories/41881900/labels?per_page=100&page=3>; rel=\"next\", <https://api.github.com/repositories/41881900/labels?per_page=100&page=8>; rel=\"last\", <https://api.github.com/repositories/41881900/labels?per_page=100&page=1>; rel=\"first\""
+  },
+  "/repos/microsoft/vscode/issues?labels=good%20first%20issue&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": []
+  },
+  "/repos/microsoft/vscode/issues?labels=help%20wanted&state=open&assignee=none&sort=created&direction=desc&per_page=30": {
+   "status": 200,
+   "body": [
+    {
+     "number": 252667,
+     "title": "Update GitHub Issue Notebooks due to GitHub issue query breaking change",
+     "html_url": "https://github.com/microsoft/vscode/issues/252667",
+     "state": "open",
+     "created_at": "2025-06-27T17:00:28Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "8D6673"
+      },
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "engineering",
+       "color": "fbca04"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 229280,
+     "title": "Feature request: setting to wrap absolute path Copy Path command with quotes",
+     "html_url": "https://github.com/microsoft/vscode/issues/229280",
+     "state": "open",
+     "created_at": "2024-09-21T16:15:51Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "terminal-input",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 223545,
+     "title": "Wrong LaTeX highlighting in markdown",
+     "html_url": "https://github.com/microsoft/vscode/issues/223545",
+     "state": "open",
+     "created_at": "2024-07-24T20:55:23Z",
+     "comments": 1,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "8D6673"
+      },
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "markdown-ext",
+       "color": "c5def5"
+      },
+      {
+       "name": "grammar",
+       "color": "c5def5"
+      },
+      {
+       "name": "math",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 199953,
+     "title": "Aux window: should change the cursor style within the dropping area",
+     "html_url": "https://github.com/microsoft/vscode/issues/199953",
+     "state": "open",
+     "created_at": "2023-12-04T13:54:16Z",
+     "comments": 8,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "workbench-dnd",
+       "color": "c5def5"
+      },
+      {
+       "name": "workbench-auxwindow",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 194322,
+     "title": "Process Explorer memory usage doesn't add up to Activity Monitor",
+     "html_url": "https://github.com/microsoft/vscode/issues/194322",
+     "state": "open",
+     "created_at": "2023-09-27T16:58:48Z",
+     "comments": 15,
+     "labels": [
+      {
+       "name": "bug",
+       "color": "8D6673"
+      },
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "workbench-diagnostics",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 189972,
+     "title": "Suggestion: make `executeSelectionRangeProvider` respect settings for `editor.smartSelect`",
+     "html_url": "https://github.com/microsoft/vscode/issues/189972",
+     "state": "open",
+     "created_at": "2023-08-08T20:19:34Z",
+     "comments": 6,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "smart-select",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 172127,
+     "title": "Make \"Go to match\" more discoverable",
+     "html_url": "https://github.com/microsoft/vscode/issues/172127",
+     "state": "open",
+     "created_at": "2023-01-24T10:38:19Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "polish",
+       "color": "fbca04"
+      },
+      {
+       "name": "editor-find",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 127764,
+     "title": "Support using option key on MacOS for Escape-Codes",
+     "html_url": "https://github.com/microsoft/vscode/issues/127764",
+     "state": "open",
+     "created_at": "2021-07-01T11:36:31Z",
+     "comments": 4,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "upstream",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "macos",
+       "color": "006b75"
+      },
+      {
+       "name": "upstream-issue-linked",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "terminal-input",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 123786,
+     "title": "Allow specifying an icon for config enums",
+     "html_url": "https://github.com/microsoft/vscode/issues/123786",
+     "state": "open",
+     "created_at": "2021-05-13T14:42:19Z",
+     "comments": 9,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "config",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 71755,
+     "title": "Default formatter selection should write to project specific settings rather than global.",
+     "html_url": "https://github.com/microsoft/vscode/issues/71755",
+     "state": "open",
+     "created_at": "2019-04-05T01:38:54Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "formatting",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 64530,
+     "title": "Highlight file containing definition",
+     "html_url": "https://github.com/microsoft/vscode/issues/64530",
+     "state": "open",
+     "created_at": "2018-11-25T13:29:52Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "references-viewlet",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 58515,
+     "title": "Use the modifier properties on mouse event instead of tracking keydown/keyup",
+     "html_url": "https://github.com/microsoft/vscode/issues/58515",
+     "state": "open",
+     "created_at": "2018-09-12T13:11:35Z",
+     "comments": 2,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "debt",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "editor-drag-and-drop",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 42475,
+     "title": "Extensions: \"group\" should provide intellisense to show valid groups to contribute menus to",
+     "html_url": "https://github.com/microsoft/vscode/issues/42475",
+     "state": "open",
+     "created_at": "2018-01-30T13:59:56Z",
+     "comments": 3,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "menus",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    },
+    {
+     "number": 36249,
+     "title": "Terminal should support workbench.fontAliasing",
+     "html_url": "https://github.com/microsoft/vscode/issues/36249",
+     "state": "open",
+     "created_at": "2017-10-13T18:43:13Z",
+     "comments": 12,
+     "labels": [
+      {
+       "name": "help wanted",
+       "color": "fef2c0"
+      },
+      {
+       "name": "feature-request",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "upstream",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "upstream-issue-linked",
+       "color": "dcdcdc"
+      },
+      {
+       "name": "terminal-rendering",
+       "color": "c5def5"
+      }
+     ],
+     "assignee": null,
+     "assignees": []
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/issues/229280/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "assigned",
+     "created_at": "2024-09-21T17:03:15Z"
+    },
+    {
+     "event": "assigned",
+     "created_at": "2024-09-23T14:12:17Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2024-09-23T14:12:17Z"
+    },
+    {
+     "event": "assigned",
+     "created_at": "2024-09-23T15:31:23Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2024-09-23T15:31:23Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-09-26T15:17:41Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-09-26T15:17:49Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-09-26T15:17:49Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-09-26T15:17:49Z"
+    },
+    {
+     "event": "milestoned",
+     "created_at": "2024-09-26T15:17:51Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2024-10-12T11:40:40Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 231178,
+       "title": "Add smart paste terminal feature",
+       "html_url": "https://github.com/microsoft/vscode/pull/231178",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "Parasaran-Python"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/231178"
+       }
+      }
+     }
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2025-11-14T19:24:58Z"
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2025-11-14T19:24:59Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-03-08T08:12:33Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-03-26T14:46:00Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-03-26T14:47:05Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 305200,
+       "title": "fix: resolve #229280 - add settings to wrap Copy Path with quotes",
+       "html_url": "https://github.com/microsoft/vscode/pull/305200",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "maruthang"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/305200"
+       }
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-22T08:28:34Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 317956,
+       "title": "explorer: add copyPathQuoteStyle setting to wrap copied paths with quotes",
+       "html_url": "https://github.com/microsoft/vscode/pull/317956",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "RajeshKumar11"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/317956"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-22T08:59:15Z"
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/issues/223545/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "assigned",
+     "created_at": "2024-07-24T21:03:17Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-07-30T23:16:40Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-07-30T23:16:40Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2024-07-30T23:16:40Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2024-11-24T03:52:50Z"
+    },
+    {
+     "event": "milestoned",
+     "created_at": "2024-12-10T23:49:59Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-12-11T20:03:57Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-03-25T16:09:24Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 304800,
+       "title": "fix: support multiline single-dollar math highlighting in markdown",
+       "html_url": "https://github.com/microsoft/vscode/pull/304800",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "yogeshwaran-c"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/304800"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-03-27T15:05:08Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-09-20T22:30:55Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 335663,
+       "title": "Markdown: escaped `\\$` opens an inline math span and hides highlighting until the next `$`",
+       "html_url": "https://github.com/microsoft/vscode/issues/335663",
+       "state": "closed",
+       "user": {
+        "login": "0xNeshi"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2026-11-29T14:04:53Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2026-11-29T14:04:58Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2026-11-29T15:56:02Z"
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/issues/252667/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "milestoned",
+     "created_at": "2025-06-27T17:00:28Z"
+    },
+    {
+     "event": "assigned",
+     "created_at": "2025-06-27T17:00:29Z"
+    },
+    {
+     "event": "assigned",
+     "created_at": "2025-06-27T17:00:29Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2025-06-27T17:00:30Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2025-06-27T17:00:30Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-06-27T17:00:30Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2025-11-26T12:28:24Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2026-05-06T09:21:38Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-05-20T15:20:41Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 317552,
+       "title": "fix: update github-issues notebooks to use OR between repo filters",
+       "html_url": "https://github.com/microsoft/vscode/pull/317552",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "haneel-kumar"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/317552"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-05-20T15:24:24Z"
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-05-20T15:37:21Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2026-06-25T10:29:01Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2026-12-18T13:46:42Z"
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/issues/199953/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "mentioned",
+     "created_at": "2023-12-04T13:54:16Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2023-12-04T13:54:16Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-12-04T13:55:11Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-12-04T13:55:11Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-12-04T13:55:15Z"
+    },
+    {
+     "event": "renamed",
+     "created_at": "2023-12-04T13:55:21Z"
+    },
+    {
+     "event": "renamed",
+     "created_at": "2023-12-04T13:56:04Z"
+    },
+    {
+     "event": "milestoned",
+     "created_at": "2023-12-04T13:56:25Z"
+    },
+    {
+     "event": "renamed",
+     "created_at": "2023-12-04T13:56:26Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-12-04T13:56:29Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-12-04T13:57:29Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2023-12-16T08:56:12Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 201034,
+       "title": "Floating editors - Windows 11 - incorrect icon shown when dropping editor outside of VSCode",
+       "html_url": "https://github.com/microsoft/vscode/issues/201034",
+       "state": "closed",
+       "user": {
+        "login": "grantjr1842"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-20T13:43:37Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-20T13:45:28Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-20T16:26:10Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-20T16:41:28Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-01-20T18:17:31Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2025-06-04T18:06:32Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 250637,
+       "title": "When dragging tabs, mouse cursor has \"forbidden sign\" icon for no reason",
+       "html_url": "https://github.com/microsoft/vscode/issues/250637",
+       "state": "closed",
+       "user": {
+        "login": "php4fan"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2025-10-22T16:31:56Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-02-20T06:21:07Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 296448,
+       "title": "Fix forbidden drag cursor feedback within editor tabs",
+       "html_url": "https://github.com/microsoft/vscode/pull/296448",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "murataslan1"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/296448"
+       }
+      }
+     }
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-11-13T09:14:13Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-11-13T12:11:30Z"
+    },
+    {
+     "event": "unsubscribed",
+     "created_at": "2026-11-13T12:21:10Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-11-24T23:24:09Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 350280,
+       "title": "Show window-opening feedback while dragging editors",
+       "html_url": "https://github.com/microsoft/vscode/pull/350280",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "samarthyadavv"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/350280"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "/repos/microsoft/vscode/issues/194322/timeline?per_page=100": {
+   "status": 200,
+   "body": [
+    {
+     "event": "assigned",
+     "created_at": "2023-09-27T18:06:43Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-09-28T14:14:21Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-09-28T14:14:27Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-09-28T14:14:27Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-09-28T16:30:11Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-09-28T16:42:27Z"
+    },
+    {
+     "event": "unlabeled",
+     "created_at": "2023-09-28T16:42:35Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-09-28T16:42:35Z"
+    },
+    {
+     "event": "labeled",
+     "created_at": "2023-09-28T16:42:35Z"
+    },
+    {
+     "event": "milestoned",
+     "created_at": "2023-09-28T16:42:38Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-09-28T16:48:14Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T09:55:10Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T13:37:17Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2023-10-03T13:37:17Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2023-10-03T13:37:17Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T13:43:40Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2023-10-03T13:43:41Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2023-10-03T13:43:41Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T14:14:31Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T14:18:34Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2023-10-03T14:18:41Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2023-10-03T14:18:42Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-03T14:21:22Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2023-10-04T02:08:04Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2023-10-04T02:08:05Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2023-10-04T02:08:05Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2023-12-02T05:58:13Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 190687,
+       "title": "Process manager does not expose process memory usage reliably",
+       "html_url": "https://github.com/microsoft/vscode/issues/190687",
+       "state": "closed",
+       "user": {
+        "login": "Tyriar"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2024-06-13T03:39:38Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2025-07-10T04:59:02Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-01-19T01:47:41Z"
+    },
+    {
+     "event": "assigned",
+     "created_at": "2026-03-24T19:21:39Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2026-03-24T19:21:39Z"
+    },
+    {
+     "event": "unassigned",
+     "created_at": "2026-05-29T21:32:09Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-07-17T17:26:02Z"
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-08-13T20:33:08Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-17T03:11:07Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 331139,
+       "title": "fix(process-explorer): report memory footprint on macOS",
+       "html_url": "https://github.com/microsoft/vscode/pull/331139",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "aidaodedjl"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/331139"
+       }
+      }
+     }
+    },
+    {
+     "event": "commented",
+     "created_at": "2026-08-17T03:13:44Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2026-08-17T03:13:45Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-08-17T03:13:45Z"
+    },
+    {
+     "event": "mentioned",
+     "created_at": "2026-08-17T03:13:45Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-08-17T03:13:45Z"
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-17T19:31:38Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 331296,
+       "title": "`code --status` multiplies process memory twice on macOS and Linux",
+       "html_url": "https://github.com/microsoft/vscode/issues/331296",
+       "state": "open",
+       "user": {
+        "login": "Abhinav0905"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": null
+      }
+     }
+    },
+    {
+     "event": "cross-referenced",
+     "created_at": "2026-08-17T19:32:42Z",
+     "source": {
+      "type": "issue",
+      "issue": {
+       "number": 331297,
+       "title": "Fix process memory in `code --status`",
+       "html_url": "https://github.com/microsoft/vscode/pull/331297",
+       "state": "open",
+       "draft": false,
+       "user": {
+        "login": "Abhinav0905"
+       },
+       "repository": {
+        "full_name": "microsoft/vscode"
+       },
+       "repository_url": "https://api.github.com/repos/microsoft/vscode",
+       "pull_request": {
+        "merged_at": null,
+        "html_url": "https://github.com/microsoft/vscode/pull/331297"
+       }
+      }
+     }
+    },
+    {
+     "event": "referenced",
+     "created_at": "2026-09-04T05:45:25Z"
+    },
+    {
+     "event": "subscribed",
+     "created_at": "2026-10-06T15:11:29Z"
+    }
+   ]
+  }
+ }
+}

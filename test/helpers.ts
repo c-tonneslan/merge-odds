@@ -5,7 +5,7 @@ import type { PullSummary } from '../src/core/types';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 
-export function loadFixture(kind: 'repos' | 'issues', name: string): Fixture {
+export function loadFixture(kind: 'repos' | 'issues' | 'newcomers', name: string): Fixture {
   return JSON.parse(readFileSync(`${here}fixtures/${kind}/${name}.json`, 'utf8')) as Fixture;
 }
 
@@ -20,8 +20,13 @@ export function closedPulls(fx: Fixture): PullSummary[] {
   return body<PullSummary[]>(fx, `/repos/${owner}/${repo}/pulls?state=closed&per_page=100`);
 }
 
+export interface ReplayOptions {
+  /** Sent as x-ratelimit-remaining on every response (fixtures don't record it). */
+  remaining?: number;
+}
+
 /** A fetch that answers from a fixture and 404s anything it has not seen. Records what was asked. */
-export function replayFetch(fx: Fixture, calls: string[] = []): typeof fetch {
+export function replayFetch(fx: Fixture, calls: string[] = [], opts: ReplayOptions = {}): typeof fetch {
   return async (input) => {
     const url = new URL(String(input));
     const key = url.pathname + url.search;
@@ -30,6 +35,7 @@ export function replayFetch(fx: Fixture, calls: string[] = []): typeof fetch {
     if (!rec) return new Response(JSON.stringify({ message: 'Not Found' }), { status: 404 });
     const headers = new Headers();
     if (rec.link) headers.set('link', rec.link);
+    if (opts.remaining !== undefined) headers.set('x-ratelimit-remaining', String(opts.remaining));
     const text = typeof rec.body === 'string' ? rec.body : JSON.stringify(rec.body);
     return new Response(text, { status: rec.status, headers });
   };
