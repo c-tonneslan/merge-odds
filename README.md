@@ -15,7 +15,7 @@
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>
 
-Merge Odds is a Chrome extension that adds a small panel to every GitHub repository page. It shows how often pull requests from people outside the team actually get merged, how long they wait, whether the project is still alive, and whether the maintainers have an AI-contribution policy. On issue pages it tells you when someone is already working on the issue.
+Merge Odds is a Chrome extension that adds a small panel to every GitHub repository page. It shows how often pull requests from people outside the team actually get merged, how long they wait, whether the project is still alive, and whether the maintainers have an AI-contribution policy. It also lists a few open issues labelled for newcomers that nobody seems to have claimed yet. On issue pages it tells you when someone is already working on the issue.
 
 ![Merge Odds panel in the sidebar of quinn-rs/quinn](docs/screenshots/repo-light.png)
 
@@ -32,7 +32,7 @@ Merge Odds is a Chrome extension that adds a small panel to every GitHub reposit
 
 ![Issue banner warning that three open PRs already reference the issue](docs/screenshots/issue-light.png)
 
-<sub>All screenshots are real: they were captured by the end-to-end test (`npm run e2e`) with the unpacked extension loaded in headless Chrome for Testing, against live github.com, on 2026-12-18.</sub>
+<sub>All screenshots are real: they were captured by the end-to-end test (`npm run e2e`) with the unpacked extension loaded in headless Chrome for Testing, against live github.com, on 2026-12-19.</sub>
 
 ## Why this exists
 
@@ -54,6 +54,7 @@ In that sample, a first PR from a stranger was close to hopeless. But the averag
 - **Median time to merge** for outside PRs.
 - **Open PR backlog** and **when the last PR was merged**, with a `dormant` tag after 180 quiet days.
 - **AI policy**: if the repo's CONTRIBUTING file or a dedicated AI policy file says anything about AI tools, LLMs, Copilot or AI-generated code, you get the relevant sentence and a link to the exact line.
+- **Open for newcomers**: up to 5 open, unassigned issues labelled "good first issue", "help wanted" or similar, each with its age, comment count and labels. The newest few are checked for an open PR that already references them, and the panel says which ones were checked. See [Open for newcomers](#open-for-newcomers).
 - **A one-line verdict**: *Good bet*, *Worth a shot*, *Long shot*, *Likely dormant* or *Not enough data*, computed from the thresholds below.
 
 **On an issue page**: a banner saying how many open PRs already reference the issue (with links), whether it is assigned, and any earlier attempts that were closed or merged.
@@ -74,6 +75,7 @@ Everything comes from GitHub's REST API. Nothing is estimated or scraped.
 | Open PRs waiting | `GET …/pulls?state=open&per_page=1` | Total count, read from the `Link` header's last page. Includes drafts. |
 | Last merge | closed-PR sample | Newest `merged_at` in the sample (bot merges count as activity here). |
 | AI policy | `GET …/contents/`, `…/contents/.github`, `…/contents/docs`, then up to 3 files | See [AI policy detection](#ai-policy-detection). |
+| Open for newcomers | `GET …/labels`, `GET …/issues?labels=…&state=open&assignee=none`, `GET …/issues/{n}/timeline` | See [Open for newcomers](#open-for-newcomers). |
 | Issue banner | `GET …/issues/{n}` and `GET …/issues/{n}/timeline` | `cross-referenced` timeline events whose source is a pull request in the same repo, de-duplicated. |
 
 Bot accounts (`type: "Bot"` or a login ending in `[bot]`) are left out of both merge rates, so Dependabot and Renovate don't make a repo look more welcoming than it is.
@@ -94,6 +96,34 @@ Both signals come from the same single API request, so the fix costs no extra ra
 | microsoft/vscode | 43 / 47 (91%) | 1 / 3, so **Not enough data**: "Only 3 of the last 100 PRs came from outside the team." | 44 from repo branches |
 | quinn-rs/quinn | 55 / 68 (81%) | 46 / 57 (81%) | 11 from regulars |
 | request/request | 12 / 99 (12%) | 6 / 93 (6%) | 6 from regulars |
+
+### Open for newcomers
+
+A short list of issues a first-time contributor could pick up, with an honest note about how sure Merge Odds is that nobody has claimed them.
+
+1. **Find the repo's newcomer labels.** List the repo's labels (one request per 100, at most 2 pages) and keep those that match `good first issue`, `first-timers-only`, `beginner`, `easy`, `up-for-grabs` or `help wanted`. Matching ignores case, `-`/`_` instead of spaces, emoji and `:shortcode:` decoration, and a category prefix (`status: help wanted`, `difficulty/easy`). Longer phrases such as `easy fix` don't match. If a repo has more than 200 labels (microsoft/vscode has over 700), Merge Odds stops listing and asks for GitHub's two default labels, `good first issue` and `help wanted`, by name instead; a probed label is only reported if it returned issues.
+2. **Fetch candidates.** One request per matched label, at most 4, highest priority first: `GET …/issues?labels=<name>&state=open&assignee=none&sort=created&direction=desc&per_page=30`. The API ANDs labels, so they can't share a request. Pull requests (which this endpoint also returns) and anything with an assignee are dropped and duplicates merged.
+3. **Rank.** Issues with a label other than `help wanted` come first, since that label alone often marks work that isn't beginner-sized. Newest first within each group.
+4. **Check for an open PR.** For the first **5** candidates only, read the issue timeline (one request each) and drop the issue if an open PR in the same repo cross-references it. This only happens when the `x-ratelimit-remaining` header from step 2 shows **at least 30** requests left this hour; otherwise nothing is checked.
+5. **Show** up to 5 of the rest. Issues that were checked come first; if unchecked ones are also shown, they sit under a "Not checked for open PRs" divider. The note under the list says how many were checked, how many were hidden for having an open PR, and that comments weren't read.
+
+| Shown | Meaning |
+| --- | --- |
+| Counter next to the title | Open, unassigned issues found with those labels, minus the ones found to have an open PR. A `+` means a label query returned a full page of 30, so there are probably more. |
+| Age | Time since the issue was opened. |
+| Comment count | From the issue list. Comments aren't read, so "I'm working on this" in a comment isn't detected: that's what the "check the comments" hint is for. |
+| Labels | The highest-priority newcomer label; hover `+N` for the rest. |
+| "View all" | The same search on github.com: `is:issue state:open no:assignee label:"good first issue","help wanted"`. |
+
+Cost: 1 to 11 extra requests per repo (labels 1–2, label queries 0–4, timelines 0–5), cached with the rest of the panel for 12 hours. With nothing to list, the panel shows one line instead ("No newcomer labels in this repo", "No unassigned open issues labelled …", or "2 newcomer issues found, all with an open PR already"). It can be turned off in the options.
+
+On the recorded fixtures (2026-12-19):
+
+| Repo | Labels used | Candidates | Timelines checked | Hidden (open PR) | Shown |
+| --- | --- | ---: | ---: | ---: | --- |
+| quinn-rs/quinn | good first issue, help wanted | 20 | 5 | 2 (#2650, #2422) | 3 checked + 2 unchecked |
+| astral-sh/ruff | good first issue, help wanted | 2 | 2 | 2 | none: "2 newcomer issues found, all with an open PR already" |
+| microsoft/vscode | help wanted (probed; 700+ labels) | 14 | 5 | 5 | 5 unchecked |
 
 ### Verdict thresholds
 
@@ -132,6 +162,12 @@ Read these before trusting a number.
   - Someone given write access after a few PRs moves from "outside" to "insider" retroactively.
 - **Projects that merge outside GitHub** (Gerrit, mailing lists, maintainers re-committing patches) show near-zero merge rates even when contributions are welcome. The verdict says so when *nothing* is merged, but partial cases can't be detected.
 - **AI policy detection is keyword-based and English-only.** It reads at most three files from `/`, `.github/` and `docs/`. It deliberately ignores phrases like "generated code" without an AI word next to them, because that usually means protobuf output. It can still miss a policy that lives in a wiki or website, or flag a passing mention.
+- **"Open for newcomers" is a starting point, not a guarantee.**
+  - "Unclaimed" means no assignee and, for checked issues, no open PR in the same repo that cross-references the issue. Claims made in comments ("can I take this?"), PRs linked only through the "Development" sidebar without a mention, PRs in forks or other repos, and work with no PR yet are not detected.
+  - An open PR that merely mentions the issue ("related to #123") also hides it, so a few genuinely free issues may be dropped.
+  - Only the first 5 candidates are checked, only the first 100 timeline events of each are read, and nothing is checked when fewer than 30 API requests are left (typical after browsing a dozen repos without a token). The panel always says which rows were checked.
+  - Only 4 labels and 30 issues per label are queried, newest first, so older issues in a large backlog won't appear. Repos with over 200 labels are only searched for `good first issue` and `help wanted`. Label names outside the list above (`E-easy`, `beginner-friendly`, `low-hanging-fruit`) aren't recognised.
+  - Results are cached for 12 hours, so an issue claimed in the meantime still shows until you click Refresh. If the newcomer requests fail (for example, the rate limit runs out partway), the section says it was skipped and that result is cached with the rest of the panel; Refresh retries.
 - **The issue banner only sees PRs that mention the issue.** A PR attached through the "Development" sidebar without a mention, or work happening in a fork with no PR, won't show up. Timelines longer than 300 events are truncated.
 - **GitHub's page structure changes.** The sidebar is found by GitHub's Primer class names and the "About" heading. If that ever fails, the panel falls back to the floating card instead of disappearing.
 
@@ -166,7 +202,7 @@ Then **Load unpacked** the `dist/` folder as above. `npm run watch` rebuilds on 
 
 ### Optional: add a token
 
-Anonymous API access allows 60 requests an hour per IP. A repo costs 3 to 8 requests the first time and nothing for the next 12 hours, so casual browsing is fine without a token. If you browse a lot of repos, click the toolbar icon to open the options and paste a token:
+Anonymous API access allows 60 requests an hour per IP. A repo costs 4 to 19 requests the first time (3 to 8 with the newcomer list turned off) and nothing for the next 12 hours, so casual browsing is fine without a token. If you browse a lot of repos, click the toolbar icon to open the options and paste a token:
 
 - a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with "Public repositories (read-only)" access, or
 - a classic token with **no scopes ticked**.
@@ -190,7 +226,7 @@ flowchart LR
   end
   subgraph Ext["Extension"]
     SW["Service worker<br/>message router, in-flight de-dup"]
-    Core["src/core (pure TypeScript)<br/>metrics · verdict · AI policy · timeline"]
+    Core["src/core (pure TypeScript)<br/>metrics · verdict · AI policy · timeline · newcomers"]
     Cache[("chrome.storage.local<br/>12h repo / 15m issue cache<br/>token · feature toggles")]
     Opt["Options page"]
   end
@@ -221,12 +257,12 @@ flowchart LR
 | `npm test` | Vitest unit tests (fixtures, no network) |
 | `npm run lint` / `npm run typecheck` | ESLint, `tsc --noEmit` |
 | `npm run e2e` | Build, launch Chrome for Testing in new headless mode with the extension loaded, visit real GitHub pages, assert on rendered numbers, test soft navigation, and write the screenshots in `docs/screenshots/` |
-| `npm run record-fixtures` | Re-record `test/fixtures/` from the live API, anonymously (about 25 requests) |
+| `npm run record-fixtures` | Re-record `test/fixtures/` from the live API, anonymously (about 45 requests; `npm run record-fixtures -- --newcomers` records only the 22 newcomer ones) |
 | `npm run zip` | Package `dist/` as `merge-odds-v<version>.zip` |
 
-The e2e run makes about 8 anonymous API calls. Set `MERGE_ODDS_TOKEN` to have it save a token through the options page first, or `E2E_PROFILE=/some/dir` to reuse a browser profile (and its cache) between runs.
+The e2e run visits quinn-rs/quinn, microsoft/vscode and one issue page, which costs about 35 API calls (too many to run twice an hour anonymously). Set `MERGE_ODDS_TOKEN` to have it save a token through the options page first, or `E2E_PROFILE=/some/dir` to reuse a browser profile (and its cache) between runs.
 
-**Tests.** The unit tests run on real API responses recorded from quinn-rs/quinn, request/request and golang/go, plus issue timelines from quinn-rs/quinn#3006, quinn-rs/quinn#2957 and astral-sh/ruff#28063. Responses are trimmed to the fields Merge Odds reads (a full closed-PR page is about 2 MB). The recorder runs the same report builders the extension uses, so the fixtures contain exactly the requests the extension makes.
+**Tests.** The unit tests run on real API responses recorded from quinn-rs/quinn, request/request and golang/go, plus issue timelines from quinn-rs/quinn#3006, quinn-rs/quinn#2957 and astral-sh/ruff#28063, and the newcomer requests (labels, label queries, timelines) for quinn-rs/quinn, astral-sh/ruff and microsoft/vscode. Responses are trimmed to the fields Merge Odds reads (a full closed-PR page is about 2 MB). The recorder runs the same report builders the extension uses, so the fixtures contain exactly the requests the extension makes.
 
 **CI** runs lint, typecheck, tests and build on every push and PR. Pushing a `v*` tag runs the same checks, zips `dist/` and attaches it to a GitHub Release.
 
