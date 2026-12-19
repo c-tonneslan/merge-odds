@@ -2,7 +2,7 @@
 // (new headless mode), visits real GitHub pages, asserts the UI rendered real
 // numbers, exercises soft navigation, and saves README screenshots.
 //
-//   npm run e2e                       # anonymous API calls (~8 of your 60/hour)
+//   npm run e2e                       # anonymous API calls (~35 of your 60/hour)
 //   MERGE_ODDS_TOKEN=ghp_… npm run e2e   # saves the token through the options page first
 //   E2E_PROFILE=/tmp/mo-profile npm run e2e   # reuse a profile (and its cache) between runs
 //   E2E_HEADFUL=1 npm run e2e         # watch it
@@ -17,6 +17,8 @@ const dist = path.join(root, 'dist');
 const shots = path.join(root, 'docs', 'screenshots');
 const REPO = process.env.E2E_REPO ?? 'quinn-rs/quinn';
 const ISSUE = process.env.E2E_ISSUE ?? 'quinn-rs/quinn/issues/3006';
+// A company repo whose outside merge rate needs the team rules (README screenshot).
+const TEAM_REPO = process.env.E2E_TEAM_REPO ?? 'microsoft/vscode';
 const TIMEOUT = 45_000;
 
 const results = [];
@@ -52,8 +54,10 @@ try {
   await page.goto(`chrome-extension://${extId}/options.html`);
   await page.waitForSelector('input[data-feature="repoPanel"]');
   const toggles = await page.$$eval('input[data-feature]', (els) => els.map((e) => [e.dataset.feature, e.checked]));
-  check('options page lists 4 feature toggles, all on by default', toggles.length === 4 && toggles.every(([, c]) => c), JSON.stringify(toggles));
+  check('options page lists 5 feature toggles, all on by default', toggles.length === 5 && toggles.every(([, c]) => c), JSON.stringify(toggles));
   if (process.env.MERGE_ODDS_TOKEN) {
+    // A reused E2E_PROFILE already has a token in the field; replace it rather than append.
+    await page.$eval('#token', (el) => (el.value = ''));
     await page.type('#token', process.env.MERGE_ODDS_TOKEN);
     await page.click('button[type=submit]');
     await page.waitForFunction(() => /Token works|rejected|Could not/.test(document.querySelector('#token-status')?.textContent ?? ''), { timeout: TIMEOUT });
@@ -85,6 +89,20 @@ try {
         facts: [...sr.querySelectorAll('.fact')].map((e) => e.textContent.replace(/\s+/g, ' ').trim()),
         foot: sr.querySelector('.foot')?.textContent ?? null,
         error: sr.querySelector('.notice')?.textContent ?? null,
+        newcomers: sr.querySelector('.nc')
+          ? {
+              count: sr.querySelector('.nc .counter')?.textContent ?? null,
+              all: sr.querySelector('.nc-all')?.getAttribute('href') ?? null,
+              rows: [...sr.querySelectorAll('.nc-row')].map((row) => ({
+                href: row.querySelector('.nc-link')?.getAttribute('href') ?? null,
+                title: row.querySelector('.nc-link')?.textContent ?? '',
+                meta: row.querySelector('.nc-meta')?.textContent.replace(/\s+/g, ' ').trim() ?? '',
+                comments: row.querySelector('.nc-comments')?.textContent ?? null,
+                labels: [...row.querySelectorAll('.nc-label')].map((l) => l.textContent),
+              })),
+              note: sr.querySelector('.nc-note')?.textContent.replace(/\s+/g, ' ').trim() ?? null,
+            }
+          : null,
       };
     });
 
@@ -123,6 +141,24 @@ try {
     const numbersOk = !!p && p.rates.length === 2 && p.rates.every((r) => /^\d+%$/.test(r)) && p.subs.every((s) => /\d+ of \d+ merged/.test(s));
     check(`[${mode}] repo panel renders in the sidebar with numbers`, numbersOk && p.placement === 'sidebar' && p.hosts === 1, JSON.stringify(p));
     if (mode === 'light') console.log(JSON.stringify(p, null, 2));
+    const nc = p?.newcomers;
+    const rowsOk =
+      !!nc &&
+      nc.rows.length >= 1 &&
+      nc.rows.length <= 5 &&
+      nc.rows.every(
+        (r) =>
+          new RegExp(`^https://github\\.com/${REPO}/issues/\\d+$`).test(r.href ?? '') &&
+          r.title.length > 0 &&
+          /^(today|yesterday|\d+(\.\d+)? (days?|months?|years) ago)/.test(r.meta) &&
+          /^\d+$/.test(r.comments ?? '') &&
+          r.labels.length >= 1,
+      );
+    check(
+      `[${mode}] "Open for newcomers" lists unassigned labelled issues with links, age, comments and labels`,
+      rowsOk && /^\d+\+?$/.test(nc.count ?? '') && /^https:\/\/github\.com\/.+\/issues\?q=/.test(nc.all ?? '') && /^Unassigned/.test(nc.note ?? ''),
+      nc ? `${nc.rows.length} rows, count ${nc.count}; note: ${nc.note}` : 'section missing',
+    );
     const colorMode = await page.evaluate(() => [document.documentElement.dataset.colorMode, getComputedStyle(document.body).backgroundColor]);
     check(`[${mode}] GitHub is in ${mode} mode`, (mode === 'dark') === /rgb\((1[0-9]|[0-9]),/.test(colorMode[1]), colorMode.join(' '));
     await settle();
@@ -133,6 +169,16 @@ try {
     await page.screenshot({ path: path.join(shots, `repo-${mode}.png`), clip: { x: 0, y: 0, width: 1280, height: panelBox.y + panelBox.height } });
     await page.screenshot({ path: path.join(shots, `panel-${mode}.png`), clip: await clipAround('#merge-odds-repo', { top: 4, right: 12, bottom: 4, left: 12 }) });
   }
+
+  // ---------------------------------------------------------------- team rules screenshot
+  await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+  await page.goto(`https://github.com/${TEAM_REPO}`, { waitUntil: 'domcontentloaded' });
+  await waitForPanel('sidebar');
+  const team = await panelText();
+  check(`${TEAM_REPO} panel renders`, !!team && team.hosts === 1 && !!team.verdict, `${team?.verdict}; newcomers ${team?.newcomers ? team.newcomers.rows.length + ' rows' : 'fact line or off'}`);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await settle();
+  await page.screenshot({ path: path.join(shots, 'panel-vscode-light.png'), clip: await clipAround('#merge-odds-repo', { top: 4, right: 12, bottom: 4, left: 12 }) });
 
   // ---------------------------------------------------------------- soft navigation
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
